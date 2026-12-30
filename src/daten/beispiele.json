@@ -1,0 +1,372 @@
+[
+  {
+    "id": "bsp-zahl",
+    "fach": "mathe",
+    "thema": "M3",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 1,
+    "text": "Rechne geschickt:\n\n25 · 37 · 4",
+    "items": [{ "id": "a", "format": "zahl", "loesung": 3700 }],
+    "loesungsweg": [
+      "Vertausche die Faktoren: 25 · 4 · 37",
+      "25 · 4 = 100",
+      "100 · 37 = 3'700"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-brueche-im-text",
+    "fach": "mathe",
+    "thema": "M2",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 2,
+    "text": "Rechne aus und gib das Ergebnis als Dezimalzahl an:\n\n{{bruch 2 3 4}} + {{bruch 1 2}}",
+    "items": [{ "id": "a", "format": "zahl", "loesung": 3.25 }],
+    "loesungsweg": [
+      "{{bruch 2 3 4}} = 2.75",
+      "{{bruch 1 2}} = 0.5",
+      "2.75 + 0.5 = 3.25"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-tabelle",
+    "fach": "mathe",
+    "thema": "M10",
+    "quelle": { "art": "generiert" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "stamm": "Zwei Erwachsene und drei Kinder gehen zusammen ins Hallenbad.",
+    "text": "Das sind die Eintrittspreise:",
+    "tabelle": [
+      ["Eintritt", "Preis"],
+      ["Kind", "6.50 Fr."],
+      ["Erwachsene Person", "11.00 Fr."],
+      ["Familienkarte (2 Erwachsene und 2 Kinder)", "30.00 Fr."]
+    ],
+    "items": [
+      {
+        "id": "a",
+        "frage": "Wie viel kostet der Eintritt, wenn alle ein eigenes Billett kaufen?",
+        "format": "zahl",
+        "loesung": 41.5,
+        "einheit": "Fr."
+      },
+      {
+        "id": "b",
+        "frage": "Wie viel kostet die günstigste Möglichkeit?",
+        "format": "zahl",
+        "loesung": 36.5,
+        "einheit": "Fr."
+      }
+    ],
+    "loesungsweg": [
+      "Einzeln: 2 · 11 Fr. + 3 · 6.50 Fr. = 22 Fr. + 19.50 Fr. = 41.50 Fr.",
+      "Mit Familienkarte: 30 Fr. und ein Kind einzeln für 6.50 Fr. ergibt 36.50 Fr.",
+      "36.50 Fr. ist weniger als 41.50 Fr., die Familienkarte lohnt sich."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-groesse",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 1,
+    "text": "Lena fährt mit dem Velo 14 km in einer Stunde. Wie weit kommt sie in 15 Minuten?",
+    "items": [{ "id": "a", "format": "groesse", "loesung": { "wert": 3.5, "einheit": "km" } }],
+    "loesungsweg": [
+      "15 Minuten sind ein Viertel einer Stunde.",
+      "14 km : 4 = 3.5 km"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-zwei-einheiten",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 1,
+    "text": "Rechne aus und gib das Ergebnis in kg und g an:\n\n4 kg 350 g + 2 kg 548 g",
+    "items": [
+      {
+        "id": "a",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 6, "einheit": "kg" },
+          "klein": { "wert": 898, "einheit": "g" }
+        }
+      }
+    ],
+    "loesungsweg": [
+      "Kilogramm zusammenzählen: 4 kg + 2 kg = 6 kg",
+      "Gramm zusammenzählen: 350 g + 548 g = 898 g",
+      "898 g sind weniger als 1 kg, es bleibt bei 6 kg 898 g."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-zeit",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "generiert" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Zwei Züge fahren von Zürich nach Lugano.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der erste Zug fährt um 13:48 Uhr ab und ist 1 h 35 min unterwegs. Wann kommt er an?",
+        "format": "uhrzeit",
+        "loesung": { "h": 15, "min": 23 }
+      },
+      {
+        "id": "b",
+        "frage": "Der zweite Zug fährt um 14:50 Uhr ab und kommt um 17:05 Uhr an. Wie lange ist er unterwegs?",
+        "format": "dauer",
+        "loesung": { "h": 2, "min": 15 }
+      }
+    ],
+    "loesungsweg": [
+      "a) 13:48 Uhr + 1 h = 14:48 Uhr",
+      "a) 14:48 Uhr + 12 min = 15:00 Uhr, es bleiben 23 min: 15:23 Uhr",
+      "b) Von 14:50 Uhr bis 15:00 Uhr sind es 10 min, von 15:00 Uhr bis 17:05 Uhr sind es 2 h 5 min.",
+      "b) 10 min + 2 h 5 min = 2 h 15 min"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-bruch",
+    "fach": "mathe",
+    "thema": "M11",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 1,
+    "text": "Auf einem Blatt sind 24 Punkte. 18 davon sind rot gefärbt. Welcher Anteil der Punkte ist rot?\n\nGib einen gekürzten Bruch an.",
+    "items": [{ "id": "a", "format": "bruch", "loesung": { "zaehler": 3, "nenner": 4 } }],
+    "loesungsweg": [
+      "18 von 24 Punkten sind rot: {{bruch 18 24}}",
+      "Kürze mit 6: {{bruch 3 4}}"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-zahlenliste",
+    "fach": "mathe",
+    "thema": "M8",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 2,
+    "text": "Finde alle zweistelligen Zahlen mit der Quersumme 5.",
+    "items": [{ "id": "a", "format": "zahlenliste", "loesung": [14, 23, 32, 41, 50] }],
+    "loesungsweg": [
+      "Die Zehnerziffer kann 1, 2, 3, 4 oder 5 sein.",
+      "Die Einerziffer ergänzt jeweils auf 5: 14, 23, 32, 41, 50."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-mehrere-zahlen",
+    "fach": "mathe",
+    "thema": "M9",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 2,
+    "text": "Wie geht die Zahlenfolge weiter?\n\n3, 7, 15, 31, A, B",
+    "items": [
+      { "id": "a", "format": "mehrere_zahlen", "felder": ["A", "B"], "loesung": [63, 127] }
+    ],
+    "loesungsweg": [
+      "Von einer Zahl zur nächsten: verdoppeln und 1 dazuzählen.",
+      "A = 2 · 31 + 1 = 63",
+      "B = 2 · 63 + 1 = 127"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-auswahl",
+    "fach": "mathe",
+    "thema": "M3",
+    "quelle": { "art": "generiert" },
+    "umfang": "kurz",
+    "schwierigkeit": 2,
+    "text": "Stimmt die Gleichung? Entscheide, ohne auszurechnen.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "48 · 25 = 12 · 100",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "99 · 7 = 100 · 7 − 1",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "36 · 15 = 18 · 30",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 0
+      }
+    ],
+    "loesungsweg": [
+      "a) 48 · 25 = 12 · 4 · 25 = 12 · 100. Die Gleichung stimmt.",
+      "b) 99 · 7 = 100 · 7 − 7, nicht − 1. Die Gleichung stimmt nicht.",
+      "c) 36 · 15 = 18 · 2 · 15 = 18 · 30. Die Gleichung stimmt."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-zuordnung",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Wortart der Wörter aus diesem Satz:\n\n**Der kleine Hund rennt über die nasse Wiese.**",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": ["kleine", "Hund", "rennt", "über", "Wiese"],
+        "kategorien": ["Nomen", "Verb", "Adjektiv", "nichts davon"],
+        "loesung": ["Adjektiv", "Nomen", "Verb", "nichts davon", "Nomen"]
+      }
+    ],
+    "loesungsweg": [
+      "«kleine» beschreibt, wie der Hund ist: Adjektiv.",
+      "«Hund» und «Wiese» haben einen Begleiter (der, die): Nomen.",
+      "«rennt» lässt sich in eine andere Zeitform setzen (rannte): Verb.",
+      "«über» ist eine Präposition: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-text-liste",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze das Verb in die verlangte Form.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "lesen, Präsens: sie …",
+        "format": "text_liste",
+        "loesung": "liest",
+        "falsch": [
+          {
+            "antwort": "lest",
+            "hinweis": "«lesen» wechselt im Präsens den Stammvokal: e wird zu ie."
+          },
+          { "antwort": "liesst", "hinweis": "Der Stamm ist «lies», dazu kommt nur ein t." }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "laufen, Präteritum: wir …",
+        "format": "text_liste",
+        "loesung": "liefen",
+        "falsch": [
+          {
+            "antwort": "lauften",
+            "hinweis": "«laufen» ist unregelmässig: Der Stammvokal wechselt zu ie."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "backen, Präteritum: er …",
+        "format": "text_liste",
+        "loesung": "backte",
+        "toleriert": ["buk"]
+      }
+    ],
+    "loesungsweg": [
+      "a) sie liest",
+      "b) wir liefen",
+      "c) er backte (die ältere Form «buk» wird toleriert)"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-markieren-wort",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "In diesem Satz ist ein Wort falsch geschrieben. Tippe es an und schreibe es richtig.",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": ["Am", "Morgen", "fuhr", "er", "mit", "seinem", "Fahrad", "zur", "Schule."],
+        "loesung": [{ "stelle": 6, "korrektur": "Fahrrad" }]
+      }
+    ],
+    "loesungsweg": [
+      "«Fahrrad» ist zusammengesetzt aus «fahr(en)» und «Rad». Darum hat es zwei r."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-markieren-luecke",
+    "fach": "deutsch",
+    "thema": "D9",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In diesem Satz fehlen zwei Kommas. Tippe die Stellen an, an denen sie stehen müssen.",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "luecke",
+        "stellen": [
+          "Als", "es", "zu", "regnen", "begann", "rannten", "wir", "nach", "Hause",
+          "weil", "wir", "keinen", "Schirm", "hatten."
+        ],
+        "korrekturen": [","],
+        "loesung": [
+          { "stelle": 4, "korrektur": "," },
+          { "stelle": 8, "korrektur": "," }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Der Nebensatz «Als es zu regnen begann» wird mit einem Komma abgetrennt.",
+      "Vor «weil» beginnt ein weiterer Nebensatz, auch dort steht ein Komma."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "bsp-selbstkontrolle",
+    "fach": "deutsch",
+    "thema": "D11",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Dieser Satz lässt sich auf zwei Arten verstehen. Erkläre in einem Satz auf Papier, warum.\n\n**Lea erzählte Anna, dass sie gewonnen hatte.**",
+    "items": [
+      {
+        "id": "a",
+        "format": "selbstkontrolle",
+        "loesung": "«sie» kann sich auf Lea oder auf Anna beziehen. Es ist nicht klar, wer gewonnen hat."
+      }
+    ],
+    "loesungsweg": ["Suche das Wort, das sich auf zwei Personen beziehen kann: «sie»."],
+    "geprueft": false
+  }
+]

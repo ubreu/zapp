@@ -1,0 +1,34 @@
+// @vitest-environment jsdom
+import { cleanup, render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { afterEach, expect, test } from "vitest";
+import { App } from "./App";
+import { BEISPIELE } from "./daten";
+
+afterEach(cleanup);
+
+test("die Galerie bietet jedes Beispiel zur Auswahl an und zeigt das erste", () => {
+  render(<App />);
+  const auswahl = screen.getByRole("navigation", { name: "Beispiele" });
+  expect(auswahl.querySelectorAll("button")).toHaveLength(BEISPIELE.length);
+  expect(screen.getByText("25 · 37 · 4")).toBeTruthy();
+});
+
+test("ein anderes Beispiel lässt sich auswählen", async () => {
+  const nutzer = userEvent.setup();
+  render(<App />);
+  await nutzer.click(screen.getByRole("button", { name: /Zahlenliste/ }));
+  expect(screen.getByText("Finde alle zweistelligen Zahlen mit der Quersumme 5.")).toBeTruthy();
+});
+
+test("«Nochmals» setzt das Beispiel zurück", async () => {
+  const nutzer = userEvent.setup();
+  render(<App />);
+  await nutzer.click(screen.getByRole("button", { name: "3" }));
+  await nutzer.click(screen.getByRole("button", { name: "Prüfen" }));
+  expect(screen.getByRole("status")).toBeTruthy();
+
+  await nutzer.click(screen.getByRole("button", { name: "Nochmals" }));
+  expect(screen.queryByRole("status")).toBeNull();
+  expect(screen.getByRole("button", { name: "Prüfen" })).toBeTruthy();
+});
