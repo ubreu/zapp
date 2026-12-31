@@ -81,6 +81,8 @@ Die neueren Prüfungen (ab 2021) haben Teilaufgaben a, b, c mit einzelnen Punkte
 | D10 | Satzglieder erfragen (wer, wen, wem, wohin) | 2023 | automatisch |
 | D11 | Bezüge und Mehrdeutigkeit erklären | 2011, 2022, 2024 | Selbstkontrolle |
 
+Die Satzzeichen-Aufgabe von 2021 (Aufgabe 13) ist nicht im Pool. D9 hat damit keine Originalaufgabe.
+
 "Liste" heisst: Die Eingabe wird mit den akzeptierten Antworten aus dem Korrekturschema verglichen. Die dort als "tolerieren" markierten Formen gelten als richtig, die als "falsch" markierten lösen eine gezielte Rückmeldung aus. Trifft die Eingabe keine Liste, zeigt die App die Musterlösungen und das Kind bewertet selbst.
 
 ## 5. Tageseinheit
@@ -159,7 +161,13 @@ Bei täglicher Nutzung braucht es bis zur Prüfung rund 70 Prüfungsaufgaben und
 
 ### Prüfmodus für Eltern
 
-Eine versteckte Seite (`/pruefen`) listet alle Aufgaben mit Lösung, akzeptierten Antworten und Quelle. Pro Aufgabe: freigeben, sperren, Notiz. Der Stand lässt sich als JSON exportieren, damit die Freigaben ins Repository zurückfliessen.
+Eine versteckte Seite (`#/pruefen`) listet alle Aufgaben mit Lösung, akzeptierten Antworten und Quelle. Pro Aufgabe: freigeben, sperren, Notiz, ausprobieren. Der Stand lässt sich als JSON exportieren, damit die Freigaben ins Repository zurückfliessen.
+
+- **Zugang:** die Adresse mit `#/pruefen` am Schluss, oder fünfmal rasch auf die Wortmarke des Startbildschirms tippen. Einen Verweis in der App gibt es nicht.
+- **Zwei Ebenen:** `src/daten/freigaben.json` im Repository gilt auf allen Geräten. Was im Prüfmodus geändert wird, liegt zuerst nur auf dem Gerät (`localStorage`, Schlüssel `zapp-pruefstand`) und geht dort dem Repository vor. Ohne Eintrag gilt `geprueft` der Aufgabe.
+- **Wirkung:** Eine gesperrte Aufgabe erscheint in keiner Tageseinheit mehr; steht sie im Plan von heute, fällt sie beim nächsten Öffnen heraus.
+- **Export:** «Freigaben exportieren» lädt `freigaben.json` herunter. Die Datei enthält Repository und Gerät zusammen, ohne Einträge, die nichts ändern. Sie ersetzt `src/daten/freigaben.json`.
+- **Belohnungen** (siehe Abschnitt Abzeichen) werden ebenfalls hier erfasst. Sie liegen im Fortschritt des Geräts und gehören nicht zum Export.
 
 ## 8. Datenmodell
 
@@ -273,7 +281,7 @@ Im Prüfmodus können Eltern zu jedem Abzeichen einen freien Text hinterlegen, z
 | Validierung | Skript prüft alle Aufgaben gegen das Schema und rechnet Mathe-Resultate nach |
 | Hosting | GitHub Pages, Deployment über GitHub Actions bei Push auf `main` |
 
-**iPad:** Layout für Hoch- und Querformat, Antippflächen mindestens 44 px, eigenes Zahlenfeld statt iOS-Tastatur für Zahlen, iOS-Tastatur mit ausgeschalteter Autokorrektur für Text. Die Installation auf dem Home-Bildschirm ist Pflicht, weil Safari die Daten normaler Webseiten nach längerer Nichtnutzung löschen kann. Beim ersten Start erklärt ein Hinweis die Installation.
+**iPad:** Layout für Hoch- und Querformat, Antippflächen mindestens 44 px, eigenes Zahlenfeld statt iOS-Tastatur für Zahlen (zwei Reihen, damit «Prüfen» auch neben Bild oder Tabelle sichtbar bleibt), iOS-Tastatur mit ausgeschalteter Autokorrektur für Text. Die Installation auf dem Home-Bildschirm ist Pflicht, weil Safari die Daten normaler Webseiten nach längerer Nichtnutzung löschen kann. Beim ersten Start erklärt ein Hinweis die Installation.
 
 **GitHub Pages:** Vite braucht `base: "/<repo-name>/"`, Manifest und Service Worker müssen denselben Pfad als `scope` und `start_url` verwenden. Die Seite erhält `<meta name="robots" content="noindex">`.
 

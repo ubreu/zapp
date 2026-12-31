@@ -1,0 +1,306 @@
+[
+  {
+    "id": "d-2021-11",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": { "art": "original", "jahr": 2021, "nummer": "11" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• ZUERST **GERÄT** DAS LINKE RÄDCHEN IN EINE TRAMSCHIENE.\n• DIESES SCHAUSPIEL WAR VÖLLIG **UNERWARTET**.\n• DAS **WIEHERN** DER ZUSCHAUER ERFOLGT WIE AUF EINE GELUNGENE CLOWN-NUMMER.\n• WIRKLICH **ALLES**?\n• ER MAG VIELLEICHT **MITTE** FÜNFZIG SEIN.\n• EINIGE MÄNNER REDETEN **NOCHMALS** MIT IHM.\n• DER MANN HAT INZWISCHEN DIE STÜHLE WIEDER **PLATZIERT**.\n• **NUN** UMKREIST ER NOCHMALS DIESEN RIESENBALLAST.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "GERÄT",
+          "UNERWARTET",
+          "WIEHERN",
+          "ALLES",
+          "MITTE",
+          "NOCHMALS",
+          "PLATZIERT",
+          "NUN"
+        ],
+        "kategorien": ["Nomen", "Verb", "Adjektiv", "nichts davon"],
+        "loesung": [
+          "Verb",
+          "Adjektiv",
+          "Nomen",
+          "nichts davon",
+          "Nomen",
+          "nichts davon",
+          "Verb",
+          "nichts davon"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Verben kannst du in eine andere Zeitform setzen: «gerät» (geriet) und «hat … platziert» (platzierte) sind Verbformen.",
+      "Nomen haben einen Begleiter oder können einen erhalten: «das Wiehern» ist ein Verb, das hier als Nomen gebraucht wird, und «Mitte» ist «die Mitte». «unerwartet» beschreibt, wie das Schauspiel war: Adjektiv.",
+      "«alles» ist ein Pronomen, «nochmals» und «nun» sind Partikeln (Wörter, die sich nicht verändern lassen): nichts davon."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2021-12",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2021, "nummer": "12" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde ausgehend vom Stamm der fett gedruckten Wörter ein neues Wort mit demselben Wortstamm (Stamm-Morphem), das in die Lücke passt. Es darf nur **ein einziges Wort** pro Lücke eingesetzt werden und die Bedeutung des rechten Satzes muss mit der des linken Satzes übereinstimmen.\n\nBeispiel: Der Mann hat die Stühle wieder an ihren **Platz** gestellt. → Die Stühle wurden vom Mann wieder richtig **platziert**.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Seine Augen sind auf die Fuhre **gerichtet**. → Der Mann schaut ______ Fuhre.",
+        "format": "text_liste",
+        "loesung": "Richtung"
+      },
+      {
+        "id": "b",
+        "frage": "Schon wollen sich die Zuschauenden **abwenden**. → Die Zuschauenden wollen sich anderen Beschäftigungen ______.",
+        "format": "text_liste",
+        "loesung": "zuwenden"
+      },
+      {
+        "id": "c",
+        "frage": "Der Mann tut das ohne **Hast**. → Der Mann tut das nicht ______.",
+        "format": "text_liste",
+        "loesung": "hastig",
+        "falsch": [
+          {
+            "antwort": "hastend",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Der Mann **türmt** alles wieder auf. → Der Mann stapelt alles ______.",
+        "format": "text_liste",
+        "loesung": "turmhoch",
+        "akzeptiert": ["turmartig", "turmähnlich"]
+      },
+      {
+        "id": "e",
+        "frage": "**Gekrönt** wird dies alles von vier Stühlen. → Zuoberst ragen die Stuhlbeine wie eine ______ empor.",
+        "format": "text_liste",
+        "loesung": "Krone",
+        "falsch": [
+          {
+            "antwort": "Krönung",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Empor ragt eine Krone, eine Krönung ist ein Vorgang."
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "frage": "Nun umkreist der Mann mit **bedächtigen** Schritten den Riesenballast. → Mit ______ schreitet der Mann um den Riesenballast.",
+        "format": "text_liste",
+        "loesung": "Bedacht",
+        "akzeptiert": ["Bedächtigkeit"]
+      },
+      {
+        "id": "g",
+        "frage": "Die Zuschauenden fühlen weder einen Mangel an Menschlichkeit noch **Hohn**. → Die Zuschauenden haben weder unmenschliche noch ______ Gefühle.",
+        "format": "text_liste",
+        "loesung": "höhnische"
+      }
+    ],
+    "loesungsweg": [
+      "Suche im fetten Wort den Wortstamm, also den Kern ohne Vorsilbe und Endung: ge-**richt**-et, ab-**wend**-en, **Hast**, **türm**-t, ge-**krön**-t, **Hohn**. Der Vokal darf zwischen a, o, u und ä, ö, ü wechseln.",
+      "Bilde daraus ein Wort der Wortart, die in die Lücke passt: ein Nomen (Richtung, Krone, Bedacht), ein Verb (zuwenden) oder ein Adjektiv (hastig, turmhoch, höhnische). Lies den Satz mit deinem Wort: Er muss dasselbe bedeuten wie der erste Satz.",
+      "Die Rechtschreibung zählt: Nomen schreibst du gross, und die Endung muss passen («höhnische Gefühle»). «hastend» und «Krönung» gelten als falsch."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2021-14",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": { "art": "original", "jahr": 2021, "nummer": "14" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "erhalten → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "erhaltet",
+        "akzeptiert": ["ihr erhaltet"]
+      },
+      {
+        "id": "b",
+        "frage": "erhalten → Präteritum, 3. Person Singular: es ______",
+        "format": "text_liste",
+        "loesung": "erhielt",
+        "akzeptiert": ["es erhielt"]
+      },
+      {
+        "id": "c",
+        "frage": "Präteritum, 3. Person Singular: sie mochte → Grundform / Infinitiv: ______",
+        "format": "text_liste",
+        "loesung": "mögen",
+        "falsch": [
+          {
+            "antwort": "möchten",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. «mochte» gehört zur Grundform «mögen»."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Präteritum, 3. Person Singular: sie mochte → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "mögt",
+        "akzeptiert": ["möchtet", "ihr mögt", "ihr möchtet"],
+        "toleriert": ["möget", "ihr möget"]
+      },
+      {
+        "id": "e",
+        "frage": "laufen → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "lauft",
+        "akzeptiert": ["ihr lauft"],
+        "toleriert": ["laufet", "ihr laufet"]
+      },
+      {
+        "id": "f",
+        "frage": "laufen → Präteritum, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "lief",
+        "akzeptiert": ["er lief"]
+      },
+      {
+        "id": "g",
+        "frage": "stehlen → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "stehlt",
+        "akzeptiert": ["ihr stehlt"],
+        "toleriert": ["stehlet", "ihr stehlet"]
+      },
+      {
+        "id": "h",
+        "frage": "stehlen → Präteritum, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "stahl",
+        "akzeptiert": ["sie stahl"]
+      },
+      {
+        "id": "i",
+        "frage": "Präsens, 2. Person Plural: ihr dürft → Grundform / Infinitiv: ______",
+        "format": "text_liste",
+        "loesung": "dürfen"
+      },
+      {
+        "id": "j",
+        "frage": "Präsens, 2. Person Plural: ihr dürft → Präteritum, 3. Person Singular: es ______",
+        "format": "text_liste",
+        "loesung": "durfte",
+        "akzeptiert": ["es durfte"]
+      },
+      {
+        "id": "k",
+        "frage": "treten → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "tretet",
+        "akzeptiert": ["ihr tretet"]
+      },
+      {
+        "id": "l",
+        "frage": "treten → Präteritum, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "trat",
+        "akzeptiert": ["er trat"]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens, 2. Person Plural: Der Stamm der Grundform erhält die Endung -t, der Vokal bleibt gleich: ihr lauf-t, ihr stehl-t, ihr mög-t, ihr dürf-t. Endet der Stamm auf t, kommt ein e dazwischen: ihr erhalt-et, ihr tret-et.",
+      "Präteritum, 3. Person Singular: Diese Verben wechseln den Vokal im Stamm: es erhielt, er lief, sie stahl, er trat. «mögen» und «dürfen» erhalten zusätzlich die Endung -te: sie mochte, es durfte.",
+      "Zwei Grundformen musst du selbst finden: «sie mochte» gehört zu «mögen» («möchten» gilt als falsch), «ihr dürft» zu «dürfen». Auch «ihr möchtet» gilt als richtig. Die älteren Formen «möget», «laufet» und «stehlet» werden toleriert."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2021-15",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": { "art": "original", "jahr": 2021, "nummer": "15" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze jeweils **ein** passendes Wort in die Lücke. Es muss stets ein inhaltlich und grammatikalisch korrekter Satz entstehen.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Mann zieht sein Wägelchen, ______ Ladung bedrohlich schwankt, durch die Strassen.",
+        "format": "text_liste",
+        "loesung": "dessen",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Der Mann türmt alles wieder auf, ______ wenn wenig Aussicht auf Erfolg besteht.",
+        "format": "text_liste",
+        "loesung": "selbst",
+        "akzeptiert": ["auch"],
+        "falsch": [
+          {
+            "antwort": "nur",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Der Mann türmt alles auf, obwohl es wenig Aussicht auf Erfolg gibt, und nicht bloss dann."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Viele Zuschauende lachen über den Mann, ______ ihm zu helfen.",
+        "format": "text_liste",
+        "loesung": "statt",
+        "akzeptiert": ["anstatt", "ohne"],
+        "falsch": [
+          {
+            "antwort": "um",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. «um ihm zu helfen» würde heissen, dass die Zuschauenden lachen, damit dem Mann geholfen ist."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "______ die Missbilligung gilt, weiss der Ich-Erzähler nicht.",
+        "format": "text_liste",
+        "loesung": "Wem",
+        "falsch": [
+          {
+            "antwort": "ob",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Offen ist nicht, ob es eine Missbilligung gibt, sondern wem sie gilt."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Das kann man anderswo machen. Hier ______ sind wir in Basel.",
+        "format": "text_liste",
+        "loesung": "aber",
+        "akzeptiert": [
+          "hingegen",
+          "jedoch",
+          "allerdings",
+          "indes",
+          "indessen",
+          "dagegen",
+          "freilich"
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Lies den ganzen Satz und überlege, wie die Teile zusammenhängen. a) Die Ladung gehört zum Wägelchen. Das zeigt das Relativpronomen im Genitiv: «das Wägelchen, **dessen** Ladung …».",
+      "b) Der Mann türmt trotzdem alles auf: «selbst wenn» oder «auch wenn». c) Die Zuschauenden lachen und helfen nicht: «statt», «anstatt» oder «ohne ihm zu helfen». «um … zu» würde eine Absicht ausdrücken.",
+      "d) «gelten» verlangt den Dativ: **Wem** gilt die Missbilligung? e) Gesucht ist ein Wort für den Gegensatz zu «anderswo»: aber, hingegen, jedoch. Die Wörter müssen richtig geschrieben sein, nur Gross- und Kleinschreibung zählt hier nicht."
+    ],
+    "geprueft": true
+  }
+]

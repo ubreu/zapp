@@ -1,0 +1,284 @@
+[
+  {
+    "id": "d-2022-11",
+    "fach": "deutsch",
+    "thema": "D11",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "11" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Wähle jeweils aus, worauf sich das **fett** gedruckte Wort inhaltlich bezieht. Die Lösung muss inhaltlich zum Text passen.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "«Der Doktor wendete alle Geschicklichkeit auf, den Kranken zu heilen, und es gelang. Die Freude des Kaufmanns **darüber** war allerdings getrübt.»",
+        "format": "auswahl",
+        "optionen": [
+          "die Heilung",
+          "die hohe Rechnung",
+          "die Gallensteine",
+          "den Geiz des Doktors",
+          "die Geschicklichkeit des Doktors"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "«Dann füllte er alles fein säuberlich in die Dosen und schraubte **deren** beschriftete Deckel gut zu, sodass sie wie ungeöffnet wirkten.»",
+        "format": "auswahl",
+        "optionen": ["Firmenwappen", "Deckel", "Dosen", "Kaufmann", "Kaviar"],
+        "loesung": 2
+      },
+      {
+        "id": "c",
+        "frage": "«Den geizigen Doktor werde es reuen, den teuren Kaviar selbst zu verzehren oder **ihn** gar seinen sowieso seltenen Gästen vorzusetzen – für ihn und erst recht für Letztere reichte ein Käsebrötchen vollends.»",
+        "format": "auswahl",
+        "optionen": ["Doktor", "Reue", "Kaufmann", "Gäste", "Kaviar"],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "«Den geizigen Doktor werde es reuen, den teuren Kaviar selbst zu verzehren oder ihn gar seinen sowieso seltenen Gästen vorzusetzen – für ihn und erst recht für **Letztere** reichte ein Käsebrötchen vollends.»",
+        "format": "auswahl",
+        "optionen": ["Doktor", "Kaviar", "Gäste", "Kaufmann", "Käsebrötchen"],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Setze an die Stelle des fett gedruckten Wortes das ein, wofür es steht, und prüfe, ob der Satz noch Sinn ergibt: «Die Freude des Kaufmanns über die Heilung war allerdings getrübt.»",
+      "«deren» zeigt, wozu etwas gehört: Es sind die Deckel der Dosen. «ihn» steht für ein männliches Nomen in der Einzahl, das man verzehren und Gästen vorsetzen kann: den Kaviar.",
+      "«Letztere» meint, was von mehreren Dingen zuletzt genannt wurde. Kurz davor stehen die Gäste: Für den Doktor und erst recht für die Gäste reichte ein Käsebrötchen."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2022-12",
+    "fach": "deutsch",
+    "thema": "D11",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "12" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Im Text heisst es: «Wie unrecht hatte man dem Kaufmann immer getan, ihn geizig zu nennen. Er, der Doktor, wusste es besser!»",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Erkläre in einem ganzen Satz, warum der zweite Satz der oben angegebenen Textstelle nicht einfach lauten kann: «Er wusste es besser!»",
+        "format": "selbstkontrolle",
+        "loesung": "Es wäre nicht klar, ob sich «er» auf den Kaufmann oder den Doktor bezieht. (Auch: «Es ist nicht klar, …») Es kommt darauf an, dass dein Satz die Unklarheit benennt: «er» könnte den Kaufmann oder den Doktor meinen. Gleichwertige Sätze gelten auch."
+      },
+      {
+        "id": "b",
+        "frage": "«Sie holten den Kaviar zur Krönung des Festes ...» Formuliere diesen Satz so um, dass er gleich aufgebaut ist wie: «Er, der Doktor, wusste es besser!»\n\nHinweis: Mit «Sie» sind im Lesetext die Erben gemeint.",
+        "format": "text_liste",
+        "loesung": "Sie, die Erben, holten den Kaviar zur Krönung des Festes."
+      }
+    ],
+    "loesungsweg": [
+      "Ein Pronomen wie «er» steht für jemanden, der vorher genannt wurde. Hier kommen zwei Männer in Frage: der Kaufmann aus dem Satz davor und der Doktor. Ohne Zusatz bleibt unklar, wer gemeint ist.",
+      "Der Zusatz «der Doktor» steht direkt hinter dem Pronomen und zwischen zwei Kommas. Er sagt, wer mit «er» gemeint ist.",
+      "Baue den zweiten Satz gleich: Pronomen, Komma, Zusatz, Komma, Rest des Satzes. Mit «Sie» sind die Erben gemeint: Sie, die Erben, holten den Kaviar zur Krönung des Festes."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2022-13",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "13" },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Bilde ausgehend vom Wortstamm (Stamm-Morphem) der **fett** gedruckten Wörter **ein** neues Wort aus derselben Wortfamilie, das in die Lücke passt. Es darf nur ein einziges Wort pro Lücke eingesetzt werden und die Bedeutung des zweiten Satzes muss mit der des ersten Satzes übereinstimmen.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Kaufmann **litt** an Gallenschmerzen.\nSein schmerzhaftes ______ wurde von der Galle verursacht.",
+        "format": "text_liste",
+        "loesung": "Leiden",
+        "falsch": [
+          {
+            "antwort": "Leid",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Gemeint ist die Krankheit, das «Leiden»."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Der Doktor **wendete** alle Geschicklichkeit **auf**, den Kranken zu heilen.\nUnter ______ aller Geschicklichkeit gelang es dem Doktor, den Kranken zu heilen.",
+        "format": "text_liste",
+        "loesung": "Aufwendung",
+        "akzeptiert": ["Anwendung"],
+        "toleriert": ["Aufwand"]
+      },
+      {
+        "id": "c",
+        "frage": "Seine Behandlung war am Schluss mit **Erfolg** gesegnet.\nDie Behandlung war zu guter Letzt ______.",
+        "format": "text_liste",
+        "loesung": "erfolgreich",
+        "akzeptiert": ["erfolggekrönt"],
+        "toleriert": ["erfolgsgekrönt"]
+      },
+      {
+        "id": "d",
+        "frage": "Er starb, weil ihm die Behandlung der Lungenentzündung überflüssig **erschien**.\nEr starb, weil der ______ getrogen hatte.",
+        "format": "text_liste",
+        "loesung": "Schein"
+      },
+      {
+        "id": "e",
+        "frage": "Sein Wappenschild blieb **fleckenlos**.\nSein Wappenschild blieb ______.",
+        "format": "text_liste",
+        "loesung": "unbefleckt"
+      }
+    ],
+    "loesungsweg": [
+      "Suche den Wortstamm des fett gedruckten Wortes. Der Stammvokal darf sich ändern: «litt» gehört zu «leiden», «erschien» zu «scheinen», «wendete auf» zu «wenden».",
+      "Überlege, welche Wortart in die Lücke passt. Nach «Sein schmerzhaftes», «Unter» und «der» braucht es ein Nomen: Leiden, Aufwendung (oder Anwendung), Schein. Nach «war» und «blieb» passt ein Adjektiv: erfolgreich, unbefleckt.",
+      "Die Wörter müssen richtig geschrieben sein, auch gross oder klein. «Leid» gilt als falsch, «Aufwand» und «erfolgsgekrönt» werden toleriert."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2022-14",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "14" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei.\n\nSchreibe nur das Wort, das in die Lücke gehört.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Grundform / Infinitiv: **laden**\nPräsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "ladet"
+      },
+      {
+        "id": "b",
+        "frage": "Grundform / Infinitiv: **laden**\nPräteritum, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "lud"
+      },
+      {
+        "id": "c",
+        "frage": "Präteritum, 3. Person Singular: **es war**\nGrundform / Infinitiv: ______",
+        "format": "text_liste",
+        "loesung": "sein"
+      },
+      {
+        "id": "d",
+        "frage": "Präteritum, 3. Person Singular: **es war**\nPräsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "seid",
+        "toleriert": ["seiet"],
+        "falsch": [
+          {
+            "antwort": "seit",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Die Verbform schreibst du mit d: ihr seid."
+          },
+          {
+            "antwort": "seied",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Richtig ist «seid»."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Grundform / Infinitiv: **lassen**\nPräsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "lasst",
+        "toleriert": ["lasset"]
+      },
+      {
+        "id": "f",
+        "frage": "Grundform / Infinitiv: **lassen**\nPräteritum, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "liess"
+      },
+      {
+        "id": "g",
+        "frage": "Grundform / Infinitiv: **schaffen**\nPräsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "schafft",
+        "toleriert": ["schaffet"]
+      },
+      {
+        "id": "h",
+        "frage": "Grundform / Infinitiv: **schaffen**\nPräteritum, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "schaffte",
+        "akzeptiert": ["schuf"]
+      },
+      {
+        "id": "i",
+        "frage": "Grundform / Infinitiv: **setzen**\nPräsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "setzt",
+        "toleriert": ["setzet"]
+      },
+      {
+        "id": "j",
+        "frage": "Grundform / Infinitiv: **setzen**\nPräteritum, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "setzte"
+      }
+    ],
+    "loesungsweg": [
+      "Die 2. Person Plural im Präsens endet auf -t: ihr lasst, ihr schafft, ihr setzt. Endet der Stamm auf d, kommt ein e dazwischen: ihr ladet.",
+      "«es war» ist das Präteritum von «sein». Dazu gehört «ihr seid» mit d. «seit» mit t ist kein Verb (seit gestern).",
+      "Im Präteritum ändern starke Verben den Stammvokal und haben in der 3. Person Singular keine Endung: er lud, er liess. Schwache Verben hängen -te an: er setzte. Bei «schaffen» gilt beides: sie schaffte und sie schuf."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2022-15",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "15" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ersetze bei den folgenden Begriffen jeweils den ersten Wortbaustein so, dass die **gegenteilige** Bedeutung entsteht. Jeder Wortbaustein darf nur einmal verwendet werden.\n\nBeispiele: **rück**-wärts → **vor**-wärts, **bös**-willig → **gut**-willig\n\nWortbausteine: **aus-**, **zu-**, **miss-**, **ab-**, **ent-**, **a-**, **tief-**, **bös-**, **un-**, **de-**, **be-**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "bewaffnen",
+        "format": "text_liste",
+        "loesung": "entwaffnen",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "gelingen",
+        "format": "text_liste",
+        "loesung": "misslingen",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "verpacken",
+        "format": "text_liste",
+        "loesung": "auspacken",
+        "toleriert": ["entpacken"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "hochmütig",
+        "format": "text_liste",
+        "loesung": "demütig",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "absagen",
+        "format": "text_liste",
+        "loesung": "zusagen",
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Trenne den ersten Wortbaustein ab und probiere die Bausteine der Liste aus: be-waffnen → ent-waffnen, ge-lingen → miss-lingen, ab-sagen → zu-sagen.",
+      "Prüfe, ob das neue Wort wirklich das Gegenteil bedeutet: ver-packen → aus-packen, hoch-mütig → de-mütig.",
+      "Jeder Baustein darf nur einmal vorkommen. «entpacken» wird nur toleriert, wenn du «ent-» nicht schon bei einem anderen Wort gebraucht hast. Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": true
+  }
+]

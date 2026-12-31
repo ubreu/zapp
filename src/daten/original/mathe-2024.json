@@ -1,0 +1,272 @@
+[
+  {
+    "id": "m-2024-01",
+    "fach": "mathe",
+    "thema": "M3",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib das Ergebnis an:\n\n(6.2 · 2024) + (4.2 · 1107) − (3.1 · 4048)\n\nWenn du geschickt rechnest, kannst du den Rechenaufwand stark verringern.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 4649.4,
+        "rechnung": "(6.2 * 2024) + (4.2 * 1107) - (3.1 * 4048)"
+      }
+    ],
+    "loesungsweg": [
+      "Vergleiche das erste und das dritte Produkt: 6.2 ist das Doppelte von 3.1, und 4048 ist das Doppelte von 2024.",
+      "Deshalb ist 6.2 · 2024 = 3.1 · 2 · 2024 = 3.1 · 4048. Das erste und das dritte Produkt heben sich gegenseitig auf.",
+      "Es bleibt nur das zweite Produkt zu berechnen: 4.2 · 1107 = 4649.4"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2024-03",
+    "fach": "mathe",
+    "thema": "M10",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "3" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Oliver und Claudia müssen ihr Auto im Parkhaus lassen. Es stehen ihnen zwei Parkhäuser mit unterschiedlichen Preisen zur Auswahl.\n\n• Parkhaus Zentrum: Die ersten drei Stunden sind gratis, dann 2.50 Fr. für jede weitere Stunde.\n• Parkhaus am Fluss: 4 Fr. für die erste Stunde, dann 1.20 Fr. für jede weitere Stunde.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Oliver schätzt, dass er 12 Stunden parkieren wird. Wie viel müsste er im Parkhaus Zentrum und wie viel im Parkhaus am Fluss bezahlen?",
+        "format": "mehrere_zahlen",
+        "felder": ["Parkhaus Zentrum (Fr.)", "Parkhaus am Fluss (Fr.)"],
+        "loesung": [22.5, 17.2],
+        "rechnung": ["(12 - 3) * 2.50", "4 + (12 - 1) * 1.20"]
+      },
+      {
+        "id": "b",
+        "frage": "Claudia hat 10 Fr. zur Verfügung. Wie lange könnte sie dafür maximal im Parkhaus Zentrum parkieren? Wie lange könnte sie dafür maximal im Parkhaus am Fluss parkieren?",
+        "format": "mehrere_zahlen",
+        "felder": ["Parkhaus Zentrum (h)", "Parkhaus am Fluss (h)"],
+        "loesung": [7, 6],
+        "rechnung": ["3 + 10 / 2.50", "1 + (10 - 4) / 1.20"]
+      }
+    ],
+    "loesungsweg": [
+      "a) Überlege für jedes Parkhaus, wie viele Stunden zum Preis «für jede weitere Stunde» zählen. Zentrum: 12 h − 3 h = 9 h. Am Fluss: 12 h − 1 h = 11 h.",
+      "a) Zentrum: 9 · 2.50 Fr. = 22.50 Fr.",
+      "a) Am Fluss: 11 · 1.20 Fr. = 13.20 Fr. Dazu kommen 4 Fr. für die erste Stunde: 13.20 Fr. + 4 Fr. = 17.20 Fr.",
+      "b) Zentrum: Mit 10 Fr. kann Claudia 10 Fr. : 2.50 Fr. = 4 weitere Stunden bezahlen.",
+      "b) Dazu kommen die drei Gratisstunden: 4 h + 3 h = 7 h im Parkhaus Zentrum.",
+      "b) Am Fluss: Nach der ersten Stunde bleiben 10 Fr. − 4 Fr. = 6 Fr. Das reicht für 6 Fr. : 1.20 Fr. = 5 weitere Stunden, also 5 h + 1 h = 6 h."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2024-04",
+    "fach": "mathe",
+    "thema": "M11",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "a) Abgebildet ist ein Punktmuster aus grauen, schwarzen und weissen Punkten.\n\nb) Im abgebildeten Zahlenstrahl sind die Brüche {{bruch 1 2}} und {{bruch 3 4}} eingezeichnet.",
+    "bild": "bilder/m-2024-04.png",
+    "items": [
+      {
+        "id": "a1",
+        "frage": "Welchen Anteil aller Punkte machen die weissen Punkte aus? Notiere als vollständig gekürzten Bruch.",
+        "format": "bruch",
+        "loesung": { "zaehler": 1, "nenner": 5 },
+        "rechnung": "4 / 20"
+      },
+      {
+        "id": "a2",
+        "frage": "Welchen Anteil aller Punkte machen die grauen Punkte aus? Notiere als vollständig gekürzten Bruch.",
+        "format": "bruch",
+        "loesung": { "zaehler": 1, "nenner": 2 },
+        "rechnung": "10 / 20"
+      },
+      {
+        "id": "a3",
+        "frage": "Welchen Anteil aller Punkte machen die schwarzen Punkte aus? Notiere als vollständig gekürzten Bruch.",
+        "format": "bruch",
+        "loesung": { "zaehler": 3, "nenner": 10 },
+        "rechnung": "6 / 20"
+      },
+      {
+        "id": "b",
+        "frage": "Wie gross ist der Abstand zwischen zwei benachbarten Strichen?",
+        "format": "bruch",
+        "loesung": { "zaehler": 1, "nenner": 24 },
+        "rechnung": "(3/4 - 1/2) / 6"
+      }
+    ],
+    "loesungsweg": [
+      "a1) Zähle zuerst alle Punkte: 4 Reihen mit je 5 Punkten sind 20 Punkte. Davon sind 4 weiss.",
+      "a1) {{bruch 4 20}} = {{bruch 1 5}}",
+      "a2) Von den 20 Punkten sind 10 grau.",
+      "a2) {{bruch 10 20}} = {{bruch 1 2}}",
+      "a3) Von den 20 Punkten sind 6 schwarz.",
+      "a3) {{bruch 6 20}} = {{bruch 3 10}}",
+      "b) Von der Zahl {{bruch 1 2}} zur Zahl {{bruch 3 4}} beträgt der Unterschied {{bruch 1 4}}. Das entspricht sechs Schritten auf dem Zahlenstrahl.",
+      "b) Ein einzelner Schritt misst einen Sechstel davon: {{bruch 1 4}} : 6 = {{bruch 1 24}}"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2024-05",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "5" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Susanne und Markus fahren einander mit dem Fahrrad entgegen. Markus startet in Zürich und Susanne im 870 km entfernten Berlin. Markus fährt mit durchschnittlich 22 km/h und Susanne mit durchschnittlich 18 km/h. Sie fahren beide gleichzeitig los.\n\nAm ersten, zweiten und dritten Tag fahren beide täglich 6 Stunden. Am vierten Tag ist Markus krank und kann nicht weiterfahren. Wie lange muss Susanne am vierten Tag fahren, bis sie beim kranken Markus ankommt? Gib das Resultat in Stunden und Minuten an.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 8, "einheit": "h" },
+          "klein": { "wert": 20, "einheit": "min" }
+        },
+        "auchEinzeln": true,
+        "rechnung": "(870 - 3 * 6 * (22 + 18)) / 18 * 60"
+      }
+    ],
+    "loesungsweg": [
+      "In den ersten drei Tagen fährt Markus 3 · 6 h · 22 km/h = 396 km und Susanne 3 · 6 h · 18 km/h = 324 km.",
+      "Zusammen legen sie 396 km + 324 km = 720 km zurück.",
+      "Susanne muss am vierten Tag also noch 870 km − 720 km = 150 km fahren.",
+      "Susanne legt in 1 Stunde 18 km zurück, also in 10 Minuten 3 km. Für 150 km braucht sie 50 · 10 min = 500 min.",
+      "500 min = 8 h 20 min"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2024-06",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Lara und Emil haben beide einen Garten. Da sie beide vier Sorten Gemüse anpflanzen wollen, unterteilen sie den Garten jeweils in vier rechteckige Beete.",
+    "bild": "bilder/m-2024-06.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Berechne den Umfang von Laras Garten (siehe Figur, nicht massstäblich).",
+        "format": "groesse",
+        "loesung": { "wert": 37, "einheit": "m" },
+        "rechnung": "2 * (15 / (6 / (12 / (18 / 6))) + 12 / (18 / 6) + 18 / 6 + 6 / (12 / (18 / 6)))"
+      },
+      {
+        "id": "b",
+        "frage": "Berechne den Umfang von Emils Garten (siehe Figur, nicht massstäblich).",
+        "format": "groesse",
+        "loesung": { "wert": 60, "einheit": "m" },
+        "rechnung": "2 * 12 + 2 * 18"
+      }
+    ],
+    "loesungsweg": [
+      "a) Bestimme die Seiten der Beete aus Fläche und bekannter Seite. Beginne beim Beet mit 18 m² und gehe im Uhrzeigersinn weiter: 18 m² : 6 m = 3 m, dann 12 m² : 3 m = 4 m.",
+      "a) Weiter mit den unteren Beeten: 6 m² : 4 m = 1.5 m, dann 15 m² : 1.5 m = 10 m.",
+      "a) Der Garten ist unten 10 m + 4 m = 14 m und oben 6 m + 4 m = 10 m breit. Die Stufe links ist also 14 m − 10 m = 4 m breit.",
+      "a) Umfang: (10 m + 4 m) + (1.5 m + 3 m) + (4 m + 6 m) + 3 m + 4 m + 1.5 m = 37 m",
+      "b) Der Umfang ist gleich gross wie derjenige des Rechtecks ohne Einbuchtung: Die beiden Seiten der Einbuchtung sind zusammen so lang wie die fehlende Ecke.",
+      "b) 2 · 12 m + 2 · 18 m = 60 m"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2024-08",
+    "fach": "mathe",
+    "thema": "M4",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Welches Wertepaar ist zu den anderen drei Wertepaaren **nicht** proportional?\n\nVerändere anschliessend von diesem Wertepaar den Wert auf der rechten Seite so, dass auch dieses Wertepaar proportional zu den anderen drei Wertepaaren ist.",
+    "tabelle": [
+      ["a)", "b)"],
+      ["1.6 dl — 800 g", "40 s — 120 km"],
+      ["4.8 dl — 2 kg 400 g", "4 min — 1200 km"],
+      ["2.4 l — 12 kg 500 g", "15 min — 4500 km"],
+      ["19.2 l — 96 kg", "120 min — 36'000 km"]
+    ],
+    "items": [
+      {
+        "id": "a1",
+        "frage": "Welches Wertepaar in Spalte a) ist nicht proportional?",
+        "format": "auswahl",
+        "optionen": ["1.6 dl — 800 g", "4.8 dl — 2 kg 400 g", "2.4 l — 12 kg 500 g", "19.2 l — 96 kg"],
+        "loesung": 2
+      },
+      {
+        "id": "a2",
+        "frage": "Wie muss der Wert auf der rechten Seite dieses Wertepaars in Spalte a) lauten?",
+        "format": "groesse",
+        "loesung": { "wert": 12, "einheit": "kg" },
+        "rechnung": "2.4 * 10 / 1.6 * 800 / 1000"
+      },
+      {
+        "id": "b1",
+        "frage": "Welches Wertepaar in Spalte b) ist nicht proportional?",
+        "format": "auswahl",
+        "optionen": ["40 s — 120 km", "4 min — 1200 km", "15 min — 4500 km", "120 min — 36'000 km"],
+        "loesung": 0
+      },
+      {
+        "id": "b2",
+        "frage": "Wie muss der Wert auf der rechten Seite dieses Wertepaars in Spalte b) lauten?",
+        "format": "groesse",
+        "loesung": { "wert": 200, "einheit": "km" },
+        "rechnung": "1200 * 40 / (4 * 60)"
+      }
+    ],
+    "loesungsweg": [
+      "a1) Vergleiche die Zeilen miteinander. Von der ersten zur zweiten Zeile, von 1.6 dl zu 4.8 dl, ist es das 3-Fache. Das passt: 3 · 800 g = 2400 g = 2 kg 400 g.",
+      "a1) Von der zweiten zur dritten Zeile, von 4.8 dl zu 2.4 l = 24 dl, ist es das 5-Fache. Aber 5 · 2 kg 400 g ergibt nicht 12 kg 500 g. Das dritte Wertepaar ist nicht proportional.",
+      "a2) Weil 24 dl das 5-Fache von 4.8 dl ist, muss auch der Wert rechts das 5-Fache sein.",
+      "a2) 5 · 2 kg 400 g = 12 kg",
+      "b1) Von der ersten zur zweiten Zeile, von 40 s zu 4 min = 240 s, ist es das 6-Fache. Aber 6 · 120 km = 720 km und nicht 1200 km. Eines der beiden Paare passt nicht.",
+      "b1) Von der zweiten zur vierten Zeile, von 4 min zu 120 min, ist es das 30-Fache. Das passt: 30 · 1200 km = 36'000 km. Also ist das erste Wertepaar nicht proportional.",
+      "b2) 40 s sind ein Sechstel von 4 min. Der Wert rechts muss also ein Sechstel von 1200 km sein.",
+      "b2) 1200 km : 6 = 200 km"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2024-09",
+    "fach": "mathe",
+    "thema": "M9",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "9" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "In dieser Aufgabe geht es um Zahlenmauern, die durch Addition entstanden sind. Im Beispiel bestehen die drei Basissteine nur aus den Ziffern 2 und 5 und der Deckstein besteht nur aus den Ziffern 1 und 9.",
+    "bild": "bilder/m-2024-09.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Ergänze die dreistöckige Zahlenmauer a).",
+        "format": "mehrere_zahlen",
+        "felder": ["A", "B", "C"],
+        "loesung": [777, 434, 344],
+        "rechnung": ["1555 - 778", "1555 - 778 - 343", "778 - (1555 - 778 - 343)"]
+      },
+      {
+        "id": "b",
+        "frage": "Ergänze die dreistöckige Zahlenmauer b) so, dass die drei Basissteine nur aus den Ziffern 1 und 2 bestehen und der Deckstein nur aus den Ziffern 7 und 5 besteht.",
+        "format": "mehrere_zahlen",
+        "felder": ["A", "B", "C", "D"],
+        "loesung": [324, 212, 221, 757],
+        "rechnung": ["112 + 212", "433 - 221", "433 - 212", "112 + 212 + 433"]
+      }
+    ],
+    "loesungsweg": [
+      "a) Jeder Stein ist die Summe der beiden Steine darunter. Rechne von oben nach unten: A und 778 ergeben zusammen 1555.",
+      "a) A = 1555 − 778 = 777",
+      "a) B = 777 − 343 = 434",
+      "a) C = 778 − 434 = 344",
+      "b) B und C ergeben zusammen 433 und bestehen nur aus den Ziffern 1 und 2. Dafür kommen nur vier Kombinationen in Frage: 211 und 222, 212 und 221, 221 und 212, 222 und 211.",
+      "b) Das ergibt für A = 112 + B die Zahlen 323, 324, 333 oder 334.",
+      "b) Für den Deckstein D = A + 433 ergibt das 756, 757, 766 oder 767.",
+      "b) Nur 757 besteht aus den Ziffern 7 und 5. Also ist B = 212, C = 221, A = 324 und D = 757."
+    ],
+    "geprueft": true
+  }
+]

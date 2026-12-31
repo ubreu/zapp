@@ -1,0 +1,320 @@
+[
+  {
+    "id": "m-2023-01",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Bestimme die fehlende Zahl im Kästchen.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "2 · □ kg + 536 kg = 1.24 t",
+        "format": "zahl",
+        "loesung": 352,
+        "einheit": "kg",
+        "rechnung": "(1.24 * 1000 - 536) / 2"
+      },
+      {
+        "id": "b",
+        "frage": "({{bruch 5 9}} von 2 h 33 min) − □ min = {{bruch 3 5}} h",
+        "format": "zahl",
+        "loesung": 49,
+        "einheit": "min",
+        "rechnung": "5 / 9 * (2 * 60 + 33) - 3 / 5 * 60"
+      }
+    ],
+    "loesungsweg": [
+      "a) Wandle in kg um: 1.24 t = 1240 kg",
+      "a) Ziehe die 536 kg ab: 1240 kg − 536 kg = 704 kg",
+      "a) 2 · □ kg = 704 kg, also □ = 704 : 2 = 352",
+      "b) Wandle in Minuten um: 2 h 33 min = 153 min und {{bruch 3 5}} h = 36 min",
+      "b) {{bruch 5 9}} von 153 min: 153 min : 9 = 17 min und 5 · 17 min = 85 min",
+      "b) □ min = 85 min − 36 min = 49 min, also □ = 49"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-02",
+    "fach": "mathe",
+    "thema": "M10",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "2" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Die folgende Tabelle zeigt die Distanzen und Zeiten für die jeweils schnellsten Verbindungen.",
+    "tabelle": [
+      ["", "Zürich – Paris: Distanz", "Zürich – Paris: Reisezeit", "Zürich – Brüssel: Distanz", "Zürich – Brüssel: Reisezeit"],
+      ["Luftlinie", "488 km", "x", "493 km", "x"],
+      ["Flugzeug", "490 km", "1 h 15 min", "500 km", "1 h 15 min"],
+      ["Zug", "575 km", "4 h 10 min", "848 km", "6 h 50 min"],
+      ["Auto", "640 km", "6 h 40 min", "632 km", "7 h 15 min"]
+    ],
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der schnellste Weg mit dem Zug von Zürich nach Brüssel führt über Paris. Wie weit ist demnach die Distanz von Paris nach Brüssel mit dem Zug?",
+        "format": "groesse",
+        "loesung": { "wert": 273, "einheit": "km" },
+        "rechnung": "848 - 575"
+      },
+      {
+        "id": "b",
+        "frage": "Wie viele km/h beträgt die Durchschnittsgeschwindigkeit eines Fluges von Zürich nach Brüssel?",
+        "format": "zahl",
+        "loesung": 400,
+        "einheit": "km/h",
+        "rechnung": "500 / (1 + 15 / 60)"
+      },
+      {
+        "id": "c",
+        "frage": "Wie viele Minuten könnte ein Auto auf der Fahrt von Zürich nach Brüssel einsparen, wenn es gleich schnell fahren könnte wie ein Auto auf der Fahrt von Zürich nach Paris?",
+        "format": "zahl",
+        "loesung": 40,
+        "einheit": "min",
+        "rechnung": "(7 * 60 + 15) - 632 / (640 / (6 * 60 + 40))"
+      }
+    ],
+    "loesungsweg": [
+      "a) Der Zug nach Brüssel fährt zuerst die Strecke Zürich – Paris. Ziehe sie von der ganzen Strecke ab: 848 km − 575 km = 273 km",
+      "b) Das Flugzeug braucht für 500 km 1 h 15 min, das sind 75 min. In 15 min fliegt es also 100 km.",
+      "b) In 60 min fliegt es 4 · 100 km = 400 km. Die Durchschnittsgeschwindigkeit beträgt 400 km/h.",
+      "c) Das Auto nach Paris braucht für 640 km 6 h 40 min, das sind 400 min. Es legt also in 5 min 8 km zurück.",
+      "c) Für die 632 km nach Brüssel bräuchte es so 632 : 8 = 79 mal 5 min, das sind 395 min.",
+      "c) Tatsächlich braucht das Auto nach Brüssel 7 h 15 min, das sind 435 min. Es könnte 435 min − 395 min = 40 min einsparen."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-03",
+    "fach": "mathe",
+    "thema": "M11",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "3" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Du siehst zwei Abbildungen mit Rechtecken, deren Seiten auf den Linien der Häuschen liegen. Darin ist je eine Figur grau eingezeichnet.",
+    "bild": "bilder/m-2023-03.png",
+    "items": [
+      {
+        "id": "a1",
+        "frage": "Welchem Bruchteil des Rechtecks entspricht der graue Teil A? Gib deine Antwort als vollständig gekürzten Bruch an.",
+        "format": "bruch",
+        "loesung": { "zaehler": 4, "nenner": 15 },
+        "rechnung": "(2 * 3 + 2 * 2 / 2) / (6 * 5)"
+      },
+      {
+        "id": "a2",
+        "frage": "Welchem Bruchteil des Rechtecks entspricht der graue Teil B? Gib deine Antwort als vollständig gekürzten Bruch an.",
+        "format": "bruch",
+        "loesung": { "zaehler": 1, "nenner": 2 },
+        "rechnung": "30 / (2 * 6 * 5)"
+      },
+      {
+        "id": "b",
+        "frage": "Nun ist nur das Teilstück gezeichnet, das {{bruch 3 5}} von einem Rechteck ausmachen soll. Berechne die Anzahl Häuschen des Rechtecks.",
+        "format": "zahl",
+        "loesung": 20,
+        "einheit": "Häuschen",
+        "rechnung": "(4 + 2) * 4 / 2 / 3 * 5"
+      }
+    ],
+    "loesungsweg": [
+      "a1) Zähle die Häuschen: Das Rechteck besteht aus 6 · 5 = 30 Häuschen.",
+      "a1) Die Figur A entspricht 8 Häuschen, also {{bruch 8 30}} = {{bruch 4 15}}",
+      "a2) Zähle in halben Häuschen: Das Rechteck besteht aus 60 halben Häuschen.",
+      "a2) Die Figur B entspricht 30 halben Häuschen, also {{bruch 30 60}} = {{bruch 15 30}} = {{bruch 1 2}}",
+      "b) Zähle die Häuschen des Teilstücks: Es besteht aus 12 Häuschen.",
+      "b) {{bruch 3 5}} sind 12 Häuschen, {{bruch 1 5}} ist 12 : 3 = 4 Häuschen.",
+      "b) {{bruch 5 5}} sind 5 · 4 = 20 Häuschen. Das Rechteck besteht aus 20 Häuschen."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-04",
+    "fach": "mathe",
+    "thema": "M3",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Sind die folgenden Aussagen richtig oder falsch? Beachte, dass die Aufgabe gelöst werden soll, ohne dass die Rechnungen ausgeführt werden. Es ist keine Begründung und kein Lösungsweg notwendig.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "90 · 568.1 = 100 · 568.1 − 10 · 568.1",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "7895.21 − 168.7 + 31.3 = 7895.21 − 200",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "89.65 · 6.3 = 6.3 · 89.65",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 0
+      },
+      {
+        "id": "d",
+        "frage": "871.9 : 75 : 3 = 871.9 : 25",
+        "format": "auswahl",
+        "optionen": ["richtig", "falsch"],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "a) Vergleiche, wie oft 568.1 gerechnet wird: links 90-mal, rechts 100-mal minus 10-mal.",
+      "a) 100 − 10 = 90, auf beiden Seiten steht also 90 · 568.1. Die Aussage ist richtig.",
+      "b) Schau, was links mit 7895.21 geschieht: Es werden 168.7 abgezogen und danach 31.3 dazugezählt.",
+      "b) Das ist gleich viel wie 168.7 − 31.3 = 137.4 abziehen, nicht 200. Die Aussage ist falsch.",
+      "c) Auf beiden Seiten stehen dieselben Faktoren, nur vertauscht. Beim Malrechnen darfst du die Faktoren vertauschen. Die Aussage ist richtig.",
+      "d) Wer zuerst durch 75 und dann durch 3 teilt, teilt insgesamt durch 75 · 3.",
+      "d) 75 · 3 = 225, nicht 25. Die Aussage ist falsch."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-06",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "In der Abbildung siehst du das Netz eines Quaders.\n\nHinweis: Das Netz ist nicht massstäblich.",
+    "bild": "bilder/m-2023-06.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Wie viele cm³ beträgt das Volumen des zusammengefalteten Quaders?",
+        "format": "zahl",
+        "loesung": 8000,
+        "einheit": "cm³",
+        "rechnung": "(56 - 2 * 8) * (65 - (56 - 2 * 8)) * 8"
+      }
+    ],
+    "loesungsweg": [
+      "Die 56 cm bestehen aus der Länge des grossen Rechtecks und zwei Streifen von je 8 cm.",
+      "Länge des grossen Rechtecks: 56 cm − 2 · 8 cm = 40 cm",
+      "Die 65 cm bestehen aus dem Streifen oben links, der gleich lang ist wie das grosse Rechteck (40 cm), und der Breite des grossen Rechtecks: 65 cm − 40 cm = 25 cm",
+      "Der Quader ist 40 cm lang, 25 cm breit und 8 cm hoch. Volumen: 40 · 25 · 8 = 8000 cm³"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-07",
+    "fach": "mathe",
+    "thema": "M9",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "7" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Ein Rechenquadrat besteht aus ganzen Zahlen grösser als 0. Die Zahl in der Mitte ist die Summe der vier Zahlen in den grauen Dreiecken. Jede Zahl in einem grauen Dreieck ist die Summe der beiden Zahlen in den angrenzenden weissen Dreiecken. Links in der Abbildung hast du ein Beispiel eines Rechenquadrates.",
+    "bild": "bilder/m-2023-07.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Ergänze die fehlenden fünf Zahlen (A bis E) im Rechenquadrat a).",
+        "format": "mehrere_zahlen",
+        "felder": ["A", "B", "C", "D", "E"],
+        "loesung": [7, 12, 10, 13, 11],
+        "rechnung": [
+          "46 / 2 - 3 - 8 - 5",
+          "46 / 2 - 3 - 8 - 5 + 5",
+          "46 / 2 - 3 - 8 - 5 + 3",
+          "5 + 8",
+          "3 + 8"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Ergänze die fehlenden sechs Zahlen (A bis F) im Rechenquadrat b). A und C sind ungerade, und alle neun Zahlen des Rechenquadrats sind verschieden.",
+        "format": "mehrere_zahlen",
+        "felder": ["A", "B", "C", "D", "E", "F"],
+        "loesung": [1, 6, 5, 3, 12, 9],
+        "rechnung": [
+          "30 / 2 - 2 - 7 - 5",
+          "30 / 2 - 2 - 7",
+          "30 / 2 - 2 - 7 - 1",
+          "1 + 2",
+          "5 + 7",
+          "2 + 7"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) Zwei Zahlen kannst du sofort eintragen: D = 5 + 8 = 13 und E = 3 + 8 = 11.",
+      "a) Jede Eckzahl steckt in zwei grauen Zahlen. Die Zahl in der Mitte ist darum das Doppelte der Summe der vier Eckzahlen: 2 · (3 + 8 + 5 + A) = 46, die Eckzahlen ergeben zusammen 23.",
+      "a) A = 23 − 3 − 8 − 5 = 7",
+      "a) B = 7 + 5 = 12 und C = 7 + 3 = 10. Probe: 12 + 10 + 13 + 11 = 46",
+      "b) Die Summe der vier Eckzahlen muss 30 : 2 = 15 betragen. Für die beiden oberen Eckzahlen A und C bleibt 15 − 2 − 7 = 6.",
+      "b) A und C sind ungerade und ergeben zusammen 6: In Frage kommen 1 und 5, 3 und 3 oder 5 und 1. 3 und 3 fällt weg, weil alle Zahlen verschieden sind.",
+      "b) Mit A = 5 und C = 1 wäre D = 5 + 2 = 7, aber die 7 steht schon unten rechts. Also ist A = 1 und C = 5.",
+      "b) B = 1 + 5 = 6, D = 1 + 2 = 3, E = 5 + 7 = 12 und F = 2 + 7 = 9. Alle neun Zahlen sind verschieden."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-08",
+    "fach": "mathe",
+    "thema": "M7",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Gabeln werden in Packungen zu 4 Stück verkauft und Messer in Packungen zu 6 Stück. Ein Wirt möchte gleich viele Stück Messer wie Gabeln kaufen. Dazu kauft er 13 Packungen Gabeln mehr als Packungen Messer.\n\nWie viele Stück Gabeln hat der Wirt gekauft?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 156,
+        "einheit": "Gabeln",
+        "rechnung": "13 * 4 / (6 - 4) * 6"
+      }
+    ],
+    "loesungsweg": [
+      "Die Anzahl Gabeln und Messer ist gleich. Sie muss ein Vielfaches von 4 und von 6 sein, also ein Vielfaches von 12.",
+      "Für genau 12 Gabeln und 12 Messer braucht es 12 : 4 = 3 Packungen Gabeln und 12 : 6 = 2 Packungen Messer. Das ist 1 Packung Gabeln mehr.",
+      "Der Wirt kauft aber 13 Packungen Gabeln mehr. Er kauft also 13-mal so viel: 13 · 12 = 156.",
+      "Probe: 156 : 4 = 39 Packungen Gabeln und 156 : 6 = 26 Packungen Messer, 39 − 26 = 13. Der Wirt hat 156 Gabeln gekauft."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2023-09",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "9" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "In der Abbildung überschneiden sich ein Quadrat und ein Rechteck in einem rechteckigen Gebiet (in der Abbildung grau), sodass drei Teilfiguren entstehen. Die drei Teilfiguren haben alle denselben Flächeninhalt.\n\nHinweis: Die Abbildung ist nicht massstäblich.",
+    "bild": "bilder/m-2023-09.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Bestimme den Flächeninhalt des grauen Rechtecks.",
+        "format": "groesse",
+        "loesung": { "wert": 18, "einheit": "cm²" },
+        "rechnung": "6 * 6 / 2"
+      },
+      {
+        "id": "b",
+        "frage": "Berechne den Umfang der Gesamtfigur (in der Abbildung fett ausgezogen).",
+        "format": "groesse",
+        "loesung": { "wert": 31.4, "einheit": "cm" },
+        "rechnung": "2 * (2 + 5) + 2 * (6 + 6 * 6 / 5 - 6 * 6 / 2 / (6 - 2))"
+      }
+    ],
+    "loesungsweg": [
+      "a) Das Quadrat hat den Flächeninhalt 6 cm · 6 cm = 36 cm². Es besteht aus zwei Teilfiguren mit demselben Flächeninhalt.",
+      "a) Das graue Rechteck ist die Hälfte davon: 36 cm² : 2 = 18 cm²",
+      "b) Das graue Rechteck hat die Länge 6 cm − 2 cm = 4 cm. Seine Breite beträgt dann 18 cm² : 4 cm = 4.5 cm.",
+      "b) Das grosse Rechteck besteht auch aus zwei Teilfiguren zu 18 cm², sein Flächeninhalt ist 36 cm². Seine Breite beträgt 36 cm² : 5 cm = 7.2 cm.",
+      "b) Die Gesamtfigur ist 2 cm + 5 cm = 7 cm hoch und 6 cm + 7.2 cm − 4.5 cm = 8.7 cm breit. Die Stufen ändern den Umfang nicht.",
+      "b) Umfang: 2 · 7 cm + 2 · 8.7 cm = 31.4 cm"
+    ],
+    "geprueft": true
+  }
+]

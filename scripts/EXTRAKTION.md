@@ -13,6 +13,15 @@ JSON. Grundlage ist `gymi-lernapp-spec.md`, Abschnitte 2 bis 4, 6 und 8.
 Vorlagen: `src/modell/typen.ts` (alle Felder, mit Kommentaren) und
 `src/daten/beispiele.json` (ein Beispiel pro Antwortformat).
 
+## Dateien
+
+| Jahr | Mathematik | Deutsch |
+|---|---|---|
+| 2011 bis 2014 | `aufnahmepruefung-langgymnasium-zuerich-JJJJ-mathematik.pdf`, `…-mathematik-loesungen.pdf` | `…-JJJJ-deutsch.pdf`, `…-deutsch-loesungen.pdf` |
+| 2021 | `2021_mathematik_aufgaben.pdf`, `2021_mathematik_loesungen.pdf` (beide ein Scan ohne Textebene) | `2021_sprachpruefung_aufgaben.pdf`, `2021_sprachpruefung_loesung.pdf` |
+| 2022 | `2022_mathematik_aufgaben.pdf`, `2022_mathematik_loesungen.pdf` | `2022_sprachpruefung_lg.pdf`, `2022_sprachpruefung_loesung_lg.pdf` |
+| 2023, 2024 | `JJJJ_mathematik_aufgaben_lg.pdf`, `JJJJ_mathematik_loesungen_lg.pdf` | `JJJJ_sprachpruefung_lg.pdf`, `JJJJ_sprachpruefung_loesung_lg.pdf` |
+
 ## Seiten lesen
 
 Die Seiten werden **als Bild gelesen**, nicht über die Textebene. Brüche, gemischte Zahlen,
@@ -70,6 +79,16 @@ Rechnerische Geometrie mit Zahlen (Umfang, Fläche, Volumen) gehört dazu (Thema
 Eine Prüfungsaufgabe ist eine `Aufgabe`. Hat sie mehrere Fragen oder Resultate, erhält jede
 ein eigenes Item mit `frage`.
 
+Ab 2021 haben die Aufgaben Teilaufgaben a, b, c mit einzelnen Punkten. Jede Teilaufgabe ist
+ein Item (`"a"`, `"b"`, `"c"`). Der gemeinsame Einleitungstext steht in `text`, die Frage der
+Teilaufgabe in `frage`. Verlangt eine Teilaufgabe mehrere Resultate, ist sie ein Item im
+Format `mehrere_zahlen`, oder sie wird in zwei Items geteilt (`"b1"`, `"b2"`). Fällt eine
+Teilaufgabe weg (Zeichnen, Konstruieren), bleiben die übrigen erhalten, sofern sie ohne die
+weggelassene lösbar sind. Im Bericht erwähnen.
+
+Text und Fragen bleiben knapp wie im Original: Die Aufgabe muss auf dem iPad ohne Scrollen
+Platz haben. Lange Einleitungen nicht ausschmücken.
+
 | Kürzel | Thema |
 |---|---|
 | M1 | Rechnen mit Grössen und Einheiten |
@@ -121,9 +140,14 @@ Validierungsskript rechnet ihn exakt nach.
 ### Lösungsweg
 
 `loesungsweg` sind 2 bis 6 kurze Schritte, die ein Kind der 6. Klasse nachvollziehen kann.
-Der letzte Schritt nennt das Resultat. Die Lösungen 2011, 2013 und 2014 sind einseitige
-Resultatlisten: Der Weg wird selbst hergeleitet und muss das offizielle Resultat ergeben.
-2012 gibt es ein ausführliches Korrekturschema, der Weg folgt diesem.
+Der letzte Schritt nennt das Resultat. Die Lösungen 2011, 2013, 2014, 2021 und 2022 sind
+einseitige Resultatlisten: Der Weg wird selbst hergeleitet und muss das offizielle Resultat
+ergeben. 2012, 2023 und 2024 gibt es ein ausführliches Korrekturschema, der Weg folgt diesem.
+
+Hat die Aufgabe mehrere Items, beginnt **jeder** Schritt mit der ID seines Items und einer
+Klammer: `"a) 561 min : 17 = 33 min"`, `"b) …"` (Muster: `m-2013-01`). Pro Item sind es
+1 bis 4 Schritte. Die App zeigt den ersten Schritt eines Items als Tipp, sofern das Item
+mehr als einen Schritt hat. Der erste Schritt verrät deshalb nicht schon das Resultat.
 
 **Stimmt die eigene Rechnung nicht mit dem offiziellen Resultat überein: nicht anpassen,
 sondern im Bericht melden.**

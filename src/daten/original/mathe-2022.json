@@ -1,0 +1,231 @@
+[
+  {
+    "id": "m-2022-01",
+    "fach": "mathe",
+    "thema": "M3",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib das Ergebnis an:\n\n(12.32 · 56) − 100.8 + (19 · 4.2) + (56 · 7.68)\n\nWenn du geschickt rechnest, kannst du den Rechenaufwand stark verringern.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 1099,
+        "rechnung": "(12.32 * 56) - 100.8 + (19 * 4.2) + (56 * 7.68)"
+      }
+    ],
+    "loesungsweg": [
+      "Zwei Produkte haben den Faktor 56. Fasse sie zusammen: (12.32 · 56) + (56 · 7.68) = 56 · (12.32 + 7.68) = 56 · 20",
+      "56 · 20 = 1'120",
+      "19 · 4.2 = 79.8",
+      "Zusammen: 1'120 − 100.8 + 79.8 = 1'120 − 21 = 1'099"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2022-02",
+    "fach": "mathe",
+    "thema": "M10",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "2" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "**Klima**\n\nDer Monat Juli hat 31 Tage. In der folgenden Tabelle sind Hitzetage und Regentage immer verschiedene Tage.",
+    "tabelle": [
+      ["Kanton Zürich", "Juli 2014", "Juli 2015", "Juli 2021"],
+      ["Anzahl Hitzetage", "?", "16", "0"],
+      ["Anzahl Regentage", "20", "9", "20"],
+      ["Anzahl Tropennächte", "0", "5", "0"],
+      ["durchschnittliche Temperatur", "17.5 °C", "?", "17.6 °C"]
+    ],
+    "items": [
+      {
+        "id": "a",
+        "frage": "Die Anzahl Hitzetage im Juli 2014 beträgt {{bruch 1 8}} der Hitzetage im Juli 2015. Wie viele Hitzetage gab es im Juli 2014?",
+        "format": "zahl",
+        "loesung": 2,
+        "einheit": "Hitzetage",
+        "rechnung": "16 * (1/8)"
+      },
+      {
+        "id": "b",
+        "frage": "Wie viele Tage im Juli der drei Jahre 2014, 2015 und 2021 waren insgesamt weder Hitzetage noch Regentage?",
+        "format": "zahl",
+        "loesung": 26,
+        "einheit": "Tage",
+        "rechnung": "(31 - 16 * (1/8) - 20) + (31 - 16 - 9) + (31 - 0 - 20)"
+      },
+      {
+        "id": "c",
+        "frage": "Der Mittelwert der drei Durchschnittstemperaturen beträgt 19.1 °C. Wie viele Grad Celsius beträgt die Durchschnittstemperatur im Juli 2015?",
+        "format": "zahl",
+        "loesung": 22.2,
+        "einheit": "°C",
+        "rechnung": "3 * 19.1 - 17.5 - 17.6"
+      }
+    ],
+    "loesungsweg": [
+      "a) Im Juli 2015 gab es 16 Hitzetage. Gesucht ist {{bruch 1 8}} davon.",
+      "a) 16 : 8 = 2 Hitzetage",
+      "b) Zähle für jedes Jahr Hitzetage und Regentage von den 31 Tagen ab. Juli 2014: 31 − 2 − 20 = 9 Tage",
+      "b) Juli 2015: 31 − 16 − 9 = 6 Tage. Juli 2021: 31 − 0 − 20 = 11 Tage",
+      "b) Insgesamt: 9 + 6 + 11 = 26 Tage",
+      "c) Der Mittelwert ist die Summe geteilt durch 3. Die drei Temperaturen ergeben zusammen also 3 · 19.1 °C = 57.3 °C.",
+      "c) Juli 2015: 57.3 °C − 17.5 °C − 17.6 °C = 22.2 °C"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2022-04",
+    "fach": "mathe",
+    "thema": "M11",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "In der Zehnuhrpause liegen Brezel bereit. {{bruch 3 5}} der Brezel sind mit Butter bestrichen, die restlichen nicht. Nur {{bruch 3 7}} von den Butterbrezeln werden gegessen. Daher bleiben 12 Butterbrezel übrig.\n\nWie viele Brezel lagen insgesamt zu Beginn der Pause bereit?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 35,
+        "einheit": "Brezel",
+        "rechnung": "12 / (1 - 3/7) / (3/5)"
+      }
+    ],
+    "loesungsweg": [
+      "{{bruch 3 7}} der Butterbrezel werden gegessen, also bleiben {{bruch 4 7}} der Butterbrezel übrig. Das sind 12 Stück.",
+      "{{bruch 1 7}} der Butterbrezel sind 12 : 4 = 3 Stück. Alle Butterbrezel: 7 · 3 = 21",
+      "Die 21 Butterbrezel sind {{bruch 3 5}} aller Brezel. {{bruch 1 5}} aller Brezel sind 21 : 3 = 7 Stück.",
+      "Alle Brezel: 5 · 7 = 35"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2022-05",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "5" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Gabriela und Daria machen einen Ausflug ins Technorama. Gemeinsam laufen sie um 8.00 Uhr mit einer Geschwindigkeit von 6 km/h zur Tramstation los. Nach drei Minuten bemerkt Daria, dass sie ihr Portemonnaie vergessen hat. Sie übergibt ihren Rucksack Gabriela und rennt nach Hause zurück, um das Portemonnaie zu holen. Gabriela läuft mit einer Geschwindigkeit von 6 km/h weiter und erreicht die Tramstation um 8.15 Uhr. Daria trifft ausser Atem gleichzeitig ein.\n\nMit welcher durchschnittlichen Geschwindigkeit war Daria seit ihrer Umkehr unterwegs? Gib das Resultat in km/h an.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 9,
+        "einheit": "km/h",
+        "rechnung": "(6 * 3/60 + 6 * 15/60) / ((15 - 3) / 60)"
+      }
+    ],
+    "loesungsweg": [
+      "Gabriela läuft von 8.00 Uhr bis 8.15 Uhr, also 15 Minuten lang mit 6 km/h. In 60 min schafft sie 6 km, in 15 min also 6 km : 4 = 1.5 km. So weit ist es von zu Hause bis zur Tramstation.",
+      "In den ersten 3 Minuten kommen beide 6 km : 20 = 0.3 km weit, denn 3 min sind ein Zwanzigstel einer Stunde.",
+      "Daria rennt 0.3 km nach Hause zurück und dann 1.5 km bis zur Tramstation: 0.3 km + 1.5 km = 1.8 km",
+      "Dafür hat sie 15 min − 3 min = 12 min Zeit.",
+      "12 min sind ein Fünftel einer Stunde. In einer Stunde käme Daria 5 · 1.8 km = 9 km weit. Ihre Geschwindigkeit ist 9 km/h."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2022-06",
+    "fach": "mathe",
+    "thema": "M11",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Auf dem Zahlenstrahl sind zwei Zahlen A und B markiert.",
+    "bild": "bilder/m-2022-06.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Bestimme A und B. Welche Zahl liegt genau in der Mitte von A und B?",
+        "format": "mehrere_zahlen",
+        "felder": ["A", "B", "Mitte"],
+        "loesung": [5.93, 5.98, 5.955],
+        "rechnung": [
+          "5.9 + 3 * (6 - 5.9) / 10",
+          "5.9 + 8 * (6 - 5.9) / 10",
+          "((5.9 + 3 * (6 - 5.9) / 10) + (5.9 + 8 * (6 - 5.9) / 10)) / 2"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Auf einem anderen Zahlenstrahl ist die Strecke von C = 4.8 bis D = 5.1 eingezeichnet.\n\nWelche Zahl liegt dreimal so weit von C entfernt wie von D?",
+        "format": "zahl",
+        "loesung": 5.025,
+        "rechnung": "4.8 + (5.1 - 4.8) / (3 + 1) * 3"
+      }
+    ],
+    "loesungsweg": [
+      "a) Zwischen 5.9 und 6 liegen 10 gleich lange Abschnitte. Ein Abschnitt ist 0.1 : 10 = 0.01 lang.",
+      "a) A liegt 3 Abschnitte nach 5.9: A = 5.93. B liegt 8 Abschnitte nach 5.9: B = 5.98.",
+      "a) Von A bis B sind es 0.05. Die Mitte liegt die Hälfte davon nach A: 5.93 + 0.025 = 5.955",
+      "b) Von C bis D sind es 5.1 − 4.8 = 0.3. Die gesuchte Zahl liegt auf dieser Strecke und teilt sie in 3 Teile auf der Seite von C und 1 Teil auf der Seite von D. Das sind zusammen 4 gleiche Teile.",
+      "b) Ein Teil: 0.3 : 4 = 0.075",
+      "b) 3 Teile nach C: 4.8 + 3 · 0.075 = 4.8 + 0.225 = 5.025"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2022-07",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "7" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Maxim und Noah bringen zu einer Geburtstagsparty je ein Paket vorbei, das wie in der Skizze mit einer Schnur gebunden ist.",
+    "bild": "bilder/m-2022-07.png",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Bei Maxims Paket ist A = 15 cm, B = 25 cm und C = 6 cm. Das Paket wurde mit einer 160 cm langen Schnur gebunden. Wie viele Zentimeter der Schnur blieben für die Masche übrig?",
+        "format": "zahl",
+        "loesung": 56,
+        "einheit": "cm",
+        "rechnung": "160 - (2 * 25 + 2 * 6) - (2 * 15 + 2 * 6)"
+      },
+      {
+        "id": "b",
+        "frage": "Bei Noahs Paket ist A = 20 cm und B = 30 cm und das Paket hat ein Volumen von 3 dm³. Wie lang ist C?",
+        "format": "groesse",
+        "loesung": { "wert": 5, "einheit": "cm" },
+        "rechnung": "3 * 1000 / (20 * 30)"
+      }
+    ],
+    "loesungsweg": [
+      "a) Die Schnur läuft zweimal rund um das Paket. Die eine Runde führt zweimal über B und zweimal über C: 2 · 25 cm + 2 · 6 cm = 62 cm",
+      "a) Die andere Runde führt zweimal über A und zweimal über C: 2 · 15 cm + 2 · 6 cm = 42 cm",
+      "a) Um das Paket liegen 62 cm + 42 cm = 104 cm Schnur.",
+      "a) Für die Masche bleiben 160 cm − 104 cm = 56 cm.",
+      "b) Rechne das Volumen in cm³ um: 3 dm³ = 3'000 cm³",
+      "b) Grundfläche: 20 cm · 30 cm = 600 cm²",
+      "b) Volumen geteilt durch Grundfläche: C = 3'000 cm³ : 600 cm² = 5 cm"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2022-08",
+    "fach": "mathe",
+    "thema": "M6",
+    "quelle": { "art": "original", "jahr": 2022, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "An einem kalten Wintertag lässt Frau Donatsch von ihrer Tochter Flurina ein warmes Bad einlaufen. Sie wundert sich, dass die 150 l-Wanne nach 20 Minuten erst zu {{bruch 2 3}} gefüllt ist. Da bemerkt sie, dass der Abfluss nicht richtig verschlossen ist. Das holt Frau Donatsch nun schnell nach und zwei Minuten später kann sie ihr Vollbad geniessen.\n\nWie viele Liter Wasser sind in den ersten 20 Minuten unnötigerweise abgeflossen?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 400,
+        "einheit": "l",
+        "rechnung": "(150 - 150 * 2/3) / 2 * 20 - 150 * 2/3"
+      }
+    ],
+    "loesungsweg": [
+      "Nach 20 Minuten ist die Wanne zu {{bruch 2 3}} gefüllt: {{bruch 2 3}} von 150 l sind 100 l. Es fehlen noch 50 l.",
+      "Mit verschlossenem Abfluss laufen die fehlenden 50 l in 2 Minuten ein. Aus dem Hahn fliessen also 50 l : 2 = 25 l pro Minute.",
+      "In den ersten 20 Minuten sind 20 · 25 l = 500 l eingelaufen.",
+      "In der Wanne sind aber nur 100 l. Abgeflossen sind 500 l − 100 l = 400 l."
+    ],
+    "geprueft": true
+  }
+]

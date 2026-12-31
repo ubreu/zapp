@@ -4,6 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, test } from "vitest";
 import { App } from "./App";
 import { leererFortschritt } from "./lernen/fortschritt";
+import { type Pruefstand, leererPruefstand, setzeStatus, speicherePruefstand } from "./lernen/pruefstand";
 import { SCHLUESSEL, ladeFortschritt, speichereFortschritt } from "./lernen/speicher";
 import { beginneTag, schliesseUebung } from "./lernen/tag";
 import { deutsch, items, mathe } from "./lernen/testhilfen";
@@ -45,11 +46,21 @@ function geuebt(...tage: string[]): Fortschritt {
   }, leererFortschritt());
 }
 
-function starte(optionen: { speicher?: ReturnType<typeof ablage>; tag?: string } = {}) {
+function starte(
+  optionen: { speicher?: ReturnType<typeof ablage>; tag?: string; freigaben?: Pruefstand } = {},
+) {
   const speicher = optionen.speicher ?? ablage();
   const uhr = { tag: optionen.tag ?? "2027-01-06" };
   const jetzt = () => new Date(`${uhr.tag}T16:30:00`);
-  const ansicht = render(<App aufgaben={POOL} ablage={speicher} jetzt={jetzt} installiert />);
+  const ansicht = render(
+    <App
+      aufgaben={POOL}
+      freigaben={optionen.freigaben ?? leererPruefstand()}
+      ablage={speicher}
+      jetzt={jetzt}
+      installiert
+    />,
+  );
   return { speicher, uhr, nutzer: userEvent.setup(), stand: () => ladeFortschritt(speicher), ...ansicht };
 }
 
@@ -405,14 +416,6 @@ describe("Installation", () => {
   });
 });
 
-describe("Galerie", () => {
-  test("ist unter #/galerie erreichbar", () => {
-    window.location.hash = "#/galerie";
-    starte();
-    expect(screen.getByRole("navigation", { name: "Beispiele" })).toBeTruthy();
-  });
-});
-
 test("der gespeicherte Stand liegt unter einem Schlüssel", async () => {
   const { nutzer, speicher } = starte();
   await nutzer.click(knopf("Heute üben"));
@@ -430,4 +433,48 @@ test("meldet, wenn der Fortschritt nicht gespeichert werden kann", async () => {
   expect(screen.queryByRole("alert")).toBeNull();
   await userEvent.setup().click(knopf("Heute üben"));
   expect(screen.getByRole("alert").textContent).toContain("nicht gespeichert");
+});
+
+describe("Prüfmodus", () => {
+  const gesperrt = (id: string) => setzeStatus(leererPruefstand(), leererPruefstand(), id, "gesperrt");
+
+  test("unter #/pruefen erscheint der Prüfmodus", () => {
+    window.location.hash = "#/pruefen";
+    starte();
+    expect(screen.getByRole("heading", { name: "Prüfmodus" })).toBeTruthy();
+    expect(within(screen.getByRole("list", { name: "Aufgaben" })).getAllByRole("listitem")).toHaveLength(POOL.length);
+  });
+
+  test("eine auf dem Gerät gesperrte Aufgabe kommt in der Tageseinheit nicht vor", async () => {
+    const speicher = ablage();
+    speicherePruefstand(speicher, gesperrt("p-1"));
+    const { nutzer, stand } = starte({ speicher });
+    await nutzer.click(knopf("Heute üben"));
+    expect(screen.getByText("Aufgabe p-2")).toBeTruthy();
+    expect(stand().tage["2027-01-06"]?.plan).not.toContain("p-1");
+  });
+
+  test("eine im Repository gesperrte Aufgabe kommt in der Tageseinheit nicht vor", async () => {
+    const { nutzer, stand } = starte({ freigaben: gesperrt("p-1") });
+    await nutzer.click(knopf("Heute üben"));
+    expect(stand().tage["2027-01-06"]?.plan).not.toContain("p-1");
+  });
+
+  test("fünfmal schnell auf die Wortmarke tippen öffnet den Prüfmodus", async () => {
+    const { nutzer } = starte();
+    const wortmarke = screen.getByRole("heading", { name: /Zapp/ });
+    for (let i = 0; i < 4; i++) await nutzer.click(wortmarke);
+    expect(window.location.hash).not.toBe("#/pruefen");
+    await nutzer.click(wortmarke);
+    expect(await screen.findByRole("heading", { name: "Prüfmodus" })).toBeTruthy();
+  });
+
+  test("zurück in der App gilt eine im Prüfmodus hinterlegte Belohnung", async () => {
+    window.location.hash = "#/pruefen";
+    const { nutzer } = starte();
+    await nutzer.type(screen.getByRole("textbox", { name: "3 Tage in Folge" }), "Glace");
+    await nutzer.click(screen.getByRole("link", { name: "Zur App" }));
+    await nutzer.click(await screen.findByRole("button", { name: /Abzeichen/ }));
+    expect(screen.getByText("Belohnung: Glace")).toBeTruthy();
+  });
 });

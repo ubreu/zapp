@@ -1,0 +1,270 @@
+[
+  {
+    "id": "d-2023-12",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "12" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Fülle die Lücken mit den jeweils verlangten Verben zuerst im Präsens, dann im Präteritum korrekt aus.\n\nBeispiel: **kommen**\n• Präsens: **Kommst** du mit dem Auto oder mit dem Zug?\n• Präteritum: **Kamst** du mit dem Auto oder mit dem Zug?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**ertragen**, Präsens:\n□ du die Schmerzen?",
+        "format": "text_liste",
+        "loesung": "Erträgst",
+        "falsch": [
+          {
+            "antwort": "ertragest",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Im Präsens wird a zu ä: du erträgst."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "**ertragen**, Präteritum:\n□ du die Schmerzen?",
+        "format": "text_liste",
+        "loesung": "Ertrugst",
+        "toleriert": ["Ertrügst", "Ertrügest", "Ertrugest"]
+      },
+      {
+        "id": "c",
+        "frage": "**treffen**, Präsens:\n□ du das Ziel?",
+        "format": "text_liste",
+        "loesung": "Triffst",
+        "falsch": [
+          {
+            "antwort": "treffest",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Im Präsens wird e zu i: du triffst."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "**treffen**, Präteritum:\n□ du das Ziel?",
+        "format": "text_liste",
+        "loesung": "Trafst",
+        "toleriert": ["Träfst", "Träfest", "Trafest"]
+      },
+      {
+        "id": "e",
+        "frage": "**heissen**, Präsens:\n□ du in diesem Spiel Karl oder Carlo?",
+        "format": "text_liste",
+        "loesung": "Heisst",
+        "falsch": [
+          {
+            "antwort": "heissest",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Im Präsens heisst es: du heisst."
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "frage": "**heissen**, Präteritum:\n□ du in diesem Spiel Karl oder Carlo?",
+        "format": "text_liste",
+        "loesung": "Hiessest",
+        "toleriert": ["Hiesst"]
+      },
+      {
+        "id": "g",
+        "frage": "**empfehlen**, Präsens:\n□ du ihnen die Abkürzung?",
+        "format": "text_liste",
+        "loesung": "Empfiehlst",
+        "falsch": [
+          {
+            "antwort": "empfehlest",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Im Präsens wird e zu ie: du empfiehlst."
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "frage": "**empfehlen**, Präteritum:\n□ du ihnen die Abkürzung?",
+        "format": "text_liste",
+        "loesung": "Empfahlst",
+        "toleriert": ["Empföhlest", "Empfählest", "Empfahlest"]
+      },
+      {
+        "id": "i",
+        "frage": "**halten**, Präsens:\n□ du dich an die Abmachung?",
+        "format": "text_liste",
+        "loesung": "Hältst",
+        "falsch": [
+          {
+            "antwort": "haltest",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. Im Präsens wird a zu ä: du hältst."
+          }
+        ]
+      },
+      {
+        "id": "j",
+        "frage": "**halten**, Präteritum:\n□ du dich an die Abmachung?",
+        "format": "text_liste",
+        "loesung": "Hieltst",
+        "akzeptiert": ["Hieltest"]
+      }
+    ],
+    "loesungsweg": [
+      "Alle Sätze sind Fragen an «du». Das Verb steht also in der 2. Person Singular und endet auf -st. Weil es am Satzanfang steht, schreibst du es gross.",
+      "Im Präsens wechselt bei vielen starken Verben der Stammvokal: a wird zu ä (du erträgst, du hältst), e wird zu i oder ie (du triffst, du empfiehlst). «heissen» behält seinen Stamm: du heisst.",
+      "Im Präteritum haben starke Verben einen anderen Stammvokal und kein -te: du ertrugst, du trafst, du hiessest, du empfahlst, du hieltst (oder hieltest)."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2023-13",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "13" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde – ausgehend vom Wortstamm (Stamm-Morphem) der **fett gedruckten Wörter** – ein neues Wort aus derselben Wortfamilie. Es muss in die Lücke passen. Es darf nur ein einziges Wort pro Lücke eingesetzt werden. Die Bedeutung des rechten Satzes muss mit der des linken Satzes übereinstimmen. Der Lückentext darf nicht verändert werden.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Sarah war meinen Geschichten gegenüber **stets** misstrauisch.\nSarah empfand meinen Geschichten gegenüber ein □ Misstrauen.",
+        "format": "text_liste",
+        "loesung": "stetiges",
+        "akzeptiert": ["stetes"]
+      },
+      {
+        "id": "b",
+        "frage": "Tausend Kriege hatte er schon erlebt, da war ein Löwe nichts **Besonderes** dagegen.\nTausend Kriege hatte er schon erlebt, da war ein Löwe keine □ dagegen.",
+        "format": "text_liste",
+        "loesung": "Besonderheit"
+      },
+      {
+        "id": "c",
+        "frage": "Weil meine Eltern all diese Zeit zusammen verbrachten, kam es oft zu **Streitigkeiten.**\nWeil meine Eltern all diese Zeit zusammen verbrachten, □ sie oft.",
+        "format": "text_liste",
+        "loesung": "stritten",
+        "toleriert": ["streiten"]
+      },
+      {
+        "id": "d",
+        "frage": "Der Löwe schien nach dem Kampf mit dem Grossvater **sanft** geworden zu sein.\nDer Löwe schien nach dem Kampf mit dem Grossvater die □ in Person zu sein.",
+        "format": "text_liste",
+        "loesung": "Sanftmut",
+        "akzeptiert": ["Sanftheit", "Sanftmütigkeit"]
+      },
+      {
+        "id": "e",
+        "frage": "Meral und Sarah waren in der zweiten Klasse **befreundet**.\nMeral und Sarah waren in der zweiten Klasse □.",
+        "format": "text_liste",
+        "loesung": "Freunde",
+        "akzeptiert": ["Freundinnen"]
+      }
+    ],
+    "loesungsweg": [
+      "Suche zuerst den Wortstamm des fett gedruckten Wortes (stet, besonder, streit, sanft, freund). Überlege dann, welche Wortart in die Lücke passt.",
+      "Vor einem Nomen steht ein Adjektiv mit Endung: ein **stetiges** (oder stetes) Misstrauen. Nach «keine» und nach «die» braucht es ein Nomen: **Besonderheit**, **Sanftmut** (oder Sanftheit, Sanftmütigkeit). Auch am Schluss passt ein Nomen: Sie waren **Freunde** (oder Freundinnen).",
+      "Fehlt im Satz das Verb, bildest du es aus dem Stamm und setzt es in die Zeitform des Satzes: «verbrachten» steht im Präteritum, also **stritten**."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2023-14",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "14" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Meral erinnert ihren Grossvater an den Kampf.\n\nVerb: **erinnern**\n• Meral – wer?\n• ihren Grossvater – wen?\n• an den Kampf. – woran?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Am Anfang fragte Herr Lang die Klasse nach Ferienerlebnissen.\nVerb: **fragen**",
+        "format": "zuordnung",
+        "elemente": ["Am Anfang", "Herr Lang", "die Klasse", "nach Ferienerlebnissen"],
+        "kategorien": ["wer?", "wen?", "was?", "wann?", "wonach?", "an was?", "an wem?"],
+        "loesung": ["wann?", "wer?", "wen?", "wonach?"]
+      },
+      {
+        "id": "b",
+        "frage": "Geheimnamen flüstert der Grossvater dem Löwen ins Ohr.\nVerb: **flüstern**",
+        "format": "zuordnung",
+        "elemente": ["Geheimnamen", "der Grossvater", "dem Löwen", "ins Ohr"],
+        "kategorien": ["wer?", "wen? / was?", "wem?", "wo?", "wohin?"],
+        "loesung": ["wen? / was?", "wer?", "wem?", "wohin?"]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb: «**Wer** fragte?» – Herr Lang. «**Wen** fragte Herr Lang?» – die Klasse. «**Wann** fragte er?» – Am Anfang. Das ist eine Zeitangabe, darum sind «an was?» und «an wem?» falsch.",
+      "Beginnt die Wortgruppe mit einer Präposition, gehört diese zur Frage: «nach Ferienerlebnissen» erfragst du mit «**wonach?**». Toleriert werden auch «nach wem?» und «nach was?». Falsch ist «was?».",
+      "Im zweiten Satz: «**Wer** flüstert?» – der Grossvater. «**Wen oder was** flüstert er?» – Geheimnamen. «**Wem** flüstert er sie?» – dem Löwen. «ins Ohr» gibt eine Richtung an, darum «**wohin?**». Toleriert werden auch «wo hinein?», «in wen?» und «in was?». Falsch ist «wo?»."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2023-15",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": { "art": "original", "jahr": 2023, "nummer": "15" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler. Mehrfachlösungen sind nicht erlaubt.\n\n**Beispiel:** Meral war noch ein Kleinkind, nachdem der Krieg in der Heimat tobte.\nnachdem → **während**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Erst", "wenn", "Meral", "28", "Jahre", "alt", "war,", "begegneten", "sich", "die",
+          "beiden", "zufällig", "wieder."
+        ],
+        "loesung": [{ "stelle": 1, "korrektur": "als", "akzeptiert": ["Als"] }]
+      },
+      {
+        "id": "b",
+        "frage": "Sarah hatte keine Zeit zum Plaudern, weil sie hatte noch viel zu erledigen.\nSchreibe den ganzen Satz richtig.",
+        "format": "text_liste",
+        "loesung": "Sarah hatte keine Zeit zum Plaudern, denn sie hatte noch viel zu erledigen.",
+        "akzeptiert": ["Sarah hatte keine Zeit zum Plaudern, weil sie noch viel zu erledigen hatte."],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Sarah", "war", "damals", "von", "allen", "Schülerinnen", "in", "der", "Klasse", "die",
+          "Einzigste,", "die", "mit", "Meral", "spielte."
+        ],
+        "loesung": [{ "stelle": 10, "korrektur": "Einzige", "akzeptiert": ["einzige"] }]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Sarah", "ist", "immer", "etwa", "eine", "Handbreit", "grösser", "gewesen", "wie", "Meral."
+        ],
+        "loesung": [{ "stelle": 8, "korrektur": "als", "akzeptiert": ["Als"] }]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Sarah", "schaute", "Meral", "nicht", "in", "die", "Augen", "und", "versprach:", "«Ich",
+          "rufe", "dir", "nächste", "Woche", "an!»"
+        ],
+        "loesung": [{ "stelle": 11, "korrektur": "dich", "akzeptiert": ["Dich"] }]
+      },
+      {
+        "id": "f",
+        "frage": "Meral war sichtlich enttäuscht und sass auf eine Parkbank, um sich etwas zu sammeln.\nSchreibe den ganzen Satz richtig.",
+        "format": "text_liste",
+        "loesung": "Meral war sichtlich enttäuscht und setzte sich auf eine Parkbank, um sich etwas zu sammeln.",
+        "toleriert": ["Meral war sichtlich enttäuscht und sass auf einer Parkbank, um sich etwas zu sammeln."],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Bindewörter: Für ein einmaliges Ereignis in der Vergangenheit steht «als», nicht «wenn» (a). Nach einer Steigerungsform wie «grösser» steht ebenfalls «als», nicht «wie» (d). «eine Handbreit» ist dort richtig, «einen Handbreit» wäre falsch.",
+      "Satzbau: Nach «weil» steht das Verb am Schluss, nach «denn» an zweiter Stelle. Richtig ist darum «denn sie hatte noch viel zu erledigen» oder «weil sie noch viel zu erledigen hatte» (b).",
+      "Wortformen: «einzig» lässt sich nicht steigern, es heisst «die Einzige» (c). «anrufen» verlangt den Akkusativ: «Ich rufe dich an» (e). «auf eine Parkbank» gibt eine Richtung an, dazu passt «setzte sich». Toleriert wird auch «sass auf einer Parkbank» (f)."
+    ],
+    "geprueft": true
+  }
+]

@@ -1,7 +1,9 @@
 import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
 import { validiereAufgaben } from "../modell/validierung";
-import { ORIGINALE } from "./index";
+import { lesePruefstand } from "../lernen/pruefstand";
+import freigaben from "./freigaben.json";
+import { FREIGABEN, ORIGINALE } from "./index";
 
 test("der Originalpool besteht die Validierung", () => {
   expect(validiereAufgaben(ORIGINALE)).toEqual([]);
@@ -18,4 +20,10 @@ test("jede Originalaufgabe nennt Jahr und Nummer und trägt eine ID nach dem Mus
 test("jedes genannte Bild liegt im Ordner public", () => {
   const fehlend = ORIGINALE.filter((a) => a.bild && !existsSync(`public/${a.bild}`));
   expect(fehlend.map((a) => `${a.id}: ${a.bild}`)).toEqual([]);
+});
+
+test("die Freigaben aus dem Prüfmodus sind lesbar und gehören zu Aufgaben im Pool", () => {
+  expect(lesePruefstand(freigaben)).not.toBeNull();
+  const bekannt = new Set(ORIGINALE.map((aufgabe) => aufgabe.id));
+  expect(Object.keys(FREIGABEN.aufgaben).filter((id) => !bekannt.has(id))).toEqual([]);
 });

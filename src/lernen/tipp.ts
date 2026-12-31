@@ -1,7 +1,8 @@
 import type { Aufgabe } from "../modell/typen";
 
 /** Schritte einer Teilaufgabe beginnen im Lösungsweg mit ihrem Buchstaben: "a) …". */
-const KENNUNG = /^([a-z])\)\s+/;
+/** "a) " oder, bei geteilten Teilaufgaben, "a1) " am Anfang eines Schritts. */
+const KENNUNG = /^([a-z]\d?)\)\s+/;
 
 /**
  * Der eine Tipp zu einer Mathe-Frage: der erste Schritt ihres Lösungswegs. Mehr Hilfe

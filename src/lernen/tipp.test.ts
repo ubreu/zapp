@@ -34,6 +34,26 @@ describe("tippFuer", () => {
     expect(tippFuer(aufgabe, "b")).toBe("Rechne in kg.");
   });
 
+  test("geteilte Teilaufgaben wie a1 und a2 haben je ihren eigenen Tipp", () => {
+    const aufgabe = mathe("m-1", "M11", {
+      items: [
+        { id: "a1", format: "zahl", loesung: 7 },
+        { id: "a2", format: "zahl", loesung: 9 },
+        { id: "b", format: "zahl", loesung: 3 },
+      ],
+      loesungsweg: [
+        "a1) Zähle alle Punkte.",
+        "a1) 4 von 20",
+        "a2) Zähle die grauen Punkte.",
+        "a2) 10 von 20",
+        "b) 3",
+      ],
+    });
+    expect(tippFuer(aufgabe, "a1")).toBe("Zähle alle Punkte.");
+    expect(tippFuer(aufgabe, "a2")).toBe("Zähle die grauen Punkte.");
+    expect(tippFuer(aufgabe, "b")).toBeNull();
+  });
+
   test("hat eine Teilaufgabe nur einen eigenen Schritt, gibt es für sie keinen Tipp", () => {
     const aufgabe = mathe("m-1", "M1", {
       items: ZWEI,

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ORIGINALE } from "./daten";
+import { FREIGABEN, ORIGINALE } from "./daten";
 import { waehleZusatz } from "./lernen/auswahl";
 import { tagVon } from "./lernen/datum";
+import { type Pruefstand, ladePruefstand, verbinde, wendeAn } from "./lernen/pruefstand";
 import { berechneSerie } from "./lernen/serie";
 import { ladeFortschritt, speichereFortschritt } from "./lernen/speicher";
 import {
@@ -17,8 +18,8 @@ import type { Aufgabe, Fortschritt } from "./modell/typen";
 import { Abschluss } from "./ui/Abschluss";
 import { Einblendung } from "./ui/Einblendung";
 import { Einheit } from "./ui/Einheit";
-import { Galerie } from "./ui/Galerie";
 import { Installationshinweis, istInstalliert } from "./ui/Installationshinweis";
+import { Pruefmodus } from "./ui/Pruefmodus";
 import { Sammlung } from "./ui/Sammlung";
 import { Start } from "./ui/Start";
 import { Uebungsansicht } from "./ui/Uebungsansicht";
@@ -72,24 +73,52 @@ function useHeute(jetzt: () => Date): string {
 
 const UHR = () => new Date();
 
-export function App(props: {
+/** Der Prüfmodus für Eltern. In der installierten App führt nur die Wortmarke dorthin. */
+const PRUEFMODUS = "#/pruefen";
+const TIPPS_BIS_PRUEFMODUS = 5;
+const TIPP_FRIST_MS = 3000;
+
+type AppProps = {
   /** Der Aufgabenpool. Vorgabe: die Originalaufgaben. */
   aufgaben?: Aufgabe[];
+  /** Freigaben und Sperren aus dem Repository. Vorgabe: `daten/freigaben.json`. */
+  freigaben?: Pruefstand;
   ablage?: Ablage;
   jetzt?: () => Date;
   /** Läuft die App vom Home-Bildschirm aus? Vorgabe: wird erkannt. */
   installiert?: boolean;
-}) {
+};
+
+export function App(props: AppProps) {
   const hash = useHash();
-  return hash === "#/galerie" ? <Galerie /> : <Lernen {...props} />;
+  const [ablage] = useState(() => props.ablage ?? standardAblage());
+  const aufgaben = props.aufgaben ?? ORIGINALE;
+  const freigaben = props.freigaben ?? FREIGABEN;
+  if (hash === PRUEFMODUS) {
+    return <Pruefmodus aufgaben={aufgaben} freigaben={freigaben} ablage={ablage} />;
+  }
+  return <Lernen {...props} aufgaben={aufgaben} freigaben={freigaben} ablage={ablage} />;
 }
 
-function Lernen(props: Parameters<typeof App>[0]) {
-  const aufgaben = props.aufgaben ?? ORIGINALE;
+function Lernen(props: AppProps & { aufgaben: Aufgabe[]; freigaben: Pruefstand; ablage: Ablage }) {
+  const { aufgaben, freigaben, ablage } = props;
   const jetzt = props.jetzt ?? UHR;
-  const [ablage] = useState(() => props.ablage ?? standardAblage());
-  const uebungen = useMemo(() => bildeUebungen(aufgaben), [aufgaben]);
+  // Geübt wird nur, was freigegeben ist. Der Stand auf dem Gerät geht dem Repository vor.
+  const uebungen = useMemo(
+    () => bildeUebungen(wendeAn(aufgaben, verbinde(freigaben, ladePruefstand(ablage)))),
+    [aufgaben, freigaben, ablage],
+  );
   const heute = useHeute(jetzt);
+  const tipps = useRef<number[]>([]);
+
+  /** Fünfmal kurz nacheinander auf die Wortmarke getippt: weiter zum Prüfmodus. */
+  const zaehleTipp = () => {
+    const nun = Date.now();
+    tipps.current = [...tipps.current.filter((zeit) => nun - zeit < TIPP_FRIST_MS), nun];
+    if (tipps.current.length < TIPPS_BIS_PRUEFMODUS) return;
+    tipps.current = [];
+    window.location.hash = PRUEFMODUS;
+  };
 
   const [fortschritt, setFortschritt] = useState(() => ladeFortschritt(ablage));
   const aktuell = useRef(fortschritt);
@@ -240,6 +269,7 @@ function Lernen(props: Parameters<typeof App>[0]) {
       }}
       onWeiterUeben={tag?.erledigt && naechsterZusatz(fortschritt) ? uebeWeiter : undefined}
       onSammlung={() => gehe("sammlung")}
+      onWortmarke={zaehleTipp}
       meldungen={
         <>
           {meldung}

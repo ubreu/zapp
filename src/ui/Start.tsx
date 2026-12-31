@@ -43,6 +43,8 @@ export function Start(props: {
   /** Fehlt, wenn es keine weitere Aufgabe gibt. */
   onWeiterUeben?: () => void;
   onSammlung: () => void;
+  /** Tippen auf die Wortmarke. Die App zählt mit und öffnet so den Prüfmodus. */
+  onWortmarke?: () => void;
   /** Einblendung eines neuen Abzeichens und Hinweis zur Installation. */
   meldungen?: ReactNode;
 }) {
@@ -57,7 +59,7 @@ export function Start(props: {
   return (
     <div className="seite start">
       <header className="seitenkopf">
-        <h1 className="wortmarke">
+        <h1 className="wortmarke" onClick={props.onWortmarke}>
           <svg className="knall" viewBox="0 0 250 112" aria-hidden="true">
             <path d={KNALL} />
           </svg>

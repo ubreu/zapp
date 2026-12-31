@@ -1,0 +1,195 @@
+[
+  {
+    "id": "d-2024-11",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "11" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde ausgehend vom Wortstamm (Stamm-Morphem) der fett gedruckten Wörter ein neues Wort aus derselben Wortfamilie, das in die Lücke passt. Es darf nur ein einziges Wort pro Lücke eingesetzt werden. Die Bedeutung des zweiten Satzes muss mit der des ersten Satzes übereinstimmen. Der Lückentext darf nicht verändert werden.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Er hatte dem Urlaub mit den Eltern **zugestimmt**.\nFür den Urlaub mit den Eltern hatte er seine □ gegeben.",
+        "format": "text_liste",
+        "loesung": "Zustimmung"
+      },
+      {
+        "id": "b",
+        "frage": "Jan rief seinem Vater **übermütig** zu, dass er runterspringen wollte.\nMit einem gewissen □ rief Jan seinem Vater zu, dass er runterspringen wollte.",
+        "format": "text_liste",
+        "loesung": "Übermut"
+      },
+      {
+        "id": "c",
+        "frage": "Manchmal will man zu viel **riskieren**.\nManchmal geht man zu grosse □ ein.",
+        "format": "text_liste",
+        "loesung": "Risiken"
+      },
+      {
+        "id": "d",
+        "frage": "Der Vater gab seinen gespielten **Widerstand** auf.\nDer Vater tat nicht mehr so, als ob er □ würde.",
+        "format": "text_liste",
+        "loesung": "widerstehen"
+      },
+      {
+        "id": "e",
+        "frage": "Es ergriff ihn ein **berauschendes** Gefühl von Weite und Freiheit.\nEr spürte die Weite und die Freiheit wie in einem □.",
+        "format": "text_liste",
+        "loesung": "Rausch"
+      }
+    ],
+    "loesungsweg": [
+      "Suche den Wortstamm des fett gedruckten Wortes und überlege, welche Wortart in die Lücke passt. Nach «seine», «einem gewissen», «zu grosse» und «in einem» braucht es ein Nomen, vor «würde» ein Verb in der Grundform.",
+      "a) zustimmen → die **Zustimmung**, b) übermütig → der **Übermut**, c) riskieren → das Risiko, hier in der Mehrzahl: **Risiken**, d) Widerstand → **widerstehen**, e) berauschend → der **Rausch**.",
+      "Die Rechtschreibung zählt: Die Nomen schreibst du gross, das Verb «widerstehen» klein und mit i (nicht «wieder»)."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2024-13",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "13" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• ALS DIE BEIDEN **ANTROTTETEN**, SPRANG SIE AUF.\n• JAN NAHM DAS **BEBEN** DER BRÜCKE WAHR.\n• WENN DU **MAL** NICHT MEHR DA BIST, WIRD EIN LOCH IN MEINEM LEBEN SEIN.\n• WAS HABT IHR DA OBEN **HEUTE** GEMACHT?\n• DIE PFEILER STACHEN **REGELRECHT** IN DEN HIMMEL.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": ["ANTROTTETEN", "BEBEN", "MAL", "HEUTE", "REGELRECHT"],
+        "kategorien": ["Nomen", "Verb", "Adjektiv", "nichts davon"],
+        "loesung": ["Verb", "Nomen", "nichts davon", "nichts davon", "Adjektiv"]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen.",
+      "ANTROTTETEN ist ein Verb (sie trotten an, sie trotteten an). BEBEN ist hier ein Nomen, davor steht der Begleiter «das» (das Beben der Brücke). REGELRECHT ist ein Adjektiv (ein regelrechter Sturm).",
+      "MAL und HEUTE lassen sich nicht verändern. Sie sind Partikeln, also «nichts davon»."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2024-14",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "14" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Jeder der folgenden Sätze weist genau einen Fehler auf. Korrigiere diesen Fehler jeweils: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\nKorrigiere pro Satz nur einen Fehler.",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Jan", "und", "sein", "Vater", "sind", "zuerst", "nicht", "sicher,", "dass", "die",
+          "Brücke", "tatsächlich", "so", "hoch", "ist."
+        ],
+        "loesung": [{ "stelle": 8, "korrektur": "ob" }]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Jan", "erschrak", "den", "Vater,", "als", "er", "ihn", "plötzlich", "von", "hinten",
+          "packte."
+        ],
+        "loesung": [{ "stelle": 1, "korrektur": "erschreckte" }]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Die", "Mutter", "empfahl:", "«Ihr", "nehmt", "besser", "einen", "Rucksack,", "daran",
+          "trägt", "ihr", "nicht", "so", "schwer.»"
+        ],
+        "loesung": [{ "stelle": 9, "korrektur": "tragt" }]
+      },
+      {
+        "id": "d",
+        "frage": "«Was hat denn so lange gedauert.», nörgelte Jans Schwester.\n\nSchreibe bei diesem Satz den ganzen Satz richtig hin.",
+        "format": "text_liste",
+        "loesung": "«Was hat denn so lange gedauert?», nörgelte Jans Schwester.",
+        "akzeptiert": [
+          "\"Was hat denn so lange gedauert?\", nörgelte Jans Schwester.",
+          "„Was hat denn so lange gedauert?“, nörgelte Jans Schwester."
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Wenn", "einem", "technische", "Grosstaten", "interessieren,", "besichtigt", "man",
+          "diese", "stets", "gerne."
+        ],
+        "loesung": [{ "stelle": 1, "korrektur": "einen" }]
+      },
+      {
+        "id": "f",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Der", "Vater", "wäre", "gerne", "noch", "höcher", "hinaufgestiegen,", "um", "die",
+          "Aussicht", "zu", "bewundern."
+        ],
+        "loesung": [{ "stelle": 5, "korrektur": "höher" }]
+      }
+    ],
+    "loesungsweg": [
+      "a) Wer nicht sicher ist, stellt sich eine Frage. Darum beginnt der Nebensatz mit **ob**, nicht mit «dass». b) «erschrecken» hat zwei Formen: Wer selbst erschrickt, «erschrak». Wer jemand anderen erschreckt, **erschreckte** ihn.",
+      "c) Bei «ihr» hat das Verb keinen Umlaut: du trägst, er trägt, aber ihr **tragt**. d) Die direkte Rede ist eine Frage. Darum steht am Schluss ein Fragezeichen und kein Punkt: «Was hat denn so lange gedauert**?**»",
+      "e) «interessieren» verlangt den Akkusativ (wen?): Wenn **einen** etwas interessiert. f) Die Steigerungsform von «hoch» heisst **höher**, ohne c."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2024-15",
+    "fach": "deutsch",
+    "thema": "D4",
+    "quelle": { "art": "original", "jahr": 2024, "nummer": "15" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Schreibe die folgenden Sätze in die verlangten Zeitformen um. Du musst die Sätze jeweils vollständig abschreiben.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Staunend nahm Jan den Lärm wahr, während die Lastwagen vorbeifuhren.\n**Perfekt:**",
+        "format": "text_liste",
+        "loesung": "Staunend hat Jan den Lärm wahrgenommen, während die Lastwagen vorbeigefahren sind.",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Jan umgriff seinen Vater.\n**Präsens:**",
+        "format": "text_liste",
+        "loesung": "Jan umgreift seinen Vater.",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Der Vater wand sich aus Jans Armen und drehte sich zu ihm um.\n**Perfekt:**",
+        "format": "text_liste",
+        "loesung": "Der Vater hat sich aus Jans Armen gewunden und sich zu ihm umgedreht.",
+        "akzeptiert": ["Der Vater hat sich aus Jans Armen gewunden und hat sich zu ihm umgedreht."],
+        "teilweise": [
+          {
+            "antwort": "Der Vater hat sich aus Jans Armen gewunden und hat zu ihm umgedreht.",
+            "hinweis": "Der zweite Teilsatz gilt laut Korrekturschema als falsch: Bei «sich umdrehen» darf das «sich» nicht fehlen. Für «hat sich … gewunden» gibt es 1 von 2 Punkten."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Das Perfekt bildest du mit «haben» oder «sein» und dem Partizip. Im Hauptsatz: Jan **hat** den Lärm **wahrgenommen**. Im Nebensatz steht die Personalform ganz am Schluss: während die Lastwagen **vorbeigefahren sind**.",
+      "b) «umgriff» ist das Präteritum von «umgreifen». Im Präsens heisst es: Jan **umgreift** seinen Vater.",
+      "c) «winden» ist unregelmässig: wand → **hat sich gewunden**. Bei «sich umdrehen» bleibt das «sich» auch im Perfekt: **(hat) sich** zu ihm **umgedreht**. Das zweite «hat» darfst du weglassen."
+    ],
+    "geprueft": true
+  }
+]

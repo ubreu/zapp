@@ -99,50 +99,6 @@ input {
   color: var(--leise);
 }
 
-/* Rahmen der Galerie */
-
-.app {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 16px max(16px, env(safe-area-inset-right)) 32px max(16px, env(safe-area-inset-left));
-}
-
-.kopf {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.kopf h1 {
-  margin: 0;
-  font: 400 1.9rem var(--ruft);
-  letter-spacing: 0.04em;
-}
-
-.beispiele {
-  display: flex;
-  gap: 10px;
-  overflow-x: auto;
-  padding: 12px 4px 16px 0;
-}
-
-.beispiele button {
-  flex: none;
-  min-height: 44px;
-  padding: 0 14px;
-  border: 2.5px solid var(--tusche);
-  border-radius: 6px;
-  background: var(--papier);
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
-.beispiele button[aria-current="true"] {
-  background: var(--tusche);
-  color: var(--gelb);
-}
-
 .aktionen {
   display: flex;
   gap: 16px;
@@ -427,10 +383,13 @@ span.wahl:not(.gewaehlt):not(.element):not(.wort) {
 
 /* Zahlen */
 
+/* Der Bereich nimmt die ganze Breite ein, sonst richtet sich der Zahlenblock nach den
+   Feldern darüber und wird bei einem Bruch winzig. */
 .zahl-bereich {
   display: grid;
   gap: 14px;
   justify-items: start;
+  justify-self: stretch;
 }
 
 .zahl-felder {
@@ -500,9 +459,25 @@ span.wahl:not(.gewaehlt):not(.element):not(.wort) {
   margin-right: 12px;
 }
 
+/* Ab fünf Feldern rücken sie zusammen: sechs Felder brauchen so eine Zeile weniger. */
+.zahl-felder:has(> :nth-child(5)) .benanntes-feld {
+  margin-right: 0;
+}
+
+.zahl-felder:has(> :nth-child(5)) .zahlfeld {
+  min-width: 64px;
+}
+
 .bruch-eingabe {
   display: inline-grid;
   gap: 6px;
+}
+
+/* Ein Bruch ist so hoch wie der Zahlenblock: Nebeneinander sparen sie eine halbe Karte. */
+.zahl-bereich:has(.bruch-eingabe) {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 22px;
 }
 
 .bruchstrich {
@@ -548,10 +523,36 @@ span.listenzahl:not(:has(button)) {
   color: var(--tusche);
 }
 
+/* Zwei Reihen statt eines Blocks 3 × 4: So bleibt auch bei Aufgaben mit Tabelle oder Bild
+   der Knopf «Prüfen» sichtbar. Oben 1 bis 5 und Löschen, unten 6 bis 0 und der Punkt. */
 .zahlenblock {
   display: grid;
-  grid-template-columns: repeat(3, 76px);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 8px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.zahlenblock > :nth-child(-n + 5) {
+  grid-row: 1;
+}
+
+.zahlenblock > :nth-child(n + 6) {
+  grid-row: 2;
+}
+
+/* Im Dokument stehen Punkt, 0 und Löschen am Schluss. */
+.zahlenblock > :nth-child(10) {
+  grid-column: 6;
+}
+
+.zahlenblock > :nth-child(11) {
+  grid-column: 5;
+}
+
+.zahlenblock > :nth-child(12) {
+  grid-row: 1;
+  grid-column: 6;
 }
 
 .taste {
@@ -1370,15 +1371,39 @@ span.luecke {
   grid-template-rows: minmax(0, auto) minmax(0, 1fr) auto;
 }
 
-/* Im Hochformat braucht der Lösungsweg den Platz mehr als der schon gelesene Text. */
+/* Im Hochformat stehen Text und Arbeit übereinander. Die Arbeit bekommt, was sie braucht,
+   damit «Prüfen» sichtbar bleibt; der Text bekommt den Rest und scrollt, wenn er länger
+   ist. Der Arbeit sind Grenzen gesetzt, damit vom Text immer ein Stück zu sehen ist. */
 @media (max-width: 899px) {
-  .uebung.am-ende .uebung-text {
-    max-height: 28dvh;
+  .uebung {
+    display: flex;
+    flex-direction: column;
   }
 
-  /* Der geöffnete Tipp braucht Platz, den ein langer Text mit Bild sonst belegt. */
-  .uebung.mit-tipp .uebung-text {
-    max-height: 36dvh;
+  .uebung-text {
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .uebung-arbeit {
+    flex: none;
+    max-height: 62dvh;
+  }
+
+  .uebung.am-ende .uebung-arbeit {
+    max-height: 56dvh;
+  }
+
+  .uebung-fuss {
+    flex: none;
+  }
+
+  /* Ein Bild über die ganze Breite wäre höher als der Platz, der dem Text bleibt. */
+  .uebung-text img {
+    width: auto;
+    max-height: 28dvh;
+    margin-inline: auto;
   }
 }
 
@@ -1830,4 +1855,275 @@ span.luecke {
   padding: 4px 14px;
   border: var(--rand);
   background: var(--gelb-blass);
+}
+
+/* Prüfmodus für Eltern: ruhiger als die App, dicht und zum Durcharbeiten. */
+
+.pruefmodus {
+  gap: 18px;
+}
+
+.pruefmodus a.knopf {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.pruefmodus .wahl[aria-pressed="true"] {
+  transform: translate(2px, 2px);
+  background: var(--blau);
+  box-shadow: none;
+}
+
+.pruef-leiste {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+}
+
+.pruef-zahlen {
+  flex: 1 1 100%;
+  margin: 0;
+  font-weight: 700;
+}
+
+.pruef-leer {
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.pruef-liste {
+  margin: 0;
+  padding: 0;
+  border: var(--rand);
+  background: var(--papier);
+  box-shadow: var(--schatten);
+  list-style: none;
+}
+
+.pruef-liste:empty {
+  display: none;
+}
+
+.pruef-liste > li + li {
+  border-top: 2px solid var(--tusche);
+}
+
+.pruef-kopf {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1.3fr) minmax(0, 1fr) auto;
+  gap: 2px 16px;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 14px;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+
+.pruef-kopf[aria-expanded="true"] {
+  background: var(--gelb-blass);
+}
+
+.pruef-id {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pruef-quelle {
+  font-size: 0.9rem;
+  color: var(--leise);
+}
+
+.pruef-marken {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.pruef-status {
+  padding: 2px 8px;
+  border: 2px solid var(--tusche);
+  border-radius: 4px;
+  background: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--tusche);
+}
+
+.pruef-status.frei {
+  background: var(--richtig-hell);
+}
+
+.pruef-status.gesperrt {
+  background: var(--tusche);
+  color: #fff;
+}
+
+@media (max-width: 699px) {
+  .pruef-kopf {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .pruef-thema {
+    grid-row: 2;
+  }
+
+  .pruef-quelle {
+    grid-row: 2;
+    text-align: right;
+  }
+}
+
+.pruef-einzelheiten {
+  display: grid;
+  gap: 16px 24px;
+  padding: 14px;
+  border-top: 2px dashed var(--tusche);
+}
+
+@media (min-width: 900px) {
+  .pruef-einzelheiten {
+    grid-template-columns: minmax(0, 1fr) 280px;
+    align-items: start;
+  }
+
+  .pruef-probe {
+    grid-column: 1 / -1;
+  }
+}
+
+.pruef-inhalt {
+  display: grid;
+  gap: 16px;
+}
+
+.pruef-inhalt > .aufgabe-text {
+  border-width: 2px;
+  box-shadow: none;
+}
+
+.pruef-item h3 {
+  margin: 0 0 6px;
+  font: inherit;
+  font-weight: 700;
+}
+
+.pruef-marke {
+  margin-right: 6px;
+}
+
+.pruef-angaben {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+}
+
+.pruef-angaben > div {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.pruef-angaben dt {
+  font-size: 0.85rem;
+  color: var(--leise);
+}
+
+.pruef-angaben dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.pruef-antworten {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pruef-antworten li {
+  padding: 1px 8px;
+  border: 1.5px solid var(--linie);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.pruef-weg {
+  margin: 0;
+  padding-left: 1.4em;
+}
+
+.pruef-weg li + li {
+  margin-top: 4px;
+}
+
+.pruef-entscheid {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  justify-items: start;
+}
+
+.pruef-entscheid label,
+.pruef-belohnungen label {
+  font-weight: 700;
+}
+
+.pruef-notiz {
+  width: 100%;
+  min-height: 84px;
+  font-size: 1rem;
+  font-weight: 400;
+  resize: vertical;
+}
+
+.pruef-probe {
+  padding-top: 16px;
+  border-top: 2px dashed var(--tusche);
+}
+
+.pruef-kasten {
+  padding: 14px 16px 18px;
+  border: var(--rand);
+  background: var(--papier);
+  box-shadow: var(--schatten);
+}
+
+.pruef-kasten h2 {
+  margin: 0 0 6px;
+  font: 400 1.55rem var(--ruft);
+  letter-spacing: 0.04em;
+}
+
+.pruef-kasten p {
+  max-width: 65ch;
+  margin: 0 0 12px;
+}
+
+.pruef-belohnungen {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pruef-belohnungen li {
+  display: grid;
+  gap: 4px;
+}
+
+.pruef-belohnungen .textfeld {
+  width: 100%;
+  font-weight: 400;
 }
