@@ -168,12 +168,45 @@ export type Pruefergebnis = { bewertung: Bewertung | "offen"; hinweis?: string }
 
 export type Versuch = { datum: string; bewertung: Bewertung };
 
+/** Stand einer Übung im Leitner-System. Fach 1 bis 4, `faelligAm` als Tag "2027-01-15". */
+export type Lernstand = { fach: number; faelligAm: string; versuche: Versuch[] };
+
+/** Antwort auf "Könnte jemand anderes deinen Weg auf dem Papier nachvollziehen?" */
+export type Selbsturteil = "ja" | "teilweise" | "nein";
+
+/** Eine angefangene Übung, damit sie nach einem Unterbruch an derselben Stelle weitergeht. */
+export type LaufendeUebung = {
+  uebung: string;
+  ergebnisse: Record<string, Bewertung>; // pro Item
+  antworten: Record<string, AntwortTypen[Format]>; // pro Item
+};
+
+/**
+ * Die Tageseinheit eines Tages. Abweichung von der Spezifikation: Der Tag merkt sich
+ * seinen Plan, damit eine abgebrochene Einheit dieselben Aufgaben fortsetzt.
+ */
+export type Tagesstand = {
+  erledigt: boolean;
+  plan: string[]; // IDs der Übungen in der Reihenfolge des Tages
+  wiederholungen: string[]; // welche davon fällige Wiederholungen sind
+  ergebnis: Record<string, Bewertung>; // pro Übung
+  weg: Record<string, Selbsturteil>; // pro Mathe-Prüfungsaufgabe
+  laufend?: LaufendeUebung;
+};
+
+export type Serie = { aktuell: number; laengste: number; jokerWoche: string | null };
+
+/**
+ * Schlüssel von `aufgaben` sind IDs von Übungen (siehe lernen/uebungen.ts): die ID der
+ * Aufgabe oder, bei aufgeteilten Deutsch-Sets, "d-2013-08/2".
+ */
 export type Fortschritt = {
   version: number;
-  aufgaben: Record<string, { fach: number; faelligAm: string; versuche: Versuch[] }>;
-  tage: Record<string, { erledigt: boolean; ergebnis: Record<string, Bewertung> }>;
-  serie: { aktuell: number; laengste: number; jokerWoche: string | null };
+  aufgaben: Record<string, Lernstand>;
+  tage: Record<string, Tagesstand>;
+  serie: Serie;
   sterne: Record<string, 0 | 1 | 2 | 3>; // pro Tag
   abzeichen: Record<string, string>; // Abzeichen-ID und Datum des Erhalts
+  abzeichenNeu: string[]; // erhalten, aber noch nicht eingeblendet
   elternBelohnungen: Record<string, string>; // Abzeichen-ID und frei wählbarer Text
 };

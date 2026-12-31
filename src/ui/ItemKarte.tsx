@@ -68,6 +68,9 @@ export function ItemKarte(props: {
 
   if (!aktiv && ergebnis === null) return <div className="item wartet">{kopf}</div>;
 
+  // Die Zuordnung markiert nach dem Prüfen jedes Wort mit der richtigen Kategorie.
+  // Hinweis und Lösung als Text wären dasselbe nochmals.
+  const zeigtLoesungSelbst = item.format === "zuordnung";
   const loesung = (
     <p className="loesung">
       <span className="leise">Lösung: </span>
@@ -110,8 +113,8 @@ export function ItemKarte(props: {
       {ergebnis !== null && bewertung !== null && (
         <div className={`rueckmeldung ${bewertung}`} role="status">
           <p className="titel">{TITEL[bewertung]}</p>
-          {ergebnis.hinweis && <p>{ergebnis.hinweis}</p>}
-          {(bewertung !== "richtig" || ergebnis.bewertung === "offen") && loesung}
+          {ergebnis.hinweis && !zeigtLoesungSelbst && <p>{ergebnis.hinweis}</p>}
+          {(bewertung !== "richtig" || ergebnis.bewertung === "offen") && !zeigtLoesungSelbst && loesung}
         </div>
       )}
     </form>

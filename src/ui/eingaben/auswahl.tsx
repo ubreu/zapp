@@ -25,6 +25,35 @@ export function ZuordnungEingabe({ item, antwort, onChange, gesperrt }: EingabeP
     if (naechstes >= 0) setAktiv(naechstes);
   };
 
+  // Nach dem Prüfen zeigt jedes Wort, ob es stimmt, und sonst die richtige Kategorie.
+  if (gesperrt) {
+    return (
+      <div className="zuordnung">
+        <div className="wahlreihe">
+          {item.elemente.map((element, i) => {
+            const gewaehlt = antwort[i] ?? null;
+            const richtig = item.loesung[i] ?? "";
+            const stimmt = gewaehlt === richtig;
+            return (
+              <span key={i} className={`wahl element ${stimmt ? "stimmt" : "stimmt-nicht"}`}>
+                <span>{element}</span>
+                <span className="zugeordnet">
+                  {stimmt ? (
+                    richtig
+                  ) : (
+                    <>
+                      <s>{gewaehlt ?? "?"}</s> {richtig}
+                    </>
+                  )}
+                </span>
+              </span>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="zuordnung">
       <div className="wahlreihe">

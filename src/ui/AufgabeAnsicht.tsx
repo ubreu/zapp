@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Antwort } from "../formate";
-import type { Aufgabe, Bewertung, Item } from "../modell/typen";
+import type { Aufgabe, Bewertung } from "../modell/typen";
+import { Aufgabentext, vergebeneAntworten } from "./Aufgabentext";
 import { ItemKarte } from "./ItemKarte";
 import { Text } from "./Text";
 
@@ -16,7 +17,6 @@ export function AufgabeAnsicht(props: {
   const [ergebnisse, setErgebnisse] = useState<Record<string, Bewertung>>({});
   const [antworten, setAntworten] = useState<Record<string, Antwort>>({});
   const erledigt = Object.keys(ergebnisse).length;
-  const [kopfzeile, ...zeilen] = aufgabe.tabelle ?? [];
 
   const melde = (itemId: string, bewertung: Bewertung, antwort: Antwort) => {
     const neu = { ...ergebnisse, [itemId]: bewertung };
@@ -25,48 +25,10 @@ export function AufgabeAnsicht(props: {
     if (Object.keys(neu).length === aufgabe.items.length) onAbschluss?.(neu);
   };
 
-  /** Was in der Gruppe des Items schon geantwortet wurde. Dasselbe Wort zählt nur einmal. */
-  const vergeben = (item: Item): string[] => {
-    if (item.format !== "text_liste" || item.gruppe === undefined) return [];
-    return aufgabe.items.flatMap((anderes) => {
-      const antwort = antworten[anderes.id];
-      const gleicheGruppe = anderes.format === "text_liste" && anderes.gruppe === item.gruppe;
-      return gleicheGruppe && typeof antwort === "string" ? [antwort] : [];
-    });
-  };
-
   return (
     <article className="aufgabe">
       <section className="aufgabe-text">
-        {aufgabe.stamm && <Text text={aufgabe.stamm} />}
-        <Text text={aufgabe.text} />
-        {aufgabe.bild && (
-          <img src={import.meta.env.BASE_URL + aufgabe.bild} alt="Abbildung zur Aufgabe" />
-        )}
-        {kopfzeile && (
-          <table>
-            <thead>
-              <tr>
-                {kopfzeile.map((zelle, i) => (
-                  <th key={i}>
-                    <Text text={zelle} einzeilig />
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {zeilen.map((zeile, i) => (
-                <tr key={i}>
-                  {zeile.map((zelle, j) => (
-                    <td key={j}>
-                      <Text text={zelle} einzeilig />
-                    </td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
+        <Aufgabentext aufgabe={aufgabe} />
       </section>
 
       <section className="aufgabe-items">
@@ -76,7 +38,7 @@ export function AufgabeAnsicht(props: {
             item={item}
             marke={aufgabe.items.length > 1 ? `${item.id})` : undefined}
             aktiv={i === erledigt}
-            vergeben={vergeben(item)}
+            vergeben={vergebeneAntworten(aufgabe, item, antworten)}
             onErgebnis={(bewertung, antwort) => melde(item.id, bewertung, antwort)}
           />
         ))}

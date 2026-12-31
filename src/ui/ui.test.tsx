@@ -264,6 +264,28 @@ describe("zuordnung", () => {
     await nutzer.click(knopf("Prüfen"));
     expect(rueckmeldungen()[0]).toContain("Richtig");
   });
+
+  test("nach dem Prüfen zeigt jedes falsch zugeordnete Wort die richtige Kategorie", async () => {
+    const { nutzer } = zeige("bsp-zuordnung");
+    for (let i = 0; i < 5; i++) await nutzer.click(knopf("Nomen"));
+    await nutzer.click(knopf("Prüfen"));
+
+    const falsch = screen.getByText("kleine").parentElement!;
+    expect(falsch.className).toContain("stimmt-nicht");
+    expect(falsch.textContent).toBe("kleineNomen Adjektiv");
+    expect(falsch.querySelector("s")?.textContent).toBe("Nomen");
+
+    const richtig = screen.getByText("Hund").parentElement!;
+    expect(richtig.className).not.toContain("stimmt-nicht");
+    expect(richtig.textContent).toBe("HundNomen");
+  });
+
+  test("die Rückmeldung wiederholt weder die falschen Wörter noch die Lösung als Text", async () => {
+    const { nutzer } = zeige("bsp-zuordnung");
+    for (let i = 0; i < 5; i++) await nutzer.click(knopf("Nomen"));
+    await nutzer.click(knopf("Prüfen"));
+    expect(rueckmeldungen()[0]).toBe("Noch nicht richtig");
+  });
 });
 
 describe("text_liste", () => {
