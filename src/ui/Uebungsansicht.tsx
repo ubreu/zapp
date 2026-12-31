@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Antwort } from "../formate";
 import { gesamtbewertung } from "../lernen/sterne";
+import { tippFuer } from "../lernen/tipp";
 import type { Uebung } from "../lernen/uebungen";
 import type { Bewertung, LaufendeUebung, Selbsturteil } from "../modell/typen";
 import { Aufgabentext, vergebeneAntworten } from "./Aufgabentext";
@@ -41,11 +42,16 @@ export function Uebungsansicht(props: {
   const [antworten, setAntworten] = useState<Record<string, Antwort>>(start?.antworten ?? {});
   const [stelle, setStelle] = useState(() => Object.keys(start?.ergebnisse ?? {}).length);
   const [weg, setWeg] = useState<Selbsturteil | null>(null);
+  /** ID des Items, dessen Tipp aufgedeckt ist. */
+  const [aufgedeckt, setAufgedeckt] = useState<string | null>(null);
 
   const item = aufgabe.items[stelle];
   const anzahl = aufgabe.items.length;
   // An der Prüfung zählt in Mathematik nur ein Resultat mit verständlichem Lösungsweg.
   const aufPapier = aufgabe.fach === "mathe" && aufgabe.umfang === "pruefung";
+  // Der Tipp hilft beim Einstieg. Nach der Antwort zeigt die Rückmeldung die Lösung.
+  const tipp = item && ergebnisse[item.id] === undefined ? tippFuer(aufgabe, item.id) : null;
+  const tippOffen = tipp !== null && aufgedeckt === item?.id;
 
   const melde = (itemId: string, bewertung: Bewertung, antwort: Antwort) => {
     setErgebnisse({ ...ergebnisse, [itemId]: bewertung });
@@ -54,7 +60,7 @@ export function Uebungsansicht(props: {
   };
 
   return (
-    <article className={`uebung ${item ? "" : "am-ende"}`}>
+    <article className={`uebung ${item ? "" : "am-ende"} ${tippOffen ? "mit-tipp" : ""}`}>
       <section className="aufgabe-text uebung-text">
         <Aufgabentext aufgabe={aufgabe} />
       </section>
@@ -67,7 +73,23 @@ export function Uebungsansicht(props: {
                 Frage {stelle + 1} von {anzahl}
               </p>
             )}
-            {aufPapier && <p className="papier">Löse auf Papier und schreibe deinen Weg auf.</p>}
+            {/* Der geöffnete Tipp tritt an die Stelle der Hinweiszeile, damit «Prüfen» sichtbar bleibt. */}
+            {tipp !== null && tippOffen ? (
+              <p className="tipp" role="note">
+                <strong>Tipp:</strong> <Text text={tipp} einzeilig />
+              </p>
+            ) : (
+              (aufPapier || tipp !== null) && (
+                <div className="hilfe">
+                  {aufPapier && <p className="papier">Löse auf Papier und schreibe deinen Weg auf.</p>}
+                  {tipp !== null && (
+                    <button type="button" className="knopf klein" onClick={() => setAufgedeckt(item.id)}>
+                      Tipp
+                    </button>
+                  )}
+                </div>
+              )
+            )}
             <ItemKarte
               key={item.id}
               item={item}

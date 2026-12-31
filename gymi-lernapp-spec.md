@@ -134,6 +134,7 @@ Eine abgebrochene Einheit wird am selben Tag an derselben Stelle fortgesetzt.
 An der Prüfung gibt ein richtiges Resultat ohne verständlichen Lösungsweg 0 Punkte. Die App übt das mit:
 
 - Hinweis vor jeder Prüfungsaufgabe: "Löse auf Papier und schreibe deinen Weg auf."
+- Ein Knopf "Tipp" zeigt vor der Eingabe den ersten Schritt des Lösungswegs. Es gibt nur diesen einen Tipp, und er ändert nichts an der Wertung. Besteht der Lösungsweg aus einem einzigen Schritt, gibt es keinen Tipp.
 - Nach der Eingabe des Resultats zeigt die App den Lösungsweg in Schritten.
 - Zusatzfrage zur Selbstkontrolle: "Könnte jemand anderes deinen Weg auf dem Papier nachvollziehen?" Die Antwort fliesst nicht in die Wertung ein, wird aber in der Zusammenfassung gezeigt.
 

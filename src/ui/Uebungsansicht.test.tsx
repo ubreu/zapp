@@ -142,6 +142,86 @@ describe("eine Mathe-Prüfungsaufgabe", () => {
   });
 });
 
+describe("Tipp", () => {
+  const FUTTER = mathe("m-2", "M4", {
+    text: "Wie viele Tage reicht der Sack?",
+    loesungsweg: ["Drei Wochen sind 21 Tage.", "4 · 21 = 84 Portionen", "84 : 12 = 7 Tage"],
+  });
+  const ZWEITEILIG = mathe("m-3", "M1", {
+    items: [
+      { id: "a", format: "zahl", loesung: 7 },
+      { id: "b", format: "zahl", loesung: 7 },
+    ],
+    loesungsweg: ["a) Wandle in Minuten um.", "a) 561 : 17 = 33", "b) Wandle in kg um.", "b) 4 · 2 = 8"],
+  });
+
+  test("ist zuerst verborgen", () => {
+    zeige(FUTTER);
+    expect(knopf("Tipp")).toBeTruthy();
+    expect(screen.queryByText("Drei Wochen sind 21 Tage.")).toBeNull();
+  });
+
+  test("zeigt den ersten Schritt des Lösungswegs, und nur diesen", async () => {
+    const { nutzer } = zeige(FUTTER);
+    await nutzer.click(knopf("Tipp"));
+    expect(screen.getByRole("note").textContent).toBe("Tipp: Drei Wochen sind 21 Tage.");
+    expect(screen.queryByText("4 · 21 = 84 Portionen")).toBeNull();
+  });
+
+  test("der geöffnete Tipp tritt an die Stelle des Hinweises aufs Papier", async () => {
+    const { nutzer } = zeige(FUTTER);
+    expect(screen.getByText(/Löse auf Papier/)).toBeTruthy();
+    await nutzer.click(knopf("Tipp"));
+    expect(screen.queryByText(/Löse auf Papier/)).toBeNull();
+  });
+
+  test("es gibt keinen zweiten Tipp", async () => {
+    const { nutzer } = zeige(FUTTER);
+    await nutzer.click(knopf("Tipp"));
+    expect(screen.queryByRole("button", { name: /Tipp/ })).toBeNull();
+  });
+
+  test("nach der Antwort verschwindet der Tipp", async () => {
+    const { nutzer } = zeige(FUTTER);
+    await nutzer.click(knopf("Tipp"));
+    await nutzer.click(knopf("7"));
+    await nutzer.click(knopf("Prüfen"));
+    expect(screen.queryByRole("note")).toBeNull();
+    expect(screen.queryByRole("button", { name: "Tipp" })).toBeNull();
+  });
+
+  test("ändert nichts an der Bewertung", async () => {
+    const { nutzer, onItem } = zeige(FUTTER);
+    await nutzer.click(knopf("Tipp"));
+    await nutzer.click(knopf("7"));
+    await nutzer.click(knopf("Prüfen"));
+    expect(onItem).toHaveBeenCalledWith("a", "richtig", "7");
+  });
+
+  test("jede Teilaufgabe hat ihren eigenen Tipp", async () => {
+    const { nutzer } = zeige(ZWEITEILIG);
+    await nutzer.click(knopf("Tipp"));
+    expect(screen.getByRole("note").textContent).toBe("Tipp: Wandle in Minuten um.");
+    await nutzer.click(knopf("7"));
+    await nutzer.click(knopf("Prüfen"));
+    await nutzer.click(knopf("Weiter"));
+
+    expect(screen.queryByRole("note")).toBeNull();
+    await nutzer.click(knopf("Tipp"));
+    expect(screen.getByRole("note").textContent).toBe("Tipp: Wandle in kg um.");
+  });
+
+  test("ein Deutsch-Set hat keinen Tipp", () => {
+    zeige({ ...SET, loesungsweg: ["Regel eins", "Regel zwei"] });
+    expect(screen.queryByRole("button", { name: "Tipp" })).toBeNull();
+  });
+
+  test("eine Rechnung mit einem einzigen Schritt hat keinen Tipp", () => {
+    zeige(RECHNUNG);
+    expect(screen.queryByRole("button", { name: "Tipp" })).toBeNull();
+  });
+});
+
 describe("nach einem Unterbruch", () => {
   test("geht es beim ersten offenen Item weiter", () => {
     zeige(SET, { uebung: "d-1", ergebnisse: { a: "falsch" }, antworten: { a: 1 } });

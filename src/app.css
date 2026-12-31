@@ -1048,6 +1048,11 @@ span.luecke {
   .uebung.am-ende .uebung-text {
     max-height: 28dvh;
   }
+
+  /* Der geöffnete Tipp braucht Platz, den ein langer Text mit Bild sonst belegt. */
+  .uebung.mit-tipp .uebung-text {
+    max-height: 36dvh;
+  }
 }
 
 .uebung-fuss {
@@ -1094,6 +1099,31 @@ span.luecke {
   background: var(--akzent-hell);
   font-size: 0.92rem;
   color: #1c4f4a;
+}
+
+/* Hinweis und Tipp-Knopf in einer Zeile über der Eingabe. */
+.hilfe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  align-self: stretch;
+}
+
+.tipp {
+  align-self: stretch;
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--akzent);
+  border-radius: 10px;
+  background: var(--karte);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.tipp strong {
+  color: var(--akzent);
 }
 
 .auswertung {
