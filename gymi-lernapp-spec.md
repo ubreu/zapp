@@ -97,7 +97,7 @@ Zwei volle Prüfungsaufgaben in Mathematik brauchen bereits 13 Minuten. Damit di
 
 ### Ablauf
 
-1. Startbildschirm mit einem Knopf "Heute üben", Serie und Countdown.
+1. Startbildschirm mit einem Knopf "Heute üben", Serie und Zuspruch.
 2. Vier Aufgaben nacheinander, Fortschrittsanzeige mit vier Punkten. Kein Zeitdruck, keine sichtbare Uhr.
 3. Nach jeder Aufgabe sofort Rückmeldung mit Lösung und Lösungsweg.
 4. Abschluss: Zusammenfassung, Serie erhöht, Schluss für heute.
@@ -208,10 +208,10 @@ Der Fortschritt liegt im `localStorage` unter einem Schlüssel und wird bei jede
 
 Grundsatz: Belohnt wird vor allem das Dranbleiben und das Aufarbeiten von Fehlern, nicht nur das richtige Resultat. So lohnt sich Raten nicht, und ein schlechter Tag kostet nichts.
 
-### Serie, Countdown, Weg
+### Serie, Zuspruch, Weg
 
 - **Serie:** Zähler der Tage in Folge. Pro Kalenderwoche überbrückt ein Joker automatisch einen verpassten Tag. Ein überbrückter Tag erhält die Serie, gibt aber keine Sterne.
-- **Countdown:** "Noch 68 Tage" auf dem Startbildschirm.
+- **Zuspruch:** Der Startbildschirm zählt nicht die Tage bis zur Prüfung herunter, das macht Druck. Vor der ersten Aufgabe steht dort "Du schaffst das!", danach "Du hast schon 12 Aufgaben gemacht! Weiter geht's". Gezählt wird jede abgeschlossene Aufgabe, auch Wiederholungen.
 - **Weg zur Prüfung:** Eine Reihe von 68 Feldern. Jeder erledigte Tag zeigt seine Sterne. Verpasste Tage bleiben leer, ohne rote Markierung.
 - **Themenübersicht:** Pro Thema ein Balken mit dem Anteil sicher gelöster Aufgaben (Fach 3 oder höher).
 

@@ -73,17 +73,41 @@ async function loeseTag(nutzer: Nutzer, richtig = true) {
 }
 
 describe("Startbildschirm", () => {
-  test("zeigt den Countdown bis zur Prüfung", () => {
-    starte({ tag: "2027-01-06" });
-    expect(screen.getByText(/Noch 61 Tage bis zur Prüfung/)).toBeTruthy();
+  test("macht vor der ersten Aufgabe Mut", () => {
+    starte();
+    expect(screen.getByText("Du schaffst das!")).toBeTruthy();
+    expect(screen.queryByText("Weiter geht’s")).toBeNull();
   });
 
-  test("am Tag vor der Prüfung ist es noch ein Tag", () => {
+  test("zählt keine Tage bis zur Prüfung herunter", () => {
+    starte({ speicher: ablage(geuebt("2027-01-05")), tag: "2027-01-06" });
+    expect(screen.queryByText(/Noch \d+ Tage?/)).toBeNull();
+    cleanup();
     starte({ tag: "2027-03-07" });
-    expect(screen.getByText(/Noch 1 Tag bis zur Prüfung/)).toBeTruthy();
+    expect(screen.queryByText(/Noch \d+ Tage?/)).toBeNull();
   });
 
-  test("am Prüfungstag steht kein Countdown mehr", () => {
+  test("zeigt, wie viele Aufgaben schon gemacht sind", () => {
+    starte({ speicher: ablage(geuebt("2027-01-04", "2027-01-05")) });
+    expect(screen.getByText("Du hast schon 8 Aufgaben gemacht!")).toBeTruthy();
+    expect(screen.getByText("Weiter geht’s")).toBeTruthy();
+  });
+
+  test("eine einzelne Aufgabe steht in der Einzahl", () => {
+    const tag = "2027-01-06";
+    const begonnen = beginneTag(leererFortschritt(), UEBUNGEN, tag);
+    const erste = begonnen.tage[tag]?.plan[0] ?? "";
+    starte({ speicher: ablage(schliesseUebung(begonnen, tag, erste, { a: "falsch" })), tag });
+    expect(screen.getByText("Du hast schon 1 Aufgabe gemacht!")).toBeTruthy();
+  });
+
+  test("nach der Tageseinheit steht kein «Weiter geht’s» mehr", () => {
+    starte({ speicher: ablage(geuebt("2027-01-06")) });
+    expect(screen.getByText("Du hast schon 4 Aufgaben gemacht!")).toBeTruthy();
+    expect(screen.queryByText("Weiter geht’s")).toBeNull();
+  });
+
+  test("am Prüfungstag wünscht die App viel Erfolg", () => {
     starte({ tag: "2027-03-08" });
     expect(screen.getByText(/Heute ist die Prüfung/)).toBeTruthy();
   });
@@ -351,7 +375,8 @@ describe("neuer Tag", () => {
     uhr.tag = "2027-01-07";
     document.dispatchEvent(new Event("visibilitychange"));
     expect(await screen.findByRole("button", { name: "Heute üben" })).toBeTruthy();
-    expect(screen.getByText(/Noch 60 Tage/)).toBeTruthy();
+    expect(screen.getByText(/Heute, 7\. Januar/)).toBeTruthy();
+    expect(screen.getByText("Weiter geht’s")).toBeTruthy();
   });
 });
 

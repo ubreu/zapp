@@ -83,7 +83,7 @@ export function Uebungsansicht(props: {
                 <div className="hilfe">
                   {aufPapier && <p className="papier">Löse auf Papier und schreibe deinen Weg auf.</p>}
                   {tipp !== null && (
-                    <button type="button" className="knopf klein" onClick={() => setAufgedeckt(item.id)}>
+                    <button type="button" className="knopf klein blau" onClick={() => setAufgedeckt(item.id)}>
                       Tipp
                     </button>
                   )}
