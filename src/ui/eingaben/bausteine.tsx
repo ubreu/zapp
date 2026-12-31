@@ -1,4 +1,4 @@
-import { type KeyboardEvent, type ReactNode, useState } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 import { type Taste, tippe } from "../../formate/zahlen";
 import type { AntwortTypen, Format, ItemVon } from "../../modell/typen";
 
@@ -120,20 +120,46 @@ export function Zahlfeld(props: {
   );
 }
 
+/** Elemente, in die man selbst schreibt: Dort bleibt die Tastatur beim Element. */
+const SCHREIBFELD = "input, textarea, select, [contenteditable]";
+const OFFENER_BEREICH = "[data-zahl-bereich]";
+
+/**
+ * Welcher offene Zahl-Bereich bekommt einen Tastendruck? Der, in dem der Fokus liegt,
+ * sonst der erste der Seite. So schreibt die Tastatur ins markierte Feld, ohne dass es
+ * zuerst angetippt wird: Die Markierung ist kein Browser-Fokus.
+ */
+function zielBereich(ziel: EventTarget | null): Element | null {
+  const element = ziel instanceof Element ? ziel : null;
+  if (element?.closest(SCHREIBFELD)) return null;
+  return element?.closest(OFFENER_BEREICH) ?? document.querySelector(OFFENER_BEREICH);
+}
+
 /** Rahmen für Zahlfelder mit ihrem Zahlenblock. Nimmt auch Ziffern einer Tastatur entgegen. */
 export function ZahlBereich(props: { felder: Zahlfelder; gesperrt: boolean; children: ReactNode }) {
-  const onKeyDown = (ereignis: KeyboardEvent) => {
-    const taste = tasteVon(ereignis.key);
-    if (taste === null || props.gesperrt) return;
-    ereignis.preventDefault();
-    props.felder.onTaste(taste);
-  };
+  const bereich = useRef<HTMLDivElement>(null);
+  const { gesperrt } = props;
+  const { onTaste } = props.felder;
+
+  useEffect(() => {
+    if (gesperrt) return;
+    const beiTaste = (ereignis: KeyboardEvent) => {
+      if (ereignis.defaultPrevented || ereignis.metaKey || ereignis.ctrlKey || ereignis.altKey) {
+        return;
+      }
+      const taste = tasteVon(ereignis.key);
+      if (taste === null || zielBereich(ereignis.target) !== bereich.current) return;
+      ereignis.preventDefault();
+      onTaste(taste);
+    };
+    document.addEventListener("keydown", beiTaste);
+    return () => document.removeEventListener("keydown", beiTaste);
+  });
+
   return (
-    <div className="zahl-bereich" onKeyDown={onKeyDown}>
+    <div ref={bereich} className="zahl-bereich" data-zahl-bereich={gesperrt ? undefined : ""}>
       <div className="zahl-felder">{props.children}</div>
-      {!props.gesperrt && (
-        <Zahlenblock onTaste={props.felder.onTaste} ganzzahl={props.felder.ganzzahl} />
-      )}
+      {!gesperrt && <Zahlenblock onTaste={onTaste} ganzzahl={props.felder.ganzzahl} />}
     </div>
   );
 }

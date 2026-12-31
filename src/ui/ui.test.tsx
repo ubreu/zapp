@@ -113,6 +113,70 @@ describe("zahl", () => {
     await nutzer.click(knopf("Prüfen"));
     expect(rueckmeldungen()[0]).toContain("Richtig");
   });
+
+  test("die Tastatur schreibt ins markierte Feld, ohne dass es zuerst angetippt wird", async () => {
+    const { nutzer } = zeige("bsp-zahl");
+    await nutzer.keyboard("3701{Backspace}0");
+    expect(knopf("Antwort").textContent).toBe("3700");
+  });
+
+  test("die Tastatur schreibt weiter, wenn der Fokus auf einem anderen Knopf liegt", async () => {
+    const { nutzer } = zeige("bsp-groesse");
+    await nutzer.click(knopf("m"));
+    knopf("m").blur();
+    await nutzer.keyboard("35");
+    expect(knopf("Antwort").textContent).toBe("35");
+  });
+
+  test("Tastenkürzel mit Befehls-, Steuerungs- oder Wahltaste schreiben nichts", async () => {
+    const { nutzer } = zeige("bsp-zahl");
+    await nutzer.keyboard("{Meta>}1{/Meta}{Control>}2{/Control}{Alt>}3{/Alt}");
+    expect(knopf("Antwort").textContent).toBe("");
+  });
+
+  test("nach dem Prüfen schreibt die Tastatur nichts mehr", async () => {
+    const { nutzer } = zeige("bsp-zahl");
+    await nutzer.keyboard("37");
+    await nutzer.click(knopf("Prüfen"));
+    await nutzer.keyboard("5");
+    expect(document.querySelector(".zahlfeld.gesperrt")?.textContent).toBe("37");
+  });
+});
+
+describe("Tastatur bei mehreren Aufgaben auf einer Seite", () => {
+  function zeigeMehrere(...ids: string[]) {
+    render(
+      <>
+        {ids.map((id) => (
+          <AufgabeAnsicht key={id} aufgabe={AUFGABEN.find((a) => a.id === id)!} />
+        ))}
+      </>,
+    );
+    return userEvent.setup();
+  }
+  const felder = () => screen.getAllByRole("button", { name: "Antwort" });
+
+  test("ohne Fokus geht die Eingabe nur an das erste Zahlenfeld", async () => {
+    const nutzer = zeigeMehrere("bsp-zahl", "bsp-groesse");
+    await nutzer.keyboard("12");
+    expect(felder().map((feld) => feld.textContent)).toEqual(["12", ""]);
+  });
+
+  test("mit Fokus geht die Eingabe nur an das angetippte Zahlenfeld", async () => {
+    const nutzer = zeigeMehrere("bsp-zahl", "bsp-groesse");
+    await nutzer.click(felder()[1]!);
+    await nutzer.keyboard("12");
+    expect(felder().map((feld) => feld.textContent)).toEqual(["", "12"]);
+  });
+
+  test("was in ein Textfeld getippt wird, landet nicht im Zahlenfeld", async () => {
+    const nutzer = zeigeMehrere("bsp-zahl", "bsp-text-liste");
+    const textfeld = screen.getAllByRole("textbox")[0] as HTMLInputElement;
+    await nutzer.click(textfeld);
+    await nutzer.keyboard("7");
+    expect(textfeld.value).toBe("7");
+    expect(felder()[0]!.textContent).toBe("");
+  });
 });
 
 describe("groesse", () => {
