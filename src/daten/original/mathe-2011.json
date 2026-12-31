@@ -1,0 +1,211 @@
+[
+  {
+    "id": "m-2011-01",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib das Ergebnis in Kilogramm und Gramm an:\n\n{{bruch 6 5 8}} kg + (24 · 18.5 g) − ({{bruch 12 33 40}} kg : 75)",
+    "items": [
+      {
+        "id": "a",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 6, "einheit": "kg" },
+          "klein": { "wert": 898, "einheit": "g" }
+        },
+        "rechnung": "(6 + 5/8) * 1000 + (24 * 18.5) - ((12 + 33/40) * 1000 / 75)"
+      }
+    ],
+    "loesungsweg": [
+      "Rechne die Kilogramm in Gramm um: {{bruch 6 5 8}} kg = 6'625 g und {{bruch 12 33 40}} kg = 12'825 g.",
+      "Erste Klammer: 24 · 18.5 g = 444 g",
+      "Zweite Klammer: 12'825 g : 75 = 171 g",
+      "6'625 g + 444 g − 171 g = 6'898 g",
+      "6'898 g = 6 kg 898 g"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-02",
+    "fach": "mathe",
+    "thema": "M2",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "2" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib die Lösung als Dezimalzahl an:\n\n({{bruch 27 37 50}} + 3.26) · □ = {{bruch 447 3 4}} − (117 : 4)",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 13.5,
+        "rechnung": "((447 + 3/4) - (117 / 4)) / ((27 + 37/50) + 3.26)"
+      }
+    ],
+    "loesungsweg": [
+      "Linke Klammer: {{bruch 27 37 50}} = 27.74, also 27.74 + 3.26 = 31",
+      "Rechte Seite: {{bruch 447 3 4}} = 447.75 und 117 : 4 = 29.25",
+      "447.75 − 29.25 = 418.5",
+      "Jetzt steht da: 31 · □ = 418.5. Rechne rückwärts: □ = 418.5 : 31 = 13.5"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-03",
+    "fach": "mathe",
+    "thema": "M9",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "3" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Ein Händler bietet auf dem Markt 224 Orangen an, die alle kugelförmig und gleich gross sind. Seine Orangen schichtet er nach einem bestimmten System auf:\n\n• In der untersten Schicht sind 63 Orangen genauso angeordnet, wie in der Zeichnung angedeutet ist (rechts musst du dir weitere Orangen vorstellen).\n• In der zweituntersten Schicht sind die Orangen so angeordnet, dass jede Orange in einem Zwischenraum liegt, der von vier benachbarten Orangen der untersten Schicht gebildet wird.\n\nSo fährt der Händler fort, Schicht um Schicht, bis zuoberst kein Zwischenraum mehr vorhanden ist. Wie viele Orangen kann der Händler mit diesem Vorgehen nicht auf dem Stapel platzieren?",
+    "bild": "bilder/m-2011-03.png",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 28,
+        "einheit": "Orangen",
+        "rechnung": "224 - (63 + (7-1)*(63/7-1) + (7-2)*(63/7-2) + (7-3)*(63/7-3) + (7-4)*(63/7-4) + (7-5)*(63/7-5) + (7-6)*(63/7-6))"
+      }
+    ],
+    "loesungsweg": [
+      "Die Zeichnung zeigt 7 Reihen. 63 : 7 = 9, in der untersten Schicht liegen also 7 Reihen mit je 9 Orangen.",
+      "Die Zwischenräume bilden 6 Reihen mit je 8 Plätzen. Jede Schicht hat also eine Reihe weniger als die Schicht darunter, und jede Reihe ist um eine Orange kürzer.",
+      "Die Schichten über der untersten: 6 · 8 = 48, 5 · 7 = 35, 4 · 6 = 24, 3 · 5 = 15, 2 · 4 = 8, 1 · 3 = 3. Auf der einen Reihe mit 3 Orangen gibt es keinen Zwischenraum mehr.",
+      "Im Stapel liegen 63 + 48 + 35 + 24 + 15 + 8 + 3 = 196 Orangen.",
+      "224 − 196 = 28 Orangen haben keinen Platz auf dem Stapel."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-04",
+    "fach": "mathe",
+    "thema": "M4",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Philipp hat vier ausgewachsene Meerschweinchen. Für sie reicht ein normaler Sack Futter drei Wochen. Neuerdings gibt es aber auch grosse Säcke, welche die Hälfte mehr enthalten. Zudem hat Philipp vier weitere Meerschweinchen als Feriengäste, zwei ausgewachsene und zwei junge. Die jungen fressen halb so viel wie die ausgewachsenen Meerschweinchen. Wie viele Tage reicht ein grosser Sack Futter für alle acht Meerschweinchen?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 18,
+        "einheit": "Tage",
+        "rechnung": "(4 * 3 * 7) * (1 + 1/2) / (4 + 2 + 2 * 1/2)"
+      }
+    ],
+    "loesungsweg": [
+      "Drei Wochen sind 21 Tage. Ein normaler Sack enthält also 4 · 21 = 84 Tagesportionen für ein ausgewachsenes Meerschweinchen.",
+      "Ein grosser Sack enthält die Hälfte mehr: 84 + 42 = 126 Tagesportionen.",
+      "Jetzt fressen 4 + 2 = 6 ausgewachsene und 2 junge Meerschweinchen. Die 2 jungen fressen zusammen so viel wie 1 ausgewachsenes. Pro Tag braucht es 6 + 1 = 7 Portionen.",
+      "126 : 7 = 18. Der grosse Sack reicht 18 Tage."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-05",
+    "fach": "mathe",
+    "thema": "M8",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "5" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Wir nennen eine Zahl «Wasserfallzahl», wenn von links nach rechts betrachtet die nachfolgende Ziffer stets kleiner ist als die vorangehende. Beispielsweise sind 96543, 8630 und 721 Wasserfallzahlen. Finde alle Wasserfallzahlen, die grösser als 5000 und kleiner als 6000 sind.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahlenliste",
+        "loesung": [5210, 5310, 5320, 5321, 5410, 5420, 5421, 5430, 5431, 5432]
+      }
+    ],
+    "loesungsweg": [
+      "Die Zahlen sind vierstellig und beginnen mit 5. Die Hunderter-, Zehner- und Einerziffer müssen kleiner als 5 sein und immer kleiner werden.",
+      "Nach der Hunderterziffer braucht es noch zwei kleinere Ziffern. Sie ist darum mindestens 2.",
+      "Hunderterziffer 2: 5210",
+      "Hunderterziffer 3: 5310, 5320, 5321",
+      "Hunderterziffer 4: 5410, 5420, 5421, 5430, 5431, 5432",
+      "Das sind zusammen 10 Wasserfallzahlen: 5210, 5310, 5320, 5321, 5410, 5420, 5421, 5430, 5431, 5432."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-06",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Maya und Peter nehmen an einem Junioren-Velorennen teil. Maya startet um 8.45 Uhr und fährt mit gleichbleibender Geschwindigkeit zum 49 km entfernten Ziel. Fünf Minuten später startet Peter. Er fährt mit einer Geschwindigkeit von 24 km/h und überholt Maya um 9.25 Uhr. Wann erreicht Maya das Ziel?",
+    "items": [
+      {
+        "id": "a",
+        "format": "uhrzeit",
+        "loesung": { "h": 11, "min": 5 },
+        "rechnung": "(8*60+45) + 49 / (24 * ((9*60+25) - (8*60+45+5)) / 60 / ((9*60+25) - (8*60+45)))"
+      }
+    ],
+    "loesungsweg": [
+      "Peter startet um 8.50 Uhr und überholt Maya um 9.25 Uhr. Bis dahin fährt er 35 min.",
+      "Peter fährt in 60 min 24 km, also in 5 min 2 km und in 35 min 7 · 2 km = 14 km.",
+      "Maya ist beim Überholen gleich weit: Sie braucht für 14 km von 8.45 Uhr bis 9.25 Uhr, also 40 min. In 20 min fährt sie 7 km.",
+      "Das Ziel ist 49 km entfernt, das sind 7 · 7 km. Maya braucht 7 · 20 min = 140 min = 2 h 20 min.",
+      "8.45 Uhr + 2 h 20 min = 11.05 Uhr"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-07",
+    "fach": "mathe",
+    "thema": "M7",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "7" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Von den 441 Tieren auf dem Bauernhof der Familie Bietenholz sind {{bruch 2 7}} Rinder. Es sind viermal so viele Schweinebeine wie Hühnerbeine auf dem Hof und halb so viele Pferdebeine wie Rinderbeine. Wie viele Schweine und wie viele Hühner sind auf dem Bauernhof zuhause?",
+    "items": [
+      {
+        "id": "a",
+        "format": "mehrere_zahlen",
+        "felder": ["Schweine", "Hühner"],
+        "loesung": [168, 84],
+        "rechnung": [
+          "(441 - 441 * 2/7 - 441 * 2/7 / 2) / 3 * 2",
+          "(441 - 441 * 2/7 - 441 * 2/7 / 2) / 3"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Rinder: {{bruch 2 7}} von 441 sind 441 : 7 · 2 = 126 Rinder.",
+      "Pferde und Rinder haben je 4 Beine. Halb so viele Pferdebeine bedeutet darum halb so viele Pferde: 126 : 2 = 63 Pferde.",
+      "Für Schweine und Hühner bleiben 441 − 126 − 63 = 252 Tiere.",
+      "Ein Schwein hat 4 Beine, ein Huhn 2. Gleich viele Schweine wie Hühner hätten erst doppelt so viele Beine. Für viermal so viele Beine braucht es doppelt so viele Schweine wie Hühner.",
+      "Teile die 252 Tiere in 3 gleiche Teile: 252 : 3 = 84. Ein Teil sind Hühner, zwei Teile sind Schweine.",
+      "Es sind 2 · 84 = 168 Schweine und 84 Hühner."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2011-08",
+    "fach": "mathe",
+    "thema": "M6",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Ein Schwimmbecken hat für kaltes und warmes Wasser zwei verschiedene Zuleitungen. Mit der Kaltwasserröhre allein kann das Becken in einer Stunde gefüllt werden. Mit der Warmwasserröhre allein dauert das Füllen des Beckens zwei Stunden. Zu Beginn der Badesaison füllt der Bademeister das leere Becken. 24 Minuten nach dem Öffnen der beiden Röhren merkt er, dass das Wasser zu kalt ist und stellt die Kaltwasserröhre ab. Wie viele Minuten dauert es von diesem Zeitpunkt an, bis das Schwimmbecken gefüllt ist?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 48,
+        "einheit": "min",
+        "rechnung": "(1 - 24 / (1*60) - 24 / (2*60)) * (2*60)"
+      }
+    ],
+    "loesungsweg": [
+      "Die Kaltwasserröhre füllt das Becken in 60 min. In 24 min füllt sie {{bruch 24 60}} = {{bruch 2 5}} des Beckens.",
+      "Die Warmwasserröhre braucht 120 min. In 24 min füllt sie {{bruch 24 120}} = {{bruch 1 5}} des Beckens.",
+      "Nach 24 min sind {{bruch 2 5}} + {{bruch 1 5}} = {{bruch 3 5}} des Beckens gefüllt. Es fehlen noch {{bruch 2 5}}.",
+      "Die Warmwasserröhre füllt {{bruch 1 5}} in 24 min. Für {{bruch 2 5}} braucht sie 2 · 24 min = 48 min."
+    ],
+    "geprueft": true
+  }
+]

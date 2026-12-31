@@ -1,0 +1,583 @@
+[
+  {
+    "id": "d-2014-09",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "9" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ersetze die hervorgehobenen Wörter durch **ein einziges**, **passendes** Wort.\n\nBeispiel: Er beginnt **zu erklären**. → darzulegen",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Weg ist **übersät** mit Kieseln.",
+        "format": "text_liste",
+        "loesung": "bedeckt",
+        "akzeptiert": ["überdeckt", "überstreut"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Dann sind deine Schulden **erlassen**.",
+        "format": "text_liste",
+        "loesung": "aufgehoben",
+        "akzeptiert": ["beglichen", "bezahlt", "geschenkt", "gestrichen", "getilgt"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Er **verheimlicht** den Tatbestand nicht.",
+        "format": "text_liste",
+        "loesung": "verbirgt",
+        "akzeptiert": ["verschleiert", "versteckt", "vertuscht"],
+        "falsch": [
+          {
+            "antwort": "verschweigt",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. «verschweigen» heisst nur, etwas nicht zu sagen."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Er will ihn des Falschspiels **beschuldigen**.",
+        "format": "text_liste",
+        "loesung": "anklagen",
+        "akzeptiert": ["anschuldigen", "bezichtigen", "zeihen"],
+        "falsch": [
+          {
+            "antwort": "verdächtigen",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch. «verdächtigen» heisst nur, etwas zu vermuten."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Setze dein Wort in den Satz ein. Der Satz muss gleich viel bedeuten und grammatikalisch stimmen. Darum braucht dein Wort dieselbe Form wie das ersetzte: übersät → bedeckt, verheimlicht → verbirgt, beschuldigen → bezichtigen.",
+      "Achte auf feine Unterschiede: «verschweigen» heisst nur, etwas nicht zu sagen, und «verdächtigen» heisst nur, etwas zu vermuten. Beide gelten als falsch.",
+      "Die Rechtschreibung zählt hier nicht. Auch andere gleichwertige Wörter gelten."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2014-10",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "10" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Suche je zwei Verben im Infinitiv (= Grundform), in denen das vorgegebene Wort als Wortstamm auftritt. Umlaute sind erlaubt.\n\nBeispiel: gut → begutachten, vergüten",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Hand (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "aushändigen",
+        "akzeptiert": [
+          "behändigen",
+          "einhändigen",
+          "überhändigen",
+          "handarbeiten",
+          "handhaben",
+          "handorgeln",
+          "handstoppen",
+          "überhandnehmen"
+        ],
+        "toleriert": ["aushandeln", "behandeln", "verhandeln"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Hand"
+      },
+      {
+        "id": "b",
+        "frage": "Hand (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "handhaben",
+        "akzeptiert": [
+          "aushändigen",
+          "behändigen",
+          "einhändigen",
+          "überhändigen",
+          "handarbeiten",
+          "handorgeln",
+          "handstoppen",
+          "überhandnehmen"
+        ],
+        "toleriert": ["aushandeln", "behandeln", "verhandeln"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Hand"
+      },
+      {
+        "id": "c",
+        "frage": "hell (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "aufhellen",
+        "akzeptiert": ["erhellen", "hellen", "sich hellen", "hellsehen"],
+        "toleriert": ["behelligen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "hell"
+      },
+      {
+        "id": "d",
+        "frage": "hell (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "erhellen",
+        "akzeptiert": ["aufhellen", "hellen", "sich hellen", "hellsehen"],
+        "toleriert": ["behelligen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "hell"
+      },
+      {
+        "id": "e",
+        "frage": "Macht (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "bemächtigen",
+        "akzeptiert": ["sich bemächtigen", "entmachten", "ermächtigen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Macht"
+      },
+      {
+        "id": "f",
+        "frage": "Macht (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "entmachten",
+        "akzeptiert": ["bemächtigen", "sich bemächtigen", "ermächtigen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Macht"
+      },
+      {
+        "id": "g",
+        "frage": "Schuld (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "schulden",
+        "akzeptiert": [
+          "entschulden",
+          "umschulden",
+          "verschulden",
+          "anschuldigen",
+          "beschuldigen",
+          "entschuldigen",
+          "sich entschuldigen",
+          "sich verschulden",
+          "schuldigsprechen"
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Schuld"
+      },
+      {
+        "id": "h",
+        "frage": "Schuld (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "entschuldigen",
+        "akzeptiert": [
+          "entschulden",
+          "umschulden",
+          "verschulden",
+          "anschuldigen",
+          "beschuldigen",
+          "sich entschuldigen",
+          "schulden",
+          "sich verschulden",
+          "schuldigsprechen"
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Schuld"
+      },
+      {
+        "id": "i",
+        "frage": "Stein (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "steinigen",
+        "akzeptiert": ["aussteinen", "entsteinen", "steinen", "versteinern"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Stein"
+      },
+      {
+        "id": "j",
+        "frage": "Stein (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "versteinern",
+        "akzeptiert": ["aussteinen", "entsteinen", "steinen", "steinigen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Stein"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm ist der Kern eines Wortes. Mit Vorsilben und Endungen entstehen daraus Verben: Hand → handhaben, Schuld → schulden, entschuldigen, Stein → steinigen, versteinern.",
+      "Der Stammvokal darf zum Umlaut werden: Hand → aushändigen, Macht → bemächtigen, ermächtigen.",
+      "Gesucht sind zu jedem Wort zwei verschiedene Verben im Infinitiv. Die Verben mit «handeln» (aushandeln, behandeln, verhandeln) und «behelligen» werden toleriert. Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2014-11",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "11" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Das Verb **aufheben** kann verschiedene Bedeutungen haben. Umschreibe, was es in den folgenden Sätzen bedeutet, oder ersetze es durch ein gleichbedeutendes Verb.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Krösus bückt sich, um die beiden Kieselsteine aufzuheben.\naufheben =",
+        "format": "text_liste",
+        "loesung": "hochheben",
+        "akzeptiert": ["vom Boden hochnehmen", "emporheben"],
+        "toleriert": ["lupfen"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Du musst die Edelsteine gut aufheben, sonst gehen sie dir verloren.\naufheben =",
+        "format": "text_liste",
+        "loesung": "aufbewahren",
+        "akzeptiert": ["an einen sicheren Ort tun", "an einen sicheren Ort legen", "versorgen"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Dieses Fahrverbot ist aufgehoben worden.\naufheben =",
+        "format": "text_liste",
+        "loesung": "abschaffen",
+        "akzeptiert": [
+          "ausser Kraft setzen",
+          "beseitigen",
+          "für nicht mehr gültig erklären",
+          "nicht mehr gültig erklären",
+          "nicht mehr gültig"
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Ein Wort kann mehrere Bedeutungen haben. Welche gemeint ist, zeigt der Satz: Überlege, was mit den Kieselsteinen, den Edelsteinen und dem Fahrverbot geschieht.",
+      "Mache die Probe und setze dein Verb in den Satz ein. Er muss gleich viel bedeuten: a) die Kieselsteine hochheben, b) die Edelsteine aufbewahren, c) das Fahrverbot ist abgeschafft worden.",
+      "Du darfst auch umschreiben, zum Beispiel «an einen sicheren Ort legen» oder «ausser Kraft setzen». Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2014-12",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "12" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In jeder Gruppe steht ein Wortpaar als Muster. Die beiden Wörter stehen **in einer bestimmten Beziehung zueinander**. Wähle aus den drei weiteren Wortpaaren dasjenige, das eine **gleichartige** Beziehung aufweist wie das Muster. Auch die **Reihenfolge** (links – rechts) muss stimmen.\n\nBeispiel: Kelle : Holz\n• Löffel : Stiel\n• **Vase : Ton**\n• Kupfer : Pfanne",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Weg : Strasse",
+        "format": "auswahl",
+        "optionen": ["Pfad : Staub", "Bach : Fluss", "Baum : Wald"],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Hitze : Sonne",
+        "format": "auswahl",
+        "optionen": ["Kohle : Flamme", "Feuchtigkeit : Regen", "Wasser : Kälte"],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "Herde : Ziege",
+        "format": "auswahl",
+        "optionen": ["Schwarm : Biene", "Hund : Meute", "Wurf : Hund"],
+        "loesung": 0
+      },
+      {
+        "id": "d",
+        "frage": "Wespe : Stich",
+        "format": "auswahl",
+        "optionen": ["Schlange : Gift", "Biene : Stachel", "Löwe : Biss"],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Beschreibe die Beziehung im Muster mit einem Satz und prüfe, auf welches Wortpaar derselbe Satz passt. Achte auf die Reihenfolge. Im Beispiel: Eine Kelle ist aus Holz, eine Vase ist aus Ton.",
+      "a) Eine Strasse ist ein grosser Weg, ein Fluss ist ein grosser Bach. b) Hitze kommt von der Sonne, Feuchtigkeit kommt vom Regen.",
+      "c) Eine Herde besteht aus Ziegen, ein Schwarm besteht aus Bienen. Bei «Hund : Meute» ist die Reihenfolge verkehrt. d) Eine Wespe verletzt mit einem Stich, ein Löwe verletzt mit einem Biss. Gift und Stachel sind dagegen etwas, was das Tier hat."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2014-13",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "13" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Verben, Adjektive und Nomen des folgenden Satzes.\n\n**«schauen wir», sagt poverino, aber krösus winkt schnell ab, steckt den beutel samt stein in die leere jackentasche, nickt unmerklich und lässt den kleinen mann nach draussen begleiten, ohne ihm die hand zu geben, ohne jedes weitere wort.**",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "schauen",
+          "wir",
+          "sagt",
+          "poverino",
+          "aber",
+          "krösus",
+          "winkt … ab",
+          "schnell",
+          "steckt",
+          "den",
+          "beutel",
+          "samt",
+          "stein",
+          "in",
+          "die",
+          "leere",
+          "jackentasche",
+          "nickt",
+          "unmerklich",
+          "und",
+          "lässt",
+          "den",
+          "kleinen",
+          "mann",
+          "nach",
+          "draussen",
+          "begleiten",
+          "ohne",
+          "ihm",
+          "die",
+          "hand",
+          "zu",
+          "geben",
+          "ohne",
+          "jedes",
+          "weitere",
+          "wort"
+        ],
+        "kategorien": ["Verb", "Adjektiv", "Nomen", "nichts davon"],
+        "loesung": [
+          "Verb",
+          "nichts davon",
+          "Verb",
+          "Nomen",
+          "nichts davon",
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "Verb",
+          "nichts davon",
+          "Nomen",
+          "nichts davon",
+          "Nomen",
+          "nichts davon",
+          "nichts davon",
+          "Adjektiv",
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "nichts davon",
+          "Adjektiv",
+          "Nomen",
+          "nichts davon",
+          "nichts davon",
+          "Verb",
+          "nichts davon",
+          "nichts davon",
+          "nichts davon",
+          "Nomen",
+          "nichts davon",
+          "Verb",
+          "nichts davon",
+          "nichts davon",
+          "Adjektiv",
+          "Nomen"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Verben kannst du in eine andere Zeitform und in den Infinitiv setzen: schauen, sagen, abwinken, stecken, nicken, lassen, begleiten, geben. «winkt … ab» gehört zusammen, der Infinitiv heisst «abwinken». Nur «winken» gilt in der Prüfung als falsch.",
+      "Adjektive beschreiben, wie etwas ist oder wie etwas geschieht: schnell, unmerklich, leere, kleinen, weitere.",
+      "Nomen haben einen Begleiter oder sind Namen. Du schreibst sie gross: Poverino, Krösus, Beutel, Stein, Jackentasche, Mann, Hand, Wort. Alle übrigen Wörter sind Pronomen oder Partikeln (zum Beispiel wir, den, jedes, aber, samt, draussen, zu)."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2014-14",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "14" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme in den folgenden Sätzen die Verben nach Personal- und Zeitform.\n\nBeispiel: Poverino geriet in Schulden. → 3. Pers. Singular (= Einzahl) Präteritum",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Poverino ist ein armer Mann geblieben.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "b",
+        "frage": "**Poverino ist ein armer Mann geblieben.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 2
+      },
+      {
+        "id": "c",
+        "frage": "**Wir spüren, …** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "d",
+        "frage": "**Wir spüren, …** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "**… dass er die Wette verloren hat.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "f",
+        "frage": "**… dass er die Wette verloren hat.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 2
+      },
+      {
+        "id": "g",
+        "frage": "**Ihr beide standet auf dem Rasen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "h",
+        "frage": "**Ihr beide standet auf dem Rasen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 1
+      },
+      {
+        "id": "i",
+        "frage": "**Wen werden Krösus und ich die Wette gewinnen sehen?** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "j",
+        "frage": "**Wen werden Krösus und ich die Wette gewinnen sehen?** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 4
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl erkennst du am Subjekt. Ersetze es durch ein Pronomen: «Poverino» ist «er» (3. Person Singular), «ihr beide» ist «ihr» (2. Person Plural), «Krösus und ich» ist «wir» (1. Person Plural).",
+      "Für die Zeitform brauchst du alle Verbteile zusammen: «ist geblieben» und «verloren hat» sind Perfekt (sein oder haben mit Partizip II), «werden sehen» ist Futur (werden mit Infinitiv).",
+      "«spüren» ist Präsens, «standet» ist Präteritum von «stehen». Das Präteritum heisst auch Vergangenheit 1, das Perfekt Vergangenheit 2."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2014-15",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "15" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze passende Wörter in die Lücken.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "______ Krösus die Wette erklärte, warf er die Steine einzeln auf den Weg zurück.",
+        "format": "text_liste",
+        "loesung": "Als",
+        "akzeptiert": ["Während", "Da"],
+        "toleriert": ["Bevor", "Ehe"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Krösus tut so, ______ er nicht verstünde.",
+        "format": "text_liste",
+        "loesung": "als ob",
+        "akzeptiert": ["wie wenn", "als wenn"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Verlöre Poverino die Wette, müsste er ______ seine Zukunft fürchten.",
+        "format": "text_liste",
+        "loesung": "um",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Krösus beharrt ______, dass Poverino einen Stein aus dem Beutel zieht.",
+        "format": "text_liste",
+        "loesung": "darauf",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "______ einen weissen und einen schwarzen Stein zu nehmen, legte Krösus zwei schwarze Steine in den Beutel.",
+        "format": "text_liste",
+        "loesung": "Anstatt",
+        "akzeptiert": ["Statt"],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Lies den ganzen Satz und überlege, wie die Teile zusammenhängen: a) Beides geschieht zur gleichen Zeit (als, während). b) Ein Vergleich, der nicht wirklich zutrifft (als ob). e) Etwas geschieht an der Stelle von etwas anderem (anstatt … zu).",
+      "Manche Verben verlangen ein bestimmtes Wort: c) «**um** etwas fürchten». d) «**auf** etwas beharren», vor einem Dass-Satz heisst es darum «**darauf**».",
+      "Die Wörter müssen richtig geschrieben sein. Gross- und Kleinschreibung zählt hier nicht."
+    ],
+    "geprueft": true
+  }
+]

@@ -48,6 +48,20 @@ describe("Text", () => {
   });
 });
 
+describe("Tabelle", () => {
+  test("zeigt Brüche in Tabellenzellen als Bruch", () => {
+    const aufgabe: Aufgabe = {
+      ...AUFGABEN[0]!,
+      tabelle: [
+        ["Anteil", "Menge"],
+        ["{{bruch 3 4}}", "12 kg"],
+      ],
+    };
+    render(<AufgabeAnsicht aufgabe={aufgabe} />);
+    expect(within(screen.getByRole("table")).getByLabelText("3/4")).toBeTruthy();
+  });
+});
+
 describe("zahl", () => {
   test("Prüfen ist gesperrt, solange nichts eingegeben ist", () => {
     zeige("bsp-zahl");
@@ -338,5 +352,47 @@ describe("selbstkontrolle", () => {
     await nutzer.click(within(meldung).getByRole("button", { name: "Teilweise" }));
     expect(rueckmeldungen()[0]).toContain("Teilweise richtig");
     expect(onAbschluss).toHaveBeenCalledExactlyOnceWith({ a: "teilweise" });
+  });
+});
+
+describe("text_liste mit Gruppe", () => {
+  const aufgabe: Aufgabe = {
+    id: "d-test-01",
+    fach: "deutsch",
+    thema: "D7",
+    quelle: { art: "generiert" },
+    umfang: "kurz",
+    schwierigkeit: 1,
+    text: "Finde zwei Adjektive mit der Endung -mütig.",
+    items: [
+      { id: "a", format: "text_liste", loesung: "gutmütig", akzeptiert: ["hochmütig"], gruppe: "mut" },
+      { id: "b", format: "text_liste", loesung: "hochmütig", akzeptiert: ["gutmütig"], gruppe: "mut" },
+    ],
+    loesungsweg: [],
+    geprueft: false,
+  };
+
+  test("dieselbe Antwort ein zweites Mal wird nicht bewertet, sondern zurückgewiesen", async () => {
+    const nutzer = userEvent.setup();
+    const onAbschluss = vi.fn();
+    render(<AufgabeAnsicht aufgabe={aufgabe} onAbschluss={onAbschluss} />);
+
+    await nutzer.type(screen.getByRole("textbox"), "hochmütig");
+    await nutzer.click(knopf("Prüfen"));
+    expect(rueckmeldungen()).toHaveLength(1);
+    expect(rueckmeldungen()[0]).toContain("Richtig");
+
+    await nutzer.type(screen.getByRole("textbox"), "Hochmütig");
+    await nutzer.click(knopf("Prüfen"));
+    expect(screen.getByRole("alert").textContent).toContain("schon genannt");
+    expect(rueckmeldungen()).toHaveLength(1);
+    expect(onAbschluss).not.toHaveBeenCalled();
+
+    await nutzer.clear(screen.getByRole("textbox"));
+    expect(screen.queryByRole("alert")).toBeNull();
+    await nutzer.type(screen.getByRole("textbox"), "gutmütig");
+    await nutzer.click(knopf("Prüfen"));
+    expect(rueckmeldungen()).toHaveLength(2);
+    expect(onAbschluss).toHaveBeenCalledWith({ a: "richtig", b: "richtig" });
   });
 });

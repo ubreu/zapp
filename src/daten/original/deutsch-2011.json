@@ -1,0 +1,390 @@
+[
+  {
+    "id": "d-2011-07",
+    "fach": "deutsch",
+    "thema": "D11",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "7" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Der folgende Satz kann auf zwei Arten verstanden werden:\n\n**Gestern wurde das Velo von Ali gestohlen.**\n\nEr kann bedeuten:",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1.",
+        "format": "selbstkontrolle",
+        "loesung": "«Ali hat das Velo gestohlen.» oder «Das Velo wurde von Ali gestohlen.» Es kommt darauf an, dass in deinem Satz Ali der Dieb ist. In welcher Reihenfolge du die beiden Bedeutungen nennst, spielt keine Rolle."
+      },
+      {
+        "id": "b",
+        "frage": "2.",
+        "format": "selbstkontrolle",
+        "loesung": "«Alis Velo wurde gestohlen.», «Das Velo von Ali wurde gestohlen.» oder «Jemand hat Alis Velo gestohlen.» Es kommt darauf an, dass in deinem Satz das Velo Ali gehört und jemand anderes es gestohlen hat."
+      }
+    ],
+    "loesungsweg": [
+      "Suche die Wörter, die sich auf zwei Arten verstehen lassen: «von Ali».",
+      "«von Ali» kann sagen, wer das Velo gestohlen hat (Ali ist der Dieb), oder wem das Velo gehört (es ist Alis Velo).",
+      "Der Stil deiner Sätze spielt keine Rolle. Auch Dass-Sätze («dass Ali das Velo gestohlen hat») und die Schreibweise «Ali's» werden toleriert."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2011-08",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "8" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde je zwei zusammengesetzte Adjektive, indem du ein Nomen voranstellst.\n\n**Beispiel:** blau – **himmelblau**, **stahlblau**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "genau (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "haargenau",
+        "akzeptiert": [
+          "punktgenau",
+          "zielgenau",
+          "zentimetergenau",
+          "passgenau",
+          "millimetergenau"
+        ],
+        "falsch": [
+          {
+            "antwort": "strichgenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "spitzgenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "metergenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "tupfgenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "genau"
+      },
+      {
+        "id": "b",
+        "frage": "genau (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "punktgenau",
+        "akzeptiert": ["haargenau", "zielgenau", "zentimetergenau", "passgenau", "millimetergenau"],
+        "falsch": [
+          {
+            "antwort": "strichgenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "spitzgenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "metergenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "tupfgenau",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "genau"
+      },
+      {
+        "id": "c",
+        "frage": "leicht (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "federleicht",
+        "akzeptiert": ["kinderleicht", "pflegeleicht", "babyleicht"],
+        "falsch": [
+          {
+            "antwort": "fliegenleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "haarleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "fadenleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "papierleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "leicht"
+      },
+      {
+        "id": "d",
+        "frage": "leicht (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "kinderleicht",
+        "akzeptiert": ["federleicht", "pflegeleicht", "babyleicht"],
+        "falsch": [
+          {
+            "antwort": "fliegenleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "haarleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "fadenleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "papierleicht",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "leicht"
+      },
+      {
+        "id": "e",
+        "frage": "schnell (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "blitzschnell",
+        "akzeptiert": ["pfeilschnell", "reaktionsschnell", "spurtschnell"],
+        "falsch": [
+          {
+            "antwort": "mausschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "mäuseschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "windesschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "sauschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "schnell"
+      },
+      {
+        "id": "f",
+        "frage": "schnell (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "pfeilschnell",
+        "akzeptiert": ["blitzschnell", "reaktionsschnell", "spurtschnell"],
+        "falsch": [
+          {
+            "antwort": "mausschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "mäuseschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "windesschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "sauschnell",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "schnell"
+      },
+      {
+        "id": "g",
+        "frage": "kalt (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "eiskalt",
+        "akzeptiert": [
+          "hundekalt",
+          "frostkalt",
+          "gefühlskalt",
+          "herzenskalt",
+          "schweinekalt",
+          "arschkalt",
+          "saukalt"
+        ],
+        "falsch": [
+          {
+            "antwort": "schneekalt",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "kalt"
+      },
+      {
+        "id": "h",
+        "frage": "kalt (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "hundekalt",
+        "akzeptiert": [
+          "eiskalt",
+          "frostkalt",
+          "gefühlskalt",
+          "herzenskalt",
+          "schweinekalt",
+          "arschkalt",
+          "saukalt"
+        ],
+        "falsch": [
+          {
+            "antwort": "schneekalt",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "kalt"
+      }
+    ],
+    "loesungsweg": [
+      "Stelle ein Nomen vor das Adjektiv, oft als Vergleich: genau wie ein Haar ist «haargenau», leicht wie eine Feder ist «federleicht», schnell wie der Blitz ist «blitzschnell», kalt wie Eis ist «eiskalt».",
+      "Das Wort muss es wirklich geben. Massgebend sind der Duden und das Duden-Universalwörterbuch. Die Liste im Korrekturschema ist nicht vollständig.",
+      "Das Nomen darf im Singular oder im Plural stehen, ein Fugen-s oder Fugen-n ist erlaubt (kinderleicht, herzenskalt). Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2011-09",
+    "fach": "deutsch",
+    "thema": "D4",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "9" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze die folgenden Sätze in die verlangte Zeitform.\n\n**Beispiel:** Das ist ungerecht – Präteritum: **Das war ungerecht.**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Sergio geht mit mir zur Schule. – Futur:",
+        "format": "text_liste",
+        "loesung": "Sergio wird mit mir zur Schule gehen.",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Sergio konnte den Brief vorzeigen. – Perfekt:",
+        "format": "text_liste",
+        "loesung": "Sergio hat den Brief vorzeigen können.",
+        "teilweise": [
+          {
+            "antwort": "Sergio hat den Brief vorzeigen gekonnt.",
+            "hinweis": "Dafür gibt es 1 von 2 Punkten. Steht ein Modalverb zusammen mit einem anderen Verb, heisst es im Perfekt «hat … vorzeigen können», nicht «gekonnt»."
+          }
+        ],
+        "falsch": [
+          {
+            "antwort": "Sergio hat den Brief vorgezeigt.",
+            "hinweis": "Das Modalverb «können» fehlt. Es muss auch im Perfekt im Satz bleiben."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Mein Sohn hat das Velo gestohlen. – Präteritum:",
+        "format": "text_liste",
+        "loesung": "Mein Sohn stahl das Velo.",
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Das Herrensöhnchen will das. – Perfekt:",
+        "format": "text_liste",
+        "loesung": "Das Herrensöhnchen hat das gewollt.",
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Das Futur bildest du mit «werden» und dem Infinitiv am Satzende: Sergio **wird** mit mir zur Schule **gehen**.",
+      "b) Das Perfekt bildest du mit «haben» oder «sein». Steht das Modalverb «können» zusammen mit einem anderen Verb, bleibt es im Infinitiv: Sergio **hat** den Brief **vorzeigen können**.",
+      "c) und d) «stehlen» ist unregelmässig, das Präteritum heisst **stahl**. Steht «wollen» allein, braucht das Perfekt das Partizip: Das Herrensöhnchen **hat** das **gewollt**."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2011-10",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": { "art": "original", "jahr": 2011, "nummer": "10" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Ali konnte den Brief zwar vorzeigen, ______ glaubte ihm niemand.",
+        "format": "text_liste",
+        "loesung": "allerdings",
+        "akzeptiert": [
+          "dennoch",
+          "dessenungeachtet",
+          "doch",
+          "es",
+          "gleichwohl",
+          "jedoch",
+          "trotzdem"
+        ],
+        "falsch": [
+          { "antwort": "das", "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch." },
+          { "antwort": "dies", "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch." }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Der Velohändler rief den nächsten Polizeiposten an, ______ er den Diebstahl bemerkt hatte.",
+        "format": "text_liste",
+        "loesung": "als",
+        "akzeptiert": ["da", "nachdem", "sobald", "weil", "zumal"],
+        "falsch": [
+          { "antwort": "zumal da", "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges." }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "______ Ali Sergio ein Fahrrad schenken würde, wäre dieser glücklich.",
+        "format": "text_liste",
+        "loesung": "Wenn",
+        "akzeptiert": ["Falls", "Sobald", "Sofern"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Ali schnitt aus der Zeitung Wörter aus, ______ er einen Brief zusammenstellen konnte.",
+        "format": "text_liste",
+        "loesung": "damit",
+        "akzeptiert": ["dass", "so dass", "sodass", "wodurch", "womit"],
+        "falsch": [
+          {
+            "antwort": "weshalb",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "weswegen",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Überlege, wie die beiden Teilsätze zusammenhängen: a) Gegensatz (zwar …, doch …), b) Zeit oder Grund, c) Bedingung, d) Zweck oder Folge.",
+      "Achte auf die Stellung des Verbs: In a) steht «glaubte» gleich nach der Lücke, darum passt «doch» oder «trotzdem», aber nicht «aber». In b), c) und d) steht das Verb am Schluss, es braucht also ein Wort, das einen Nebensatz einleitet.",
+      "Es darf nur ein einziges Wort sein, und es muss richtig geschrieben sein. Am Satzanfang (c) wird Kleinschreibung toleriert."
+    ],
+    "geprueft": true
+  }
+]

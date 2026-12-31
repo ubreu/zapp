@@ -7,6 +7,7 @@ import type { Aufgabe, Item } from "./typen";
 const text = z.string().min(1);
 const ganz = z.number().int().min(0);
 const basis = { id: text, frage: text.optional() };
+const rechnung = text.optional();
 const groesse = z.strictObject({ wert: z.number().min(0), einheit: text });
 const zeit = z.strictObject({ h: ganz, min: ganz });
 
@@ -16,19 +17,23 @@ export const itemSchema: z.ZodType<Item> = z.discriminatedUnion("format", [
     format: z.literal("zahl"),
     loesung: z.number(),
     einheit: text.optional(),
+    rechnung,
   }),
-  z.strictObject({ ...basis, format: z.literal("groesse"), loesung: groesse }),
+  z.strictObject({ ...basis, format: z.literal("groesse"), loesung: groesse, rechnung }),
   z.strictObject({
     ...basis,
     format: z.literal("zwei_einheiten"),
     loesung: z.strictObject({ gross: groesse, klein: groesse }),
+    auchEinzeln: z.boolean().optional(),
+    rechnung,
   }),
-  z.strictObject({ ...basis, format: z.literal("uhrzeit"), loesung: zeit }),
-  z.strictObject({ ...basis, format: z.literal("dauer"), loesung: zeit }),
+  z.strictObject({ ...basis, format: z.literal("uhrzeit"), loesung: zeit, rechnung }),
+  z.strictObject({ ...basis, format: z.literal("dauer"), loesung: zeit, rechnung }),
   z.strictObject({
     ...basis,
     format: z.literal("bruch"),
     loesung: z.strictObject({ zaehler: ganz, nenner: ganz }),
+    rechnung,
   }),
   z.strictObject({
     ...basis,
@@ -40,6 +45,7 @@ export const itemSchema: z.ZodType<Item> = z.discriminatedUnion("format", [
     format: z.literal("mehrere_zahlen"),
     felder: z.array(text).min(1),
     loesung: z.array(z.number()).min(1),
+    rechnung: z.array(text).optional(),
   }),
   z.strictObject({
     ...basis,
@@ -60,8 +66,10 @@ export const itemSchema: z.ZodType<Item> = z.discriminatedUnion("format", [
     loesung: text,
     akzeptiert: z.array(text).optional(),
     toleriert: z.array(text).optional(),
+    teilweise: z.array(z.strictObject({ antwort: text, hinweis: text })).optional(),
     falsch: z.array(z.strictObject({ antwort: text, hinweis: text })).optional(),
     grossKlein: z.enum(["beachten", "ignorieren"]).optional(),
+    gruppe: text.optional(),
   }),
   z.strictObject({
     ...basis,

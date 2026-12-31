@@ -1,0 +1,588 @@
+[
+  {
+    "id": "d-2013-06",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "6" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Mit dem Wortstamm «weis» kann man neue Wörter bilden.\n\n• Nomen: **Weis**ung\n• Adjektiv: nach**weis**lich\n• Verb: ver**weis**en\n\nSchreibe drei Nomen, fünf Adjektive und drei Verben mit dem Wortstamm «ehr». Bei den Nomen ist es nicht erlaubt, einfach ein Verb grosszuschreiben.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1. Nomen",
+        "format": "text_liste",
+        "loesung": "Ehre",
+        "akzeptiert": [
+          "Ehrbarkeit",
+          "Ehrbegriff",
+          "Ehrbezeugung",
+          "Ehrenamt",
+          "Ehrenmord",
+          "Ehrerbietung",
+          "Ehrfurcht",
+          "Ehrgeiz",
+          "Ehrlichkeit",
+          "Entehrung",
+          "Unehre",
+          "Unehrenhaftigkeit",
+          "Unehrerbietigkeit",
+          "Unehrlichkeit",
+          "Verehrung"
+        ],
+        "falsch": [
+          {
+            "antwort": "Ehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Beehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Entehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Verehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "b",
+        "frage": "2. Nomen",
+        "format": "text_liste",
+        "loesung": "Ehrlichkeit",
+        "akzeptiert": [
+          "Ehrbarkeit",
+          "Ehrbegriff",
+          "Ehrbezeugung",
+          "Ehre",
+          "Ehrenamt",
+          "Ehrenmord",
+          "Ehrerbietung",
+          "Ehrfurcht",
+          "Ehrgeiz",
+          "Entehrung",
+          "Unehre",
+          "Unehrenhaftigkeit",
+          "Unehrerbietigkeit",
+          "Unehrlichkeit",
+          "Verehrung"
+        ],
+        "falsch": [
+          {
+            "antwort": "Ehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Beehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Entehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Verehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "c",
+        "frage": "3. Nomen",
+        "format": "text_liste",
+        "loesung": "Verehrung",
+        "akzeptiert": [
+          "Ehrbarkeit",
+          "Ehrbegriff",
+          "Ehrbezeugung",
+          "Ehre",
+          "Ehrenamt",
+          "Ehrenmord",
+          "Ehrerbietung",
+          "Ehrfurcht",
+          "Ehrgeiz",
+          "Ehrlichkeit",
+          "Entehrung",
+          "Unehre",
+          "Unehrenhaftigkeit",
+          "Unehrerbietigkeit",
+          "Unehrlichkeit"
+        ],
+        "falsch": [
+          {
+            "antwort": "Ehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Beehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Entehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          },
+          {
+            "antwort": "Verehren",
+            "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen."
+          }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "d",
+        "frage": "1. Adjektiv",
+        "format": "text_liste",
+        "loesung": "ehrlich",
+        "akzeptiert": [
+          "ehrbar",
+          "ehrenamtlich",
+          "ehrenhaft",
+          "ehrenvoll",
+          "ehrenwert",
+          "ehrfürchtig",
+          "ehrgeizig",
+          "ehrlos",
+          "unehrenhaft",
+          "unehrenvoll",
+          "unehrlich",
+          "verehrungsvoll",
+          "verehrungswürdig"
+        ],
+        "toleriert": ["beehrt", "entehrt", "geehrt", "verehrt"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "e",
+        "frage": "2. Adjektiv",
+        "format": "text_liste",
+        "loesung": "ehrenhaft",
+        "akzeptiert": [
+          "ehrbar",
+          "ehrenamtlich",
+          "ehrenvoll",
+          "ehrenwert",
+          "ehrfürchtig",
+          "ehrgeizig",
+          "ehrlich",
+          "ehrlos",
+          "unehrenhaft",
+          "unehrenvoll",
+          "unehrlich",
+          "verehrungsvoll",
+          "verehrungswürdig"
+        ],
+        "toleriert": ["beehrt", "entehrt", "geehrt", "verehrt"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "f",
+        "frage": "3. Adjektiv",
+        "format": "text_liste",
+        "loesung": "ehrgeizig",
+        "akzeptiert": [
+          "ehrbar",
+          "ehrenamtlich",
+          "ehrenhaft",
+          "ehrenvoll",
+          "ehrenwert",
+          "ehrfürchtig",
+          "ehrlich",
+          "ehrlos",
+          "unehrenhaft",
+          "unehrenvoll",
+          "unehrlich",
+          "verehrungsvoll",
+          "verehrungswürdig"
+        ],
+        "toleriert": ["beehrt", "entehrt", "geehrt", "verehrt"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "g",
+        "frage": "4. Adjektiv",
+        "format": "text_liste",
+        "loesung": "ehrenvoll",
+        "akzeptiert": [
+          "ehrbar",
+          "ehrenamtlich",
+          "ehrenhaft",
+          "ehrenwert",
+          "ehrfürchtig",
+          "ehrgeizig",
+          "ehrlich",
+          "ehrlos",
+          "unehrenhaft",
+          "unehrenvoll",
+          "unehrlich",
+          "verehrungsvoll",
+          "verehrungswürdig"
+        ],
+        "toleriert": ["beehrt", "entehrt", "geehrt", "verehrt"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "h",
+        "frage": "5. Adjektiv",
+        "format": "text_liste",
+        "loesung": "ehrbar",
+        "akzeptiert": [
+          "ehrenamtlich",
+          "ehrenhaft",
+          "ehrenvoll",
+          "ehrenwert",
+          "ehrfürchtig",
+          "ehrgeizig",
+          "ehrlich",
+          "ehrlos",
+          "unehrenhaft",
+          "unehrenvoll",
+          "unehrlich",
+          "verehrungsvoll",
+          "verehrungswürdig"
+        ],
+        "toleriert": ["beehrt", "entehrt", "geehrt", "verehrt"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "i",
+        "frage": "1. Verb",
+        "format": "text_liste",
+        "loesung": "ehren",
+        "akzeptiert": ["beehren", "entehren", "verehren"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      },
+      {
+        "id": "j",
+        "frage": "2. Verb",
+        "format": "text_liste",
+        "loesung": "verehren",
+        "akzeptiert": ["beehren", "ehren", "entehren"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      },
+      {
+        "id": "k",
+        "frage": "3. Verb",
+        "format": "text_liste",
+        "loesung": "beehren",
+        "akzeptiert": ["ehren", "entehren", "verehren"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm «ehr» bleibt in allen Wörtern gleich. Neue Wörter bildest du mit Vorsilben (be-, ent-, ver-, un-), mit Nachsilben (-ung, -keit, -lich, -bar, -haft, -los) oder durch Zusammensetzen (Ehr-furcht, ehr-geizig).",
+      "Nomen schreibst du gross, zum Beispiel **Ehre**, **Ehrlichkeit**, **Verehrung**. Ein grossgeschriebenes Verb («das Ehren») zählt nicht.",
+      "Adjektive sagen, wie jemand oder etwas ist: **ehrlich**, **ehrenhaft**, **ehrgeizig**, **ehrenvoll**, **ehrbar**. Verben haben die Grundform auf -en: **ehren**, **verehren**, **beehren**."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2013-07",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "7" },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Du wirst dich an meinen Namen erinnern.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "**Du wirst dich an meinen Namen erinnern.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 4
+      },
+      {
+        "id": "c",
+        "frage": "**Hiermit war der Streit für diesen Abend aus.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "**Hiermit war der Streit für diesen Abend aus.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 1
+      },
+      {
+        "id": "e",
+        "frage": "**Auf diesen Ruf wachten die Kraniche auf.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 5
+      },
+      {
+        "id": "f",
+        "frage": "**Auf diesen Ruf wachten die Kraniche auf.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 1
+      },
+      {
+        "id": "g",
+        "frage": "**Ich habe gestern Abend nicht «Ho, ho» gerufen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "h",
+        "frage": "**Ich habe gestern Abend nicht «Ho, ho» gerufen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 2
+      },
+      {
+        "id": "i",
+        "frage": "**Der ganze Zorn verwandelt sich in Heiterkeit.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "j",
+        "frage": "**Der ganze Zorn verwandelt sich in Heiterkeit.** Zeitform?",
+        "format": "auswahl",
+        "optionen": ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt", "Futur"],
+        "loesung": 0
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt und ersetze es durch ein Pronomen. «Der Streit» und «der ganze Zorn» sind «er» (3. Person Singular), «die Kraniche» sind «sie» (3. Person Plural).",
+      "Zeitform: Achte auf alle Teile des Verbs. «wirst … erinnern» (werden und Grundform) ist Futur, «habe … gerufen» (haben und Partizip) ist Perfekt.",
+      "Besteht die Personalform aus einem einzigen Verb, ist es Präsens oder Präteritum: «war» und «wachten … auf» sind Präteritum, «verwandelt sich» ist Präsens."
+    ],
+    "geprueft": true,
+    "tabelle": [
+      ["Satz", "Person und Zahl und Zeitform"],
+      ["Beispiel: Currado liebt die Jagd.", "3. Person Singular Präsens"]
+    ]
+  },
+  {
+    "id": "d-2013-08",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "8" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Im folgenden Text ist jeweils eines der markierten Wörter richtig. Bei der ersten Stelle ist die Lösung schon angegeben.\n\n**Kranich-Invasion treibt Israelis zur Verzweiflung**\n\nKraniche **gelten** (nicht: galten) in manchen Kulturen als Symbol für Klugheit, Glück oder ein langes Leben. Lange Zeit **war/waren** für Israels Bauern die vielen Zugvögel jedoch die reinste Pest.\n\nDie Geräuschkulisse ist ohrenbetäubend. Es **klingt/klang** wie eine Mischung aus Trompeten, Trillern und Pfeifen. Mehr als 30'000 Graue Kraniche überwintern jedes Jahr im Hula-Tal im Norden Israels. Touristen lieben die majestätisch wirkenden Schreitvögel. Die Bauern warteten bis vor kurzem hingegen noch sehnsüchtig darauf, **das/dass** die «Plagegeister» Ende Februar bis **anfang/Anfang** März endlich wieder den Abflug **auf/zu/nach** Europa machten.\n\nDie Schnäbel der Kraniche stehen von vier Uhr morgens bis zwei Stunden nach Sonnenuntergang praktisch nicht still. «Sie sprechen die ganze Zeit, **weil/denn** das hält die Gemeinschaft zusammen», erklärt Nadav Israeli, Leiter des Vogelzentrums im Hula-Naturschutzgebiet.\n\nAber die Vögel sind nicht nur **ungemein/wenig** kommunikativ, sie fressen auch gern. Kichererbsen sind beispielsweise eine Delikatesse. Und genau hier spielte sich ein jährlich wiederkehrender Konflikt **mit/ab/auf** – zwischen den Zugvögeln, Naturschützern und **die/der/dem** Tourismusindustrie einerseits sowie Bauern, die um ihre Ernte fürchteten, andererseits. «In den Augen **der/dem/des** Bauern waren sie eine Pest wie Nager», sagt Israeli.\n\nHeute herrscht ein brüchiger Frieden zwischen den Streitparteien. **Diese/Dieser** beruht auf einem sehr **wirksamen/wirksamem** Mittel: Bestechung. Die Kranich-Kolonie hat nämlich ein Quartier für die Winterferien mit Halbpension **reservieren/reserviert** bekommen. Wenn ein Traktor das Futter auf ein riesiges, brachliegendes Feld bringt, nimmt der Lärm von Zehntausenden aufgeregten Vögeln noch um ein paar Dezibel zu. **Aber/Immerhin** heute fressen sie den Bauern wenigstens nicht mehr die Ernte weg.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Lange Zeit **war/waren** für Israels Bauern die vielen Zugvögel jedoch die reinste Pest.",
+        "format": "auswahl",
+        "optionen": ["war", "waren"],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Die Geräuschkulisse ist ohrenbetäubend. Es **klingt/klang** wie eine Mischung aus Trompeten, Trillern und Pfeifen.",
+        "format": "auswahl",
+        "optionen": ["klingt", "klang"],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Die Bauern warteten bis vor kurzem hingegen noch sehnsüchtig darauf, **das/dass** die «Plagegeister» Ende Februar bis anfang/Anfang März endlich wieder den Abflug auf/zu/nach Europa machten.",
+        "format": "auswahl",
+        "optionen": ["das", "dass"],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "Die Bauern warteten bis vor kurzem hingegen noch sehnsüchtig darauf, das/dass die «Plagegeister» Ende Februar bis **anfang/Anfang** März endlich wieder den Abflug auf/zu/nach Europa machten.",
+        "format": "auswahl",
+        "optionen": ["anfang", "Anfang"],
+        "loesung": 1
+      },
+      {
+        "id": "e",
+        "frage": "Die Bauern warteten bis vor kurzem hingegen noch sehnsüchtig darauf, das/dass die «Plagegeister» Ende Februar bis anfang/Anfang März endlich wieder den Abflug **auf/zu/nach** Europa machten.",
+        "format": "auswahl",
+        "optionen": ["auf", "zu", "nach"],
+        "loesung": 2
+      },
+      {
+        "id": "f",
+        "frage": "«Sie sprechen die ganze Zeit, **weil/denn** das hält die Gemeinschaft zusammen», erklärt Nadav Israeli, Leiter des Vogelzentrums im Hula-Naturschutzgebiet.",
+        "format": "auswahl",
+        "optionen": ["weil", "denn"],
+        "loesung": 1
+      },
+      {
+        "id": "g",
+        "frage": "Aber die Vögel sind nicht nur **ungemein/wenig** kommunikativ, sie fressen auch gern.",
+        "format": "auswahl",
+        "optionen": ["ungemein", "wenig"],
+        "loesung": 0
+      },
+      {
+        "id": "h",
+        "frage": "Und genau hier spielte sich ein jährlich wiederkehrender Konflikt **mit/ab/auf** – zwischen den Zugvögeln, Naturschützern und die/der/dem Tourismusindustrie einerseits sowie Bauern, die um ihre Ernte fürchteten, andererseits.",
+        "format": "auswahl",
+        "optionen": ["mit", "ab", "auf"],
+        "loesung": 1
+      },
+      {
+        "id": "i",
+        "frage": "Und genau hier spielte sich ein jährlich wiederkehrender Konflikt mit/ab/auf – zwischen den Zugvögeln, Naturschützern und **die/der/dem** Tourismusindustrie einerseits sowie Bauern, die um ihre Ernte fürchteten, andererseits.",
+        "format": "auswahl",
+        "optionen": ["die", "der", "dem"],
+        "loesung": 1
+      },
+      {
+        "id": "j",
+        "frage": "«In den Augen **der/dem/des** Bauern waren sie eine Pest wie Nager», sagt Israeli.",
+        "format": "auswahl",
+        "optionen": ["der", "dem", "des"],
+        "loesung": 0
+      },
+      {
+        "id": "k",
+        "frage": "Heute herrscht ein brüchiger Frieden zwischen den Streitparteien. **Diese/Dieser** beruht auf einem sehr wirksamen/wirksamem Mittel: Bestechung.",
+        "format": "auswahl",
+        "optionen": ["Diese", "Dieser"],
+        "loesung": 1
+      },
+      {
+        "id": "l",
+        "frage": "Heute herrscht ein brüchiger Frieden zwischen den Streitparteien. Diese/Dieser beruht auf einem sehr **wirksamen/wirksamem** Mittel: Bestechung.",
+        "format": "auswahl",
+        "optionen": ["wirksamen", "wirksamem"],
+        "loesung": 0
+      },
+      {
+        "id": "m",
+        "frage": "Die Kranich-Kolonie hat nämlich ein Quartier für die Winterferien mit Halbpension **reservieren/reserviert** bekommen.",
+        "format": "auswahl",
+        "optionen": ["reservieren", "reserviert"],
+        "loesung": 1
+      },
+      {
+        "id": "n",
+        "frage": "Wenn ein Traktor das Futter auf ein riesiges, brachliegendes Feld bringt, nimmt der Lärm von Zehntausenden aufgeregten Vögeln noch um ein paar Dezibel zu. **Aber/Immerhin** heute fressen sie den Bauern wenigstens nicht mehr die Ernte weg.",
+        "format": "auswahl",
+        "optionen": ["Aber", "Immerhin"],
+        "loesung": 0
+      }
+    ],
+    "loesungsweg": [
+      "Form des Verbs: «die vielen Zugvögel» ist Mehrzahl, also «waren». Der Abschnitt steht in der Gegenwart («ist ohrenbetäubend»), also «klingt». Vor «bekommen» steht das Partizip: «reserviert bekommen».",
+      "Rechtschreibung: «dass» mit ss leitet einen Nebensatz ein, du kannst es nicht durch «dieses» oder «welches» ersetzen. «Anfang» ist ein Nomen und wird grossgeschrieben.",
+      "Fall und Geschlecht: Nach «zwischen» steht der Dativ («der Tourismusindustrie»), «in den Augen» verlangt den Genitiv («der Bauern»), nach «einem» endet das Adjektiv auf -en («wirksamen Mittel»). «Dieser» bezieht sich auf «Frieden» (männlich).",
+      "Passendes Wort: Man fliegt «nach Europa», ein Konflikt «spielt sich ab», und Vögel, die die ganze Zeit sprechen, sind «ungemein» (sehr) kommunikativ.",
+      "Satzbau: Nach «denn» steht das Verb an zweiter Stelle («denn das hält …»), nach «weil» stünde es am Schluss. Nach «Immerhin» müsste gleich das Verb folgen («Immerhin fressen sie …»), darum passt nur «Aber heute fressen sie …»."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2013-10",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "10" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "□ der Leiter des Vogelzentrums manches unternommen hatte, konnte der Streit nicht leicht geschlichtet werden.",
+        "format": "text_liste",
+        "loesung": "Obwohl",
+        "akzeptiert": ["Obgleich", "Obschon"],
+        "falsch": [
+          { "antwort": "Auch wenn", "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges." }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Die Kraniche unterhalten sich die ganze Zeit miteinander, □ die Gemeinschaft besser zusammenhält.",
+        "format": "text_liste",
+        "loesung": "damit",
+        "akzeptiert": ["sodass", "was", "weshalb", "weswegen", "wodurch"],
+        "toleriert": ["so dass"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Es gab einen jährlich wiederkehrenden Konflikt zwischen den Naturschützern und der Tourismusindustrie einerseits und den Bauern □.",
+        "format": "text_liste",
+        "loesung": "andererseits",
+        "akzeptiert": ["anderseits", "andrerseits"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Bald □ ein Traktor Futter auf das Feld gebracht hatte, nahm der von den aufgeregten Vögeln verursachte Lärm noch etwas zu.",
+        "format": "text_liste",
+        "loesung": "nachdem",
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Der Nebensatz nennt einen Gegengrund: Der Leiter hat viel unternommen, trotzdem liess sich der Streit nicht leicht schlichten. Dazu passt «obwohl» (oder «obgleich», «obschon»). «Auch wenn» sind zwei Wörter.",
+      "b) Das Verb «zusammenhält» steht am Schluss. Es braucht also ein Wort, das einen Nebensatz einleitet und die Folge oder den Zweck nennt: «damit», «sodass», «wodurch», «weshalb», «weswegen» oder «was».",
+      "c) «einerseits» verlangt als Gegenstück «andererseits».",
+      "d) Zuerst wurde das Futter gebracht («gebracht hatte»), danach nahm der Lärm zu. Diese Reihenfolge drückt «nachdem» aus: «Bald nachdem …»."
+    ],
+    "geprueft": true
+  }
+]

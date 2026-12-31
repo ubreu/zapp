@@ -3,7 +3,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, expect, test } from "vitest";
 import { App } from "./App";
-import { BEISPIELE } from "./daten";
+import { BEISPIELE, ORIGINALE } from "./daten";
 
 afterEach(cleanup);
 
@@ -31,4 +31,16 @@ test("«Nochmals» setzt das Beispiel zurück", async () => {
   await nutzer.click(screen.getByRole("button", { name: "Nochmals" }));
   expect(screen.queryByRole("status")).toBeNull();
   expect(screen.getByRole("button", { name: "Prüfen" })).toBeTruthy();
+});
+
+test("die Originalaufgaben lassen sich statt der Beispiele durchsehen", async () => {
+  const nutzer = userEvent.setup();
+  render(<App />);
+  await nutzer.click(screen.getByRole("button", { name: "Originalaufgaben" }));
+  const auswahl = screen.getByRole("navigation", { name: "Originalaufgaben" });
+  expect(auswahl.querySelectorAll("button")).toHaveLength(ORIGINALE.length);
+  expect(screen.getByText("Gestern wurde das Velo von Ali gestohlen.")).toBeTruthy();
+
+  await nutzer.click(screen.getByRole("button", { name: "Beispiele" }));
+  expect(screen.getByText("25 · 37 · 4")).toBeTruthy();
 });

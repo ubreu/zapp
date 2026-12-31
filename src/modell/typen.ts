@@ -33,26 +33,35 @@ type ItemBasis = {
   frage?: string;
 };
 
+/**
+ * Ausdruck mit den Zahlen der Aufgabe, der die Lösung ergeben muss, z.B. "224 - 196".
+ * Die Validierung rechnet ihn nach. Er gilt bei `groesse` in der Einheit der Lösung,
+ * bei `zwei_einheiten` in der kleineren Einheit, bei `uhrzeit` und `dauer` in Minuten.
+ */
+type Nachrechnung = { rechnung?: string };
+
 export type Groesse = { wert: number; einheit: string };
 
 /** Rechenergebnis. `einheit` wird fest neben dem Feld angezeigt. */
-export type ZahlItem = ItemBasis & { format: "zahl"; loesung: number; einheit?: string };
+export type ZahlItem = ItemBasis & Nachrechnung & { format: "zahl"; loesung: number; einheit?: string };
 
 /** Ergebnis mit Einheit, die das Kind selbst wählt. */
-export type GroesseItem = ItemBasis & { format: "groesse"; loesung: Groesse };
+export type GroesseItem = ItemBasis & Nachrechnung & { format: "groesse"; loesung: Groesse };
 
 /** "in kg und g": ganze grosse Einheit plus Rest in der kleinen Einheit. */
-export type ZweiEinheitenItem = ItemBasis & {
+export type ZweiEinheitenItem = ItemBasis & Nachrechnung & {
   format: "zwei_einheiten";
   loesung: { gross: Groesse; klein: Groesse };
+  /** Das Korrekturschema lässt auch eine einzige Einheit gelten (1.866 t oder 1866 kg). */
+  auchEinzeln?: boolean;
 };
 
 export type Zeit = { h: number; min: number };
-export type UhrzeitItem = ItemBasis & { format: "uhrzeit"; loesung: Zeit };
-export type DauerItem = ItemBasis & { format: "dauer"; loesung: Zeit };
+export type UhrzeitItem = ItemBasis & Nachrechnung & { format: "uhrzeit"; loesung: Zeit };
+export type DauerItem = ItemBasis & Nachrechnung & { format: "dauer"; loesung: Zeit };
 
 /** Die Lösung ist vollständig gekürzt. */
-export type BruchItem = ItemBasis & {
+export type BruchItem = ItemBasis & Nachrechnung & {
   format: "bruch";
   loesung: { zaehler: number; nenner: number };
 };
@@ -65,6 +74,7 @@ export type MehrereZahlenItem = ItemBasis & {
   format: "mehrere_zahlen";
   felder: string[];
   loesung: number[];
+  rechnung?: string[]; // eine Rechnung pro Feld
 };
 
 /** `loesung` ist der Index der richtigen Option. */
@@ -89,8 +99,14 @@ export type TextListeItem = ItemBasis & {
   loesung: string;
   akzeptiert?: string[];
   toleriert?: string[];
+  teilweise?: FalscheAntwort[]; // Antworten, für die das Korrekturschema Teilpunkte gibt
   falsch?: FalscheAntwort[];
   grossKlein?: "beachten" | "ignorieren"; // Vorgabe: "beachten"
+  /**
+   * Items mit derselben Gruppe verlangen verschiedene Antworten aus derselben Liste
+   * ("Finde fünf Adjektive"). Eine Antwort gilt in der Gruppe nur einmal.
+   */
+  gruppe?: string;
 };
 
 export type Markierung = { stelle: number; korrektur: string; akzeptiert?: string[] };

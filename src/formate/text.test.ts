@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
 import type { ItemVon } from "../modell/typen";
 import { markieren } from "./markieren";
-import { selbstkontrolle, textListe } from "./text";
+import { schonGenannt, selbstkontrolle, textListe } from "./text";
 
 describe("text_liste", () => {
   const item: ItemVon<"text_liste"> = {
@@ -58,6 +58,33 @@ describe("text_liste", () => {
     expect(textListe.pruefe(strasse, "Straße").bewertung).toBe("richtig");
   });
 
+  test("eine Antwort mit Teilpunkten im Korrekturschema ist teilweise richtig, mit ihrem Hinweis", () => {
+    const satz: ItemVon<"text_liste"> = {
+      id: "a",
+      format: "text_liste",
+      loesung: "Sergio hat den Brief vorzeigen können.",
+      teilweise: [
+        {
+          antwort: "Sergio hat den Brief vorzeigen gekonnt.",
+          hinweis: "Nach einem Infinitiv steht «können», nicht «gekonnt».",
+        },
+      ],
+    };
+    const ergebnis = textListe.pruefe(satz, "Sergio hat den Brief vorzeigen gekonnt.");
+    expect(ergebnis.bewertung).toBe("teilweise");
+    expect(ergebnis.hinweis).toBe("Nach einem Infinitiv steht «können», nicht «gekonnt».");
+  });
+
+  test("ein fehlendes oder anderes Satzschlusszeichen spielt keine Rolle", () => {
+    const satz: ItemVon<"text_liste"> = {
+      id: "a",
+      format: "text_liste",
+      loesung: "Mein Sohn stahl das Velo.",
+    };
+    expect(textListe.pruefe(satz, "Mein Sohn stahl das Velo").bewertung).toBe("richtig");
+    expect(textListe.pruefe(satz, "Mein Sohn stahl das Velo!").bewertung).toBe("richtig");
+  });
+
   test("ist erst mit Text vollständig", () => {
     expect(textListe.vollstaendig(item, "   ")).toBe(false);
     expect(textListe.vollstaendig(item, "b")).toBe(true);
@@ -67,8 +94,28 @@ describe("text_liste", () => {
     expect(textListe.loesungstext(item)).toBe("backte (auch: hat gebacken)");
   });
 
+  test("zeigt höchstens vier weitere akzeptierte Formen", () => {
+    const viele = { ...item, akzeptiert: ["eins", "zwei", "drei", "vier", "fünf", "sechs"] };
+    expect(textListe.loesungstext(viele)).toBe("backte (auch: eins, zwei, drei, vier …)");
+  });
+
   test("die Lösung selbst ist richtig", () => {
     expect(textListe.pruefe(item, textListe.muster(item)).bewertung).toBe("richtig");
+  });
+});
+
+describe("schonGenannt", () => {
+  test("erkennt eine Antwort, die in der Gruppe schon gegeben wurde", () => {
+    expect(schonGenannt("hochmütig", ["gutmütig", "hochmütig"])).toBe(true);
+  });
+
+  test("Gross- und Kleinschreibung, Leerzeichen und Satzzeichen ändern daran nichts", () => {
+    expect(schonGenannt(" Gutmütig. ", ["gutmütig"])).toBe(true);
+  });
+
+  test("eine neue Antwort ist nicht genannt", () => {
+    expect(schonGenannt("sanftmütig", ["gutmütig", "hochmütig"])).toBe(false);
+    expect(schonGenannt("sanftmütig", [])).toBe(false);
   });
 });
 

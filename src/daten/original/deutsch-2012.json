@@ -1,0 +1,444 @@
+[
+  {
+    "id": "d-2012-05",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "5" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Finde je ein passendes zusammengesetztes Adjektiv. Es muss jeweils das Gegenteil zum vorgegebenen Adjektiv bilden. Lösungen mit **super-, mega-, sau-, ultra-** sind nicht erlaubt.\n\nBeispiel: schneeweiss → **rabenschwarz**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "steinreich",
+        "format": "text_liste",
+        "loesung": "bettelarm",
+        "akzeptiert": ["mausarm"],
+        "falsch": [
+          {
+            "antwort": "superarm",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megaarm",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauarm",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultraarm",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "uralt",
+        "format": "text_liste",
+        "loesung": "blutjung",
+        "akzeptiert": ["brandneu", "funkelnagelneu", "nagelneu", "nigelnagelneu"],
+        "falsch": [
+          {
+            "antwort": "superjung",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megajung",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saujung",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultrajung",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "superneu",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "meganeu",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauneu",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultraneu",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "mausetot",
+        "format": "text_liste",
+        "loesung": "quicklebendig",
+        "akzeptiert": ["springlebendig"],
+        "falsch": [
+          {
+            "antwort": "superlebendig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megalebendig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saulebendig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultralebendig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "strohdumm",
+        "format": "text_liste",
+        "loesung": "blitzgescheit",
+        "akzeptiert": ["siebengescheit"],
+        "falsch": [
+          {
+            "antwort": "supergescheit",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megagescheit",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saugescheit",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultragescheit",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "steinhart",
+        "format": "text_liste",
+        "loesung": "butterweich",
+        "akzeptiert": ["daunenweich", "kuschelweich", "samtweich", "seidenweich"],
+        "toleriert": ["windelweich"],
+        "falsch": [
+          {
+            "antwort": "birnenweich",
+            "hinweis": "Diese Antwort gilt laut Korrekturschema als falsch."
+          },
+          {
+            "antwort": "superweich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megaweich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauweich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultraweich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ein zusammengesetztes Adjektiv verstärkt die Bedeutung mit einem Bild: «steinreich» heisst sehr reich.",
+      "Suche zuerst das einfache Gegenteil (reich – arm, alt – jung oder neu, tot – lebendig, dumm – gescheit, hart – weich) und dann ein Wort, das es verstärkt.",
+      "Mögliche Lösungen: bettelarm, blutjung, quicklebendig, blitzgescheit, butterweich."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2012-06",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "6" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Finde 5 Adjektive mit der Endung **-mütig**.\n\nBeispiel: …mütig → **freimütig**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "…mütig",
+        "format": "text_liste",
+        "loesung": "gutmütig",
+        "akzeptiert": [
+          "demütig",
+          "edelmütig",
+          "einmütig",
+          "frevelmütig",
+          "frohmütig",
+          "grossmütig",
+          "hochmütig",
+          "kleinmütig",
+          "langmütig",
+          "reumütig",
+          "sanftmütig",
+          "schwermütig",
+          "übermütig",
+          "wankelmütig",
+          "wehmütig",
+          "weichmütig",
+          "zornmütig"
+        ],
+        "falsch": [
+          {
+            "antwort": "freimütig",
+            "hinweis": "«freimütig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          }
+        ],
+        "gruppe": "mütig"
+      },
+      {
+        "id": "b",
+        "frage": "…mütig",
+        "format": "text_liste",
+        "loesung": "hochmütig",
+        "akzeptiert": [
+          "demütig",
+          "edelmütig",
+          "einmütig",
+          "frevelmütig",
+          "frohmütig",
+          "grossmütig",
+          "gutmütig",
+          "kleinmütig",
+          "langmütig",
+          "reumütig",
+          "sanftmütig",
+          "schwermütig",
+          "übermütig",
+          "wankelmütig",
+          "wehmütig",
+          "weichmütig",
+          "zornmütig"
+        ],
+        "falsch": [
+          {
+            "antwort": "freimütig",
+            "hinweis": "«freimütig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          }
+        ],
+        "gruppe": "mütig"
+      },
+      {
+        "id": "c",
+        "frage": "…mütig",
+        "format": "text_liste",
+        "loesung": "übermütig",
+        "akzeptiert": [
+          "demütig",
+          "edelmütig",
+          "einmütig",
+          "frevelmütig",
+          "frohmütig",
+          "grossmütig",
+          "gutmütig",
+          "hochmütig",
+          "kleinmütig",
+          "langmütig",
+          "reumütig",
+          "sanftmütig",
+          "schwermütig",
+          "wankelmütig",
+          "wehmütig",
+          "weichmütig",
+          "zornmütig"
+        ],
+        "falsch": [
+          {
+            "antwort": "freimütig",
+            "hinweis": "«freimütig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          }
+        ],
+        "gruppe": "mütig"
+      },
+      {
+        "id": "d",
+        "frage": "…mütig",
+        "format": "text_liste",
+        "loesung": "sanftmütig",
+        "akzeptiert": [
+          "demütig",
+          "edelmütig",
+          "einmütig",
+          "frevelmütig",
+          "frohmütig",
+          "grossmütig",
+          "gutmütig",
+          "hochmütig",
+          "kleinmütig",
+          "langmütig",
+          "reumütig",
+          "schwermütig",
+          "übermütig",
+          "wankelmütig",
+          "wehmütig",
+          "weichmütig",
+          "zornmütig"
+        ],
+        "falsch": [
+          {
+            "antwort": "freimütig",
+            "hinweis": "«freimütig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          }
+        ],
+        "gruppe": "mütig"
+      },
+      {
+        "id": "e",
+        "frage": "…mütig",
+        "format": "text_liste",
+        "loesung": "grossmütig",
+        "akzeptiert": [
+          "demütig",
+          "edelmütig",
+          "einmütig",
+          "frevelmütig",
+          "frohmütig",
+          "gutmütig",
+          "hochmütig",
+          "kleinmütig",
+          "langmütig",
+          "reumütig",
+          "sanftmütig",
+          "schwermütig",
+          "übermütig",
+          "wankelmütig",
+          "wehmütig",
+          "weichmütig",
+          "zornmütig"
+        ],
+        "falsch": [
+          {
+            "antwort": "freimütig",
+            "hinweis": "«freimütig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          }
+        ],
+        "gruppe": "mütig"
+      }
+    ],
+    "loesungsweg": [
+      "Setze vor «-mütig» ein Wort, das zu einer Stimmung oder Haltung passt: gut → gutmütig, hoch → hochmütig, sanft → sanftmütig.",
+      "Gesucht sind fünf verschiedene Adjektive. Laut Korrekturschema gelten: demütig, edelmütig, einmütig, frevelmütig, frohmütig, grossmütig, gutmütig, hochmütig, kleinmütig, langmütig, reumütig, sanftmütig, schwermütig, übermütig, wankelmütig, wehmütig, weichmütig, zornmütig."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2012-07",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "7" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ergänze die Lücken mit einem Wort, in dem das Element **-halt-** vorkommt.\n\nBeispiel: Hier ist es kaum … . → **auszuhalten**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Sein ganzes … kam mir merkwürdig vor.",
+        "format": "text_liste",
+        "loesung": "Verhalten",
+        "akzeptiert": ["Balzverhalten", "Drohverhalten"]
+      },
+      {
+        "id": "b",
+        "frage": "Nur drei Kinder haben sich der Stimme … .",
+        "format": "text_liste",
+        "loesung": "enthalten"
+      },
+      {
+        "id": "c",
+        "frage": "Das …datum des Joghurts ist abgelaufen.",
+        "format": "text_liste",
+        "loesung": "Haltbarkeits",
+        "akzeptiert": ["Haltbarkeitsdatum", "Frischhalte", "Frischhaltedatum"]
+      },
+      {
+        "id": "d",
+        "frage": "Glaubt ihr, ihr könntet mit unserem Tempo … ?",
+        "format": "text_liste",
+        "loesung": "mithalten"
+      },
+      {
+        "id": "e",
+        "frage": "Er war wütend und reagierte … .",
+        "format": "text_liste",
+        "loesung": "ungehalten"
+      }
+    ],
+    "loesungsweg": [
+      "Alle gesuchten Wörter gehören zur Wortfamilie «halten». Überlege, welche Vorsilbe oder welche Zusammensetzung in den Satz passt.",
+      "a) das Verhalten (ein Nomen, darum gross), b) sich der Stimme enthalten, c) Haltbarkeitsdatum oder Frischhaltedatum, d) mithalten, e) ungehalten (das heisst verärgert)."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "d-2012-08",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "8" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die 6 verlangten Verbformen.\n\nBeispiel: finden (2. Person Singular, Präsens) → **du findest**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "melden (2. Person Plural, Perfekt)",
+        "format": "text_liste",
+        "loesung": "ihr habt gemeldet"
+      },
+      {
+        "id": "b",
+        "frage": "klingen (3. Person Singular, Perfekt)",
+        "format": "text_liste",
+        "loesung": "er hat geklungen",
+        "akzeptiert": ["sie hat geklungen", "es hat geklungen", "er/sie/es hat geklungen"]
+      },
+      {
+        "id": "c",
+        "frage": "rufen (2. Person Singular, Präteritum)",
+        "format": "text_liste",
+        "loesung": "du riefst"
+      },
+      {
+        "id": "d",
+        "frage": "sitzen (2. Person Plural, Perfekt)",
+        "format": "text_liste",
+        "loesung": "ihr habt gesessen",
+        "akzeptiert": ["ihr seid gesessen"]
+      },
+      {
+        "id": "e",
+        "frage": "anbieten wollen (3. Person Plural, Futur)",
+        "format": "text_liste",
+        "loesung": "sie werden anbieten wollen"
+      },
+      {
+        "id": "f",
+        "frage": "bewegen können (1. Person Singular, Perfekt)",
+        "format": "text_liste",
+        "loesung": "ich habe bewegen können"
+      }
+    ],
+    "loesungsweg": [
+      "Das Perfekt besteht aus einer Personalform von «haben» oder «sein» und dem Partizip II: ihr habt gemeldet, er hat geklungen. Bei «sitzen» gelten «ihr habt gesessen» und «ihr seid gesessen».",
+      "«rufen» ist unregelmässig: Im Präteritum wechselt der Stammvokal zu ie, also «du riefst».",
+      "Das Futur bildest du mit «werden» und dem Infinitiv: sie werden anbieten wollen. Steht ein Modalverb im Perfekt bei einem zweiten Verb, bleibt es im Infinitiv: ich habe bewegen können."
+    ],
+    "geprueft": true
+  }
+]

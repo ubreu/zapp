@@ -1,5 +1,6 @@
 import { useState } from "react";
-import type { Aufgabe, Bewertung } from "../modell/typen";
+import type { Antwort } from "../formate";
+import type { Aufgabe, Bewertung, Item } from "../modell/typen";
 import { ItemKarte } from "./ItemKarte";
 import { Text } from "./Text";
 
@@ -13,13 +14,25 @@ export function AufgabeAnsicht(props: {
 }) {
   const { aufgabe, onAbschluss } = props;
   const [ergebnisse, setErgebnisse] = useState<Record<string, Bewertung>>({});
+  const [antworten, setAntworten] = useState<Record<string, Antwort>>({});
   const erledigt = Object.keys(ergebnisse).length;
   const [kopfzeile, ...zeilen] = aufgabe.tabelle ?? [];
 
-  const melde = (itemId: string, bewertung: Bewertung) => {
+  const melde = (itemId: string, bewertung: Bewertung, antwort: Antwort) => {
     const neu = { ...ergebnisse, [itemId]: bewertung };
     setErgebnisse(neu);
+    setAntworten({ ...antworten, [itemId]: antwort });
     if (Object.keys(neu).length === aufgabe.items.length) onAbschluss?.(neu);
+  };
+
+  /** Was in der Gruppe des Items schon geantwortet wurde. Dasselbe Wort zählt nur einmal. */
+  const vergeben = (item: Item): string[] => {
+    if (item.format !== "text_liste" || item.gruppe === undefined) return [];
+    return aufgabe.items.flatMap((anderes) => {
+      const antwort = antworten[anderes.id];
+      const gleicheGruppe = anderes.format === "text_liste" && anderes.gruppe === item.gruppe;
+      return gleicheGruppe && typeof antwort === "string" ? [antwort] : [];
+    });
   };
 
   return (
@@ -35,7 +48,9 @@ export function AufgabeAnsicht(props: {
             <thead>
               <tr>
                 {kopfzeile.map((zelle, i) => (
-                  <th key={i}>{zelle}</th>
+                  <th key={i}>
+                    <Text text={zelle} einzeilig />
+                  </th>
                 ))}
               </tr>
             </thead>
@@ -43,7 +58,9 @@ export function AufgabeAnsicht(props: {
               {zeilen.map((zeile, i) => (
                 <tr key={i}>
                   {zeile.map((zelle, j) => (
-                    <td key={j}>{zelle}</td>
+                    <td key={j}>
+                      <Text text={zelle} einzeilig />
+                    </td>
                   ))}
                 </tr>
               ))}
@@ -59,7 +76,8 @@ export function AufgabeAnsicht(props: {
             item={item}
             marke={aufgabe.items.length > 1 ? `${item.id})` : undefined}
             aktiv={i === erledigt}
-            onErgebnis={(bewertung) => melde(item.id, bewertung)}
+            vergeben={vergeben(item)}
+            onErgebnis={(bewertung, antwort) => melde(item.id, bewertung, antwort)}
           />
         ))}
 

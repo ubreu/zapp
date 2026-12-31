@@ -1,0 +1,225 @@
+[
+  {
+    "id": "m-2014-01",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Rechne aus.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Gib das Ergebnis in hl und l an:\n\n(17 · 6 hl 35 l) + {{bruch 38 9 25}} hl",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 146, "einheit": "hl" },
+          "klein": { "wert": 31, "einheit": "l" }
+        },
+        "auchEinzeln": true,
+        "rechnung": "17 * (6 * 100 + 35) + (38 + 9/25) * 100"
+      },
+      {
+        "id": "b",
+        "frage": "Gib die Lösung in kg und g an:\n\n□ − ({{bruch 34 1 8}} kg : 13) = 3192 g",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 5, "einheit": "kg" },
+          "klein": { "wert": 817, "einheit": "g" }
+        },
+        "auchEinzeln": true,
+        "rechnung": "3192 + (34 + 1/8) * 1000 / 13"
+      }
+    ],
+    "loesungsweg": [
+      "a) Rechne alles in Liter um: 6 hl 35 l = 635 l und {{bruch 38 9 25}} hl = 38.36 hl = 3836 l.",
+      "a) 17 · 635 l = 10'795 l",
+      "a) 10'795 l + 3836 l = 14'631 l = 146 hl 31 l",
+      "b) Rechne in Gramm um: {{bruch 34 1 8}} kg = 34.125 kg = 34'125 g. Dann ist 34'125 g : 13 = 2625 g.",
+      "b) □ − 2625 g = 3192 g, also □ = 3192 g + 2625 g = 5817 g = 5 kg 817 g"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-02",
+    "fach": "mathe",
+    "thema": "M2",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "2" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib die Lösung als Dezimalzahl an:\n\n(576.825 + {{bruch 32 27 40}}) : □ = 126.6 − (16 · {{bruch 4 3 5}})",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 11.5,
+        "rechnung": "(576.825 + (32 + 27/40)) / (126.6 - 16 * (4 + 3/5))"
+      }
+    ],
+    "loesungsweg": [
+      "Schreibe die Brüche als Dezimalzahlen: {{bruch 32 27 40}} = 32.675 (denn {{bruch 27 40}} = {{bruch 675 1000}}) und {{bruch 4 3 5}} = 4.6.",
+      "Linke Klammer: 576.825 + 32.675 = 609.5",
+      "Rechte Seite: 16 · 4.6 = 73.6 und 126.6 − 73.6 = 53",
+      "Es bleibt 609.5 : □ = 53. Also ist □ = 609.5 : 53 = 11.5."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-03",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "3" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Ein Geschenkpaket ist 30 cm lang, und die Höhe des Pakets ist {{bruch 2 3}} der Breite des Pakets. Rundherum sind Bänder gebunden mit einer Gesamtlänge von 330 cm (ohne Knoten). Wie breit ist das Paket?",
+    "bild": "bilder/m-2014-03.png",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 21, "einheit": "cm" },
+        "rechnung": "(330 - 4 * 30) / 6 / (1 + 2/3)"
+      }
+    ],
+    "loesungsweg": [
+      "Zwei Bänder laufen der Länge nach um das Paket. Das eine misst 2 · 30 cm + 2 · Höhe, das andere 2 · 30 cm + 2 · Breite.",
+      "Zwei Bänder laufen quer um das Paket. Jedes misst 2 · Breite + 2 · Höhe.",
+      "Zusammen sind das 4 · 30 cm + 6 · Breite + 6 · Höhe = 330 cm. Ohne die 120 cm bleiben 210 cm, also ist Breite + Höhe = 210 cm : 6 = 35 cm.",
+      "Die Höhe ist {{bruch 2 3}} der Breite: Die Breite hat 3 Teile, die Höhe 2 Teile, zusammen 5 Teile. Ein Teil ist 35 cm : 5 = 7 cm.",
+      "Breite = 3 · 7 cm = 21 cm"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-04",
+    "fach": "mathe",
+    "thema": "M4",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Erik, Kevin und Lea bauen eine Sandburg. Sie beginnen um 9 Uhr und sind dann erfahrungsgemäss um 14:30 Uhr fertig. Heute aber möchten sie eine grössere Sandburg bauen. Deshalb planen sie zu dritt {{bruch 1 1 2}} Stunden mehr Zeit ein. Wie viele Kinder müssen ihnen von Anfang an helfen, wenn die grössere Sandburg schon um 12 Uhr fertig sein soll?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 4,
+        "einheit": "Kinder",
+        "rechnung": "3 * ((14 + 30/60 - 9) + (1 + 1/2)) / (12 - 9) - 3"
+      }
+    ],
+    "loesungsweg": [
+      "Von 9 Uhr bis 14:30 Uhr sind es 5 h 30 min. Für die grössere Sandburg planen die drei 5 h 30 min + 1 h 30 min = 7 h ein.",
+      "Drei Kinder arbeiten je 7 h. Ein Kind allein bräuchte 3 · 7 h = 21 h.",
+      "Von 9 Uhr bis 12 Uhr sind es nur 3 h. Dafür braucht es 21 : 3 = 7 Kinder.",
+      "Drei Kinder sind schon da: 7 − 3 = 4 Kinder müssen helfen."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-05",
+    "fach": "mathe",
+    "thema": "M9",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "5" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Eine Strasse soll auf einer Länge von 900 m auf beiden Seiten mit Bäumen im gleichen Abstand bepflanzt werden. Der erste Baum wird jeweils 30 m nach dem Anfang des Strassenstücks gepflanzt, der letzte jeweils 30 m vor dem Ende des Strassenstücks. Insgesamt benötigt man 50 Bäume. Wie viele Meter vor dem Ende des 900 m langen Strassenstücks steht der 18. Baum?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 275,
+        "einheit": "m",
+        "rechnung": "900 - (30 + (18 - 1) * (900 - 30 - 30) / (50 / 2 - 1))"
+      }
+    ],
+    "loesungsweg": [
+      "Die 50 Bäume stehen auf beiden Seiten. Auf jeder Seite sind es 50 : 2 = 25 Bäume.",
+      "Der erste Baum steht bei 30 m, der letzte bei 900 m − 30 m = 870 m. Dazwischen liegen 870 m − 30 m = 840 m.",
+      "Zwischen 25 Bäumen gibt es 24 Abstände: 840 m : 24 = 35 m.",
+      "Bis zum 18. Baum sind es 17 Abstände: 30 m + 17 · 35 m = 30 m + 595 m = 625 m nach dem Anfang.",
+      "Bis zum Ende fehlen noch 900 m − 625 m = 275 m."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-06",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Ein Velofahrer erreicht das Ziel seiner Fahrt um 12:30 Uhr. Um 10 Uhr hat er die Hälfte der ganzen Strecke zurückgelegt, um 12 Uhr insgesamt 126 km.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Wie lang ist die ganze Strecke?",
+        "format": "groesse",
+        "loesung": { "wert": 140, "einheit": "km" },
+        "rechnung": "2 * (12 + 30/60 - 10) * 126 / ((12 + 30/60 - 10) + (12 - 10))"
+      },
+      {
+        "id": "b",
+        "frage": "Mit welcher konstanten Geschwindigkeit war der Velofahrer unterwegs?",
+        "format": "groesse",
+        "loesung": { "wert": 28, "einheit": "km/h" },
+        "rechnung": "126 / ((12 + 30/60 - 10) + (12 - 10))"
+      }
+    ],
+    "loesungsweg": [
+      "Um 10 Uhr hat er die Hälfte geschafft, um 12:30 Uhr ist er am Ziel. Für die zweite Hälfte braucht er also 2 h 30 min, für die ganze Strecke 5 h.",
+      "Er ist darum um 7:30 Uhr losgefahren. Bis 12 Uhr ist er 4 h 30 min unterwegs und hat 126 km zurückgelegt.",
+      "4 h 30 min sind 9 halbe Stunden: 126 km : 9 = 14 km in einer halben Stunde. Die Geschwindigkeit ist 28 km/h.",
+      "Die ganze Strecke: 5 · 28 km = 140 km"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-07",
+    "fach": "mathe",
+    "thema": "M8",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "7" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Wir betrachten fünfstellige Zahlen, bei denen von links nach rechts jede Ziffer grösser ist als die ihr vorangehende. Finde alle solchen Zahlen, die grösser als 20 000 sind und deren Quersumme 25 ist. Notiere alle gesuchten Zahlen der Grösse nach. Beginne mit der kleinsten.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahlenliste",
+        "loesung": [23479, 23569, 23578, 24568, 34567]
+      }
+    ],
+    "loesungsweg": [
+      "Die Zahl ist grösser als 20 000, und die Ziffern werden von links nach rechts immer grösser. Die erste Ziffer ist darum mindestens 2.",
+      "Erste Ziffer 2: Die anderen vier Ziffern ergeben zusammen 25 − 2 = 23. Gehe sie der Reihe nach durch: 3 + 4 + 7 + 9, 3 + 5 + 6 + 9, 3 + 5 + 7 + 8 und 4 + 5 + 6 + 8.",
+      "Erste Ziffer 3: Die anderen vier Ziffern ergeben zusammen 22. Das geht nur mit 4 + 5 + 6 + 7.",
+      "Erste Ziffer 4 oder grösser: Schon die kleinsten Ziffern 4 + 5 + 6 + 7 + 8 = 30 sind zu viel.",
+      "Die Zahlen sind 23479, 23569, 23578, 24568 und 34567."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2014-08",
+    "fach": "mathe",
+    "thema": "M4",
+    "quelle": { "art": "original", "jahr": 2014, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Eine Bäckerei bestellt 16 Säcke zu je 2.5 kg Weissmehl und 18 Säcke zu je 2 kg Roggenmehl und bezahlt insgesamt 132 Fr. Dabei kosten 9 kg Roggenmehl gleich viel wie 12 kg Weissmehl. Wie teuer wird die nächste Bestellung von 20 Säcken Weissmehl und 15 Säcken Roggenmehl?",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 135, "einheit": "Fr." },
+        "rechnung": "(20 * 2.5 + 15 * 2 * 12 / 9) * 132 / (16 * 2.5 + 18 * 2 * 12 / 9)"
+      }
+    ],
+    "loesungsweg": [
+      "Erste Bestellung: 16 · 2.5 kg = 40 kg Weissmehl und 18 · 2 kg = 36 kg Roggenmehl.",
+      "9 kg Roggenmehl kosten gleich viel wie 12 kg Weissmehl. 36 kg Roggenmehl sind 4 · 9 kg, sie kosten gleich viel wie 4 · 12 kg = 48 kg Weissmehl.",
+      "Die erste Bestellung kostet also gleich viel wie 40 kg + 48 kg = 88 kg Weissmehl. 1 kg Weissmehl kostet 132 Fr. : 88 = 1.50 Fr.",
+      "Nächste Bestellung: 20 · 2.5 kg = 50 kg Weissmehl und 15 · 2 kg = 30 kg Roggenmehl. 30 kg Roggenmehl kosten gleich viel wie 40 kg Weissmehl.",
+      "Zusammen kostet das gleich viel wie 50 kg + 40 kg = 90 kg Weissmehl: 90 · 1.50 Fr. = 135 Fr."
+    ],
+    "geprueft": true
+  }
+]

@@ -76,6 +76,12 @@ describe("groesse", () => {
   test("zeigt die Lösung mit Einheit", () => {
     expect(groesse.loesungstext(item)).toBe("350 m");
   });
+
+  test("zeigt Frankenbeträge mit Rappen zweistellig", () => {
+    const preis = { ...item, loesung: { wert: 1.2, einheit: "Fr." } };
+    expect(groesse.loesungstext(preis)).toBe("1.20 Fr.");
+    expect(groesse.loesungstext({ ...item, loesung: { wert: 135, einheit: "Fr." } })).toBe("135 Fr.");
+  });
 });
 
 describe("zwei_einheiten", () => {
@@ -122,6 +128,37 @@ describe("zwei_einheiten", () => {
 
   test("zeigt die Lösung in beiden Einheiten", () => {
     expect(zweiEinheiten.loesungstext(item)).toBe("6 kg 898 g");
+  });
+
+  describe("wenn das Korrekturschema auch eine einzige Einheit gelten lässt", () => {
+    const grosszuegig: ItemVon<"zwei_einheiten"> = { ...item, auchEinzeln: true };
+
+    test("die Dezimalform in der grossen Einheit ist richtig und nennt die verlangte Form", () => {
+      const ergebnis = zweiEinheiten.pruefe(grosszuegig, { gross: "6.898", klein: "" });
+      expect(ergebnis.bewertung).toBe("richtig");
+      expect(ergebnis.hinweis).toMatch(/6 kg 898 g/);
+    });
+
+    test("alles in der kleinen Einheit ist richtig und nennt die verlangte Form", () => {
+      const ergebnis = zweiEinheiten.pruefe(grosszuegig, { gross: "", klein: "6898" });
+      expect(ergebnis.bewertung).toBe("richtig");
+      expect(ergebnis.hinweis).toMatch(/6 kg 898 g/);
+    });
+
+    test("die verlangte Form ist richtig, ohne Hinweis", () => {
+      const ergebnis = zweiEinheiten.pruefe(grosszuegig, { gross: "6", klein: "898" });
+      expect(ergebnis).toEqual({ bewertung: "richtig" });
+    });
+
+    test("eine in beiden Feldern nicht fertig umgewandelte Angabe bleibt teilweise richtig", () => {
+      const ergebnis = zweiEinheiten.pruefe(grosszuegig, { gross: "5", klein: "1898" });
+      expect(ergebnis.bewertung).toBe("teilweise");
+    });
+
+    test("ein anderer Wert bleibt falsch", () => {
+      expect(zweiEinheiten.pruefe(grosszuegig, { gross: "6.9", klein: "" }).bewertung).toBe("falsch");
+      expect(zweiEinheiten.pruefe(grosszuegig, { gross: "", klein: "6890" }).bewertung).toBe("falsch");
+    });
   });
 });
 

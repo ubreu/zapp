@@ -1,6 +1,13 @@
 import { inBasis, istEinheit, vergleichbar } from "./einheiten";
+import type { Groesse } from "../modell/typen";
 import type { FormatDef } from "./format";
 import { formatiereZahl, gleich, parseZahl } from "./zahlen";
+
+/** Frankenbeträge mit Rappen stehen zweistellig da: 1.20 Fr. */
+function zeige({ wert, einheit }: Groesse): string {
+  const mitRappen = einheit === "Fr." && !Number.isInteger(wert);
+  return `${formatiereZahl(wert, mitRappen ? 2 : undefined)} ${einheit}`;
+}
 
 export const groesse: FormatDef<"groesse"> = {
   leer: () => ({ wert: "", einheit: null }),
@@ -22,7 +29,7 @@ export const groesse: FormatDef<"groesse"> = {
     return { bewertung: "falsch" };
   },
   muster: (item) => ({ wert: String(item.loesung.wert), einheit: item.loesung.einheit }),
-  loesungstext: (item) => `${formatiereZahl(item.loesung.wert)} ${item.loesung.einheit}`,
+  loesungstext: (item) => zeige(item.loesung),
 };
 
 export const zweiEinheiten: FormatDef<"zwei_einheiten"> = {
@@ -44,6 +51,15 @@ export const zweiEinheiten: FormatDef<"zwei_einheiten"> = {
     const sollSumme =
       inBasis(sollGross.wert, sollGross.einheit) + inBasis(sollKlein.wert, sollKlein.einheit);
     if (!gleich(summe, sollSumme)) return { bewertung: "falsch" };
+
+    if (item.auchEinzeln && (gross === 0 || klein === 0)) {
+      return {
+        bewertung: "richtig",
+        hinweis:
+          `Das gilt in der Prüfung auch. Verlangt ist die Form ` +
+          `«${zweiEinheiten.loesungstext(item)}».`,
+      };
+    }
 
     if (!Number.isInteger(gross)) {
       return {

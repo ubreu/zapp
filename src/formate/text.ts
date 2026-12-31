@@ -10,6 +10,22 @@ export function normalisiere(text: string): string {
     .replace(/[’`´]/g, "'");
 }
 
+// Ob ein Satz mit Punkt, Ausrufezeichen oder ohne Zeichen endet, spielt keine Rolle.
+const genau = (text: string) => normalisiere(text).replace(/[.!?]+$/, "").trimEnd();
+const ohneGrossKlein = (text: string) => genau(text).toLowerCase();
+
+/** Wie viele weitere richtige Formen neben der Musterlösung gezeigt werden. */
+const MAX_WEITERE = 4;
+
+/**
+ * Ob die Antwort unter den bisherigen Antworten derselben Gruppe schon vorkommt.
+ * Dasselbe Wort zählt in einer Gruppe nur einmal.
+ */
+export function schonGenannt(antwort: string, bisherige: string[]): boolean {
+  const eingabe = ohneGrossKlein(antwort);
+  return bisherige.some((bisher) => ohneGrossKlein(bisher) === eingabe);
+}
+
 export const textListe: FormatDef<"text_liste"> = {
   leer: () => "",
   vollstaendig: (_item, antwort) => antwort.trim() !== "",
@@ -19,8 +35,6 @@ export const textListe: FormatDef<"text_liste"> = {
     const falsche = item.falsch ?? [];
     const toleriertHinweis = `Das wird toleriert. Die Musterlösung ist «${item.loesung}».`;
 
-    const genau = (text: string) => normalisiere(text);
-    const ohneGrossKlein = (text: string) => normalisiere(text).toLowerCase();
     const schluessel = item.grossKlein === "ignorieren" ? ohneGrossKlein : genau;
 
     const eingabe = schluessel(antwort);
@@ -29,8 +43,11 @@ export const textListe: FormatDef<"text_liste"> = {
       return { bewertung: "richtig", hinweis: toleriertHinweis };
     }
 
-    // Als falsch genannte Antworten bleiben falsch, auch wenn nur die Grossschreibung abweicht.
+    // Im Korrekturschema genannte Antworten behalten ihre Bewertung, auch wenn nur die
+    // Grossschreibung abweicht.
     const klein = ohneGrossKlein(antwort);
+    const teilpunkte = item.teilweise?.find((t) => ohneGrossKlein(t.antwort) === klein);
+    if (teilpunkte) return { bewertung: "teilweise", hinweis: teilpunkte.hinweis };
     const genannt = falsche.find((f) => ohneGrossKlein(f.antwort) === klein);
     if (genannt) return { bewertung: "falsch", hinweis: genannt.hinweis };
 
@@ -40,8 +57,12 @@ export const textListe: FormatDef<"text_liste"> = {
     return { bewertung: "offen" };
   },
   muster: (item) => item.loesung,
-  loesungstext: (item) =>
-    item.akzeptiert?.length ? `${item.loesung} (auch: ${item.akzeptiert.join(", ")})` : item.loesung,
+  loesungstext: (item) => {
+    const weitere = item.akzeptiert ?? [];
+    if (weitere.length === 0) return item.loesung;
+    const gezeigt = weitere.slice(0, MAX_WEITERE).join(", ");
+    return `${item.loesung} (auch: ${gezeigt}${weitere.length > MAX_WEITERE ? " …" : ""})`;
+  },
 };
 
 export const selbstkontrolle: FormatDef<"selbstkontrolle"> = {

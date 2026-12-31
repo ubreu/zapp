@@ -1,5 +1,6 @@
 import { type FormEvent, useState } from "react";
 import { type Antwort, istVollstaendig, leereAntwort, loesungstext, pruefe } from "../formate";
+import { schonGenannt } from "../formate/text";
 import type { Bewertung, Item, Pruefergebnis } from "../modell/typen";
 import { Text } from "./Text";
 import { Eingabe } from "./eingaben";
@@ -26,21 +27,33 @@ export function ItemKarte(props: {
   marke?: string;
   /** Nur das aktive Item nimmt Eingaben an. Spätere Teilaufgaben zeigen erst ihre Frage. */
   aktiv: boolean;
-  onErgebnis: (bewertung: Bewertung) => void;
+  /** Antworten, die in der Gruppe dieses Items schon gegeben wurden und nicht nochmals zählen. */
+  vergeben?: string[];
+  onErgebnis: (bewertung: Bewertung, antwort: Antwort) => void;
 }) {
-  const { item, marke, aktiv, onErgebnis } = props;
+  const { item, marke, aktiv, vergeben = [], onErgebnis } = props;
   const [antwort, setAntwort] = useState<Antwort>(() => leereAntwort(item));
   const [ergebnis, setErgebnis] = useState<Pruefergebnis | null>(null);
   const [bewertung, setBewertung] = useState<Bewertung | null>(null);
+  const [doppelt, setDoppelt] = useState(false);
 
   const schliesseAb = (neu: Bewertung) => {
     setBewertung(neu);
-    onErgebnis(neu);
+    onErgebnis(neu, antwort);
+  };
+
+  const aendere = (neu: Antwort) => {
+    setAntwort(neu);
+    setDoppelt(false);
   };
 
   const absenden = (ereignis: FormEvent) => {
     ereignis.preventDefault();
     if (ergebnis !== null || !istVollstaendig(item, antwort)) return;
+    if (typeof antwort === "string" && schonGenannt(antwort, vergeben)) {
+      setDoppelt(true);
+      return;
+    }
     const neu = pruefe(item, antwort);
     setErgebnis(neu);
     if (neu.bewertung !== "offen") schliesseAb(neu.bewertung);
@@ -65,7 +78,13 @@ export function ItemKarte(props: {
   return (
     <form className="item" onSubmit={absenden}>
       {kopf}
-      <Eingabe item={item} antwort={antwort} onChange={setAntwort} gesperrt={ergebnis !== null} />
+      <Eingabe item={item} antwort={antwort} onChange={aendere} gesperrt={ergebnis !== null} />
+
+      {doppelt && (
+        <p className="einwand" role="alert">
+          Diese Antwort hast du schon genannt. Suche eine andere.
+        </p>
+      )}
 
       {ergebnis === null && (
         <button type="submit" className="knopf" disabled={!istVollstaendig(item, antwort)}>

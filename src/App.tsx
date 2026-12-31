@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BEISPIELE } from "./daten";
+import { BEISPIELE, ORIGINALE } from "./daten";
 import type { Aufgabe, Format } from "./modell/typen";
 import { AufgabeAnsicht } from "./ui/AufgabeAnsicht";
 
@@ -24,36 +24,60 @@ function formate(aufgabe: Aufgabe): string {
   return [...new Set(namen)].join(" + ");
 }
 
+const SAMMLUNGEN = [
+  { name: "Beispiele", aufgaben: BEISPIELE, titel: (a: Aufgabe) => `${a.thema} · ${formate(a)}` },
+  { name: "Originalaufgaben", aufgaben: ORIGINALE, titel: (a: Aufgabe) => `${a.id} · ${a.thema}` },
+];
+
 /**
- * Etappe 1: Galerie der Antwortformate mit Beispieldaten.
+ * Galerie zum Durchsehen: die Antwortformate mit Beispieldaten und die Originalaufgaben.
  * In Etappe 3 tritt die Tageseinheit an ihre Stelle.
  */
 export function App() {
+  const [sammlung, setSammlung] = useState(0);
   const [index, setIndex] = useState(0);
   const [runde, setRunde] = useState(0);
-  const aufgabe = BEISPIELE[index];
+  const { name, aufgaben, titel } = SAMMLUNGEN[sammlung] ?? SAMMLUNGEN[0]!;
+  const aufgabe = aufgaben[index];
 
   const waehle = (neu: number) => {
     setIndex(neu);
     setRunde(0);
   };
 
+  const wechsle = (neu: number) => {
+    setSammlung(neu);
+    waehle(0);
+  };
+
   return (
     <div className="app">
       <header className="kopf">
         <h1>Zapp</h1>
-        <p className="leise">Antwortformate mit Beispieldaten</p>
+        <div className="wahlreihe" role="group" aria-label="Sammlung">
+          {SAMMLUNGEN.map((eintrag, i) => (
+            <button
+              key={eintrag.name}
+              type="button"
+              className="wahl"
+              aria-pressed={i === sammlung}
+              onClick={() => wechsle(i)}
+            >
+              {eintrag.name}
+            </button>
+          ))}
+        </div>
       </header>
 
-      <nav className="beispiele" aria-label="Beispiele">
-        {BEISPIELE.map((beispiel, i) => (
+      <nav className="beispiele" aria-label={name}>
+        {aufgaben.map((eintrag, i) => (
           <button
-            key={beispiel.id}
+            key={eintrag.id}
             type="button"
             aria-current={i === index}
             onClick={() => waehle(i)}
           >
-            {beispiel.thema} · {formate(beispiel)}
+            {titel(eintrag)}
           </button>
         ))}
       </nav>
@@ -65,9 +89,9 @@ export function App() {
             <button type="button" className="knopf zweitrangig" onClick={() => setRunde(runde + 1)}>
               Nochmals
             </button>
-            {index + 1 < BEISPIELE.length && (
+            {index + 1 < aufgaben.length && (
               <button type="button" className="knopf zweitrangig" onClick={() => waehle(index + 1)}>
-                Nächstes Beispiel
+                Nächste Aufgabe
               </button>
             )}
           </div>

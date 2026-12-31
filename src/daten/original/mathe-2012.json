@@ -1,0 +1,205 @@
+[
+  {
+    "id": "m-2012-01",
+    "fach": "mathe",
+    "thema": "M2",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib die Lösung als Dezimalzahl an:\n\n(978.5 : 38) + □ = 13 · {{bruch 17 3 40}}",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 196.225,
+        "rechnung": "13 * (17 + 3/40) - 978.5 / 38"
+      }
+    ],
+    "loesungsweg": [
+      "Rechne zuerst die Klammer aus: 978.5 : 38 = 25.75",
+      "Schreibe die gemischte Zahl als Dezimalzahl: {{bruch 17 3 40}} = 17.075",
+      "Rechne die rechte Seite aus: 13 · 17.075 = 221.975",
+      "Der Platzhalter ist der Unterschied: 221.975 − 25.75 = 196.225"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-02",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "2" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib das Ergebnis in h und min an:\n\n929 min + (2964 min : 19) − (35 · {{bruch 5 12}} h)",
+    "items": [
+      {
+        "id": "a",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 3, "einheit": "h" },
+          "klein": { "wert": 30, "einheit": "min" }
+        },
+        "rechnung": "929 + 2964 / 19 - 35 * 5 / 12 * 60"
+      }
+    ],
+    "loesungsweg": [
+      "Rechne möglichst alles in Minuten. Erste Klammer: 2964 min : 19 = 156 min",
+      "929 min + 156 min = 1085 min",
+      "Zweite Klammer: {{bruch 5 12}} h sind 25 min, also 35 · 25 min = 875 min",
+      "1085 min − 875 min = 210 min = 3 h 30 min"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-03",
+    "fach": "mathe",
+    "thema": "M7",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "3" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Eine Bäuerin verkauft Schnittblumen auf dem Markt. Eine Blume soll 0.75 Fr. kosten, damit die Bäuerin 102 Fr. einnimmt. Am Vorabend zerstört ein Hagelsturm einen Viertel der Schnittblumen, und 17 gehen danach noch auf dem Transport kaputt, sodass sie unverkäuflich sind. Zu welchem Stückpreis muss die Bäuerin nun die Schnittblumen verkaufen, damit sie dennoch 102 Fr. einnimmt?",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 1.2, "einheit": "Fr." },
+        "rechnung": "102 / (102 / 0.75 - 102 / 0.75 / 4 - 17)"
+      }
+    ],
+    "loesungsweg": [
+      "Um 102 Fr. einzunehmen, müsste die Bäuerin zum ursprünglichen Preis 102 Fr. : 0.75 Fr. = 136 Schnittblumen verkaufen.",
+      "Der Hagel zerstört einen Viertel davon: 136 : 4 = 34 Schnittblumen.",
+      "Dazu kommen 17 Blumen vom Transport: 34 + 17 = 51 Blumen sind unverkäuflich. Es bleiben 136 − 51 = 85 Schnittblumen.",
+      "Mit 85 Blumen soll sie 102 Fr. einnehmen: 102 Fr. : 85 = 1.20 Fr. pro Blume."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-04",
+    "fach": "mathe",
+    "thema": "M4",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Aus den Solarzellen auf dem Dach eines Einfamilienhauses wird eine Batterie geladen, die für neun Glühbirnen während 114 Stunden Strom liefert. Neuerdings steht in den beiden Kinderzimmern zusätzlich je eine Leseleuchte mit Energiesparlampe. Eine Glühbirne verbraucht gleich viel Strom wie vier Energiesparlampen. Wie viele Stunden reicht nun die Batterie für die neun Glühbirnen und die zwei Energiesparlampen?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 108,
+        "einheit": "Stunden",
+        "rechnung": "9 * 4 * 114 / (9 * 4 + 2)"
+      }
+    ],
+    "loesungsweg": [
+      "Rechne mit Energiesparlampen: 9 Glühbirnen verbrauchen gleich viel Strom wie 9 · 4 = 36 Energiesparlampen.",
+      "Mit den 2 Leseleuchten sind es so viel wie 36 + 2 = 38 Energiesparlampen.",
+      "Für 36 Energiesparlampen reicht die Batterie 114 h, für 1 Energiesparlampe 36 · 114 h = 4104 h.",
+      "Für 38 Energiesparlampen reicht sie 4104 h : 38 = 108 h."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-05",
+    "fach": "mathe",
+    "thema": "M8",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "5" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Notiere alle geraden Zahlen mit der Quersumme 12, die zwischen 3500 und 4000 liegen. Sortiere sie der Grösse nach und beginne mit der kleinsten.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahlenliste",
+        "loesung": [3504, 3522, 3540, 3612, 3630, 3702, 3720, 3810, 3900]
+      }
+    ],
+    "loesungsweg": [
+      "Alle Zahlen beginnen mit der Ziffer 3. Die drei anderen Ziffern ergeben zusammen 12 − 3 = 9.",
+      "Die Hunderterziffer ist mindestens 5. Die Zahl ist gerade, also ist die Einerziffer 0, 2, 4, 6 oder 8.",
+      "Hunderterziffer 5: Zehner und Einer ergeben zusammen 4. Das geht mit 3504, 3522 und 3540.",
+      "Hunderterziffer 6: zusammen 3, also 3612 und 3630. Hunderterziffer 7: zusammen 2, also 3702 und 3720.",
+      "Hunderterziffer 8: zusammen 1, also 3810. Hunderterziffer 9: zusammen 0, also 3900.",
+      "Es sind 9 Zahlen: 3504, 3522, 3540, 3612, 3630, 3702, 3720, 3810, 3900."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-06",
+    "fach": "mathe",
+    "thema": "M6",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "In einer Getränkefabrik wird Mineralwasser in Flaschen abgefüllt. Maschine 1 füllt 4400 Flaschen pro Stunde ab. Maschine 2 füllt 3200 Flaschen pro Stunde ab. Maschine 3 füllt 2400 Flaschen pro Stunde ab. Um 7.30 Uhr wird Maschine 1 gestartet, um 7.45 Uhr Maschine 2 und um 8 Uhr Maschine 3. Um wie viel Uhr sind 35000 Flaschen abgefüllt?",
+    "items": [
+      {
+        "id": "a",
+        "format": "uhrzeit",
+        "loesung": { "h": 11, "min": 12 },
+        "rechnung": "8 * 60 + (35000 - 4400 * (8 * 60 - (7 * 60 + 30)) / 60 - 3200 * (8 * 60 - (7 * 60 + 45)) / 60) * 60 / (4400 + 3200 + 2400)"
+      }
+    ],
+    "loesungsweg": [
+      "Bis um 8 Uhr läuft Maschine 1 eine halbe Stunde: 4400 : 2 = 2200 Flaschen. Maschine 2 läuft eine Viertelstunde: 3200 : 4 = 800 Flaschen.",
+      "Bis 8 Uhr sind 2200 + 800 = 3000 Flaschen abgefüllt. Es fehlen noch 35000 − 3000 = 32000 Flaschen.",
+      "Ab 8 Uhr füllen alle drei Maschinen zusammen 4400 + 3200 + 2400 = 10000 Flaschen pro Stunde ab.",
+      "Für 32000 Flaschen brauchen sie 32000 : 10000 = 3.2 h = 3 h 12 min.",
+      "8 Uhr + 3 h 12 min: Um 11.12 Uhr sind 35000 Flaschen abgefüllt."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-08",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Herr Huber verlässt A um 7.23 Uhr in Richtung B. Während der ersten 36 Minuten fährt er mit einer durchschnittlichen Geschwindigkeit von 95 km/h. Da sich das Wetter verschlechtert, kann er während der nächsten 26 km nur mit einer durchschnittlichen Geschwindigkeit von 65 km/h fahren. Um 9.05 Uhr muss Herr Huber in B eintreffen, welches 160 km von A entfernt ist. Mit welcher durchschnittlichen Geschwindigkeit muss Herr Huber das letzte Stück seines Weges zurücklegen?",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 110, "einheit": "km/h" },
+        "rechnung": "(160 - 95 * 36 / 60 - 26) / ((9 * 60 + 5 - (7 * 60 + 23) - 36 - 26 / 65 * 60) / 60)"
+      }
+    ],
+    "loesungsweg": [
+      "Erster Abschnitt: In 60 min legt Herr Huber 95 km zurück, in 12 min 19 km, in 36 min 57 km.",
+      "Zweiter Abschnitt: Für 65 km benötigt er 60 min, für 13 km 12 min, für 26 km 24 min.",
+      "Diese beiden Abschnitte messen zusammen 57 km + 26 km = 83 km, und er benötigt dafür 36 min + 24 min = 60 min.",
+      "Von 7.23 Uhr bis 9.05 Uhr dauert die ganze Reise 1 h 42 min. Für den letzten Abschnitt bleiben 42 min und 160 km − 83 km = 77 km.",
+      "In 42 min muss er 77 km zurücklegen, das sind in 6 min 11 km und in 60 min 110 km.",
+      "Er muss das letzte Stück mit 110 km/h fahren."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2012-09",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2012, "nummer": "9" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Von den drei abgebildeten Rechtecken ist jedes halb so breit wie das vorangehende. Die Länge des mittleren Rechtecks beträgt {{bruch 2 3}} der Länge des grössten Rechtecks und die Länge des kleinsten Rechtecks beträgt {{bruch 2 3}} der Länge des mittleren. Der Umfang aller drei Rechtecke zusammen beträgt 49.5 cm. Berechne die Breite des grössten Rechtecks.",
+    "bild": "bilder/m-2012-09.png",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 6, "einheit": "cm" },
+        "rechnung": "(49.5 - 2 * (4.5 / (2/3) + 4.5 + 4.5 * 2/3)) / (2 * (1 + 2 + 4)) * 4"
+      }
+    ],
+    "loesungsweg": [
+      "Das mittlere Rechteck ist 4.5 cm lang. Das kleinste ist {{bruch 2 3}} davon lang: 3 cm. Beim grössten sind 4.5 cm erst {{bruch 2 3}} der Länge, es ist also 4.5 cm : 2 · 3 = 6.75 cm lang.",
+      "Jede Länge kommt im Umfang zweimal vor. Alle Längen zusammen messen 2 · (6.75 cm + 4.5 cm + 3 cm) = 28.5 cm.",
+      "Für die Breiten bleiben 49.5 cm − 28.5 cm = 21 cm.",
+      "Miss mit der Breite des kleinsten Rechtecks: Das kleinste Rechteck trägt 2 Breiten bei, das mittlere 4 und das grösste 8. Das sind zusammen 14 Breiten.",
+      "14 Breiten messen 21 cm. Das kleinste Rechteck ist also 21 cm : 14 = 1.5 cm breit.",
+      "Das mittlere ist 3 cm breit und das grösste 6 cm."
+    ],
+    "geprueft": true
+  }
+]

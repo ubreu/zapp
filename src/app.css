@@ -76,6 +76,16 @@ input:focus-visible {
   font-size: 1.4rem;
 }
 
+.kopf {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.kopf .wahl[aria-pressed="true"] {
+  border-color: var(--akzent);
+  background: var(--akzent-hell);
+}
+
 .beispiele {
   display: flex;
   gap: 8px;
@@ -271,6 +281,12 @@ input:focus-visible {
   border: 2px solid var(--linie);
   border-radius: 12px;
   background: var(--karte);
+}
+
+.einwand {
+  margin: 0;
+  color: var(--teilweise);
+  font-weight: 600;
 }
 
 .wahl.gewaehlt {

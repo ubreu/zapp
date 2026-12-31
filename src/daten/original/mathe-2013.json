@@ -1,0 +1,218 @@
+[
+  {
+    "id": "m-2013-01",
+    "fach": "mathe",
+    "thema": "M1",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "1" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Rechne aus.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Gib die Lösung in Minuten an:\n\n(9 h 21 min : 17) + □ = {{bruch 2 5 12}} h",
+        "format": "zahl",
+        "loesung": 112,
+        "einheit": "min",
+        "rechnung": "(2 + 5/12) * 60 - (9 * 60 + 21) / 17"
+      },
+      {
+        "id": "b",
+        "frage": "Gib die Lösung in t und kg an:\n\n{{bruch 44 13 20}} t − (14 · 3 t 56 kg)",
+        "format": "zwei_einheiten",
+        "loesung": {
+          "gross": { "wert": 1, "einheit": "t" },
+          "klein": { "wert": 866, "einheit": "kg" }
+        },
+        "auchEinzeln": true,
+        "rechnung": "(44 + 13/20) * 1000 - 14 * (3 * 1000 + 56)"
+      }
+    ],
+    "loesungsweg": [
+      "a) Wandle in Minuten um: 9 h 21 min = 561 min. {{bruch 5 12}} h sind 25 min, also {{bruch 2 5 12}} h = 145 min.",
+      "a) 561 min : 17 = 33 min",
+      "a) □ = 145 min − 33 min = 112 min",
+      "b) Wandle in kg um: {{bruch 13 20}} t sind 650 kg, also {{bruch 44 13 20}} t = 44'650 kg. 3 t 56 kg = 3'056 kg.",
+      "b) 14 · 3'056 kg = 42'784 kg",
+      "b) 44'650 kg − 42'784 kg = 1'866 kg = 1 t 866 kg"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-02",
+    "fach": "mathe",
+    "thema": "M2",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "2" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gib die Lösung als Dezimalzahl an:\n\n(3 · {{bruch 51 11 25}}) − □ = ({{bruch 691 5 8}} + 436.375) : 48",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 130.82,
+        "rechnung": "3 * (51 + 11/25) - ((691 + 5/8) + 436.375) / 48"
+      }
+    ],
+    "loesungsweg": [
+      "Rechne zuerst die rechte Seite aus: {{bruch 691 5 8}} = 691.625, also 691.625 + 436.375 = 1'128.",
+      "1'128 : 48 = 23.5",
+      "Linke Seite: {{bruch 51 11 25}} = 51.44, also 3 · 51.44 = 154.32.",
+      "Jetzt steht da: 154.32 − □ = 23.5",
+      "□ = 154.32 − 23.5 = 130.82"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-03",
+    "fach": "mathe",
+    "thema": "M7",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "3" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Ein Hochzeitsstrauss mit Lilien und Rosen ohne Dornen kostet 184 Fr. Plötzlich bemerkt der Florist, dass drei Rosen dennoch Dornen haben und deshalb durch zwei Lilien ersetzt werden müssen. Der Strauss enthält jetzt sechs Lilien. Der Preis des Strausses bleibt gleich. Eine Rose kostet 8.- Fr. Wie viele Rosen enthält der Strauss am Schluss?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 14,
+        "einheit": "Rosen",
+        "rechnung": "(184 - 6 * (3 * 8 / 2)) / 8"
+      }
+    ],
+    "loesungsweg": [
+      "Der Preis bleibt gleich, also kosten zwei Lilien gleich viel wie drei Rosen: 3 · 8 Fr. = 24 Fr.",
+      "Eine Lilie kostet 24 Fr. : 2 = 12 Fr.",
+      "Am Schluss sind es sechs Lilien: 6 · 12 Fr. = 72 Fr.",
+      "Für die Rosen bleiben 184 Fr. − 72 Fr. = 112 Fr.",
+      "112 Fr. : 8 Fr. = 14. Der Strauss enthält am Schluss 14 Rosen."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-04",
+    "fach": "mathe",
+    "thema": "M12",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "4" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Gegeben sind drei Figuren mit jeweils gleichem Umfang: ein gleichseitiges Dreieck, ein Quadrat und ein Rechteck. Beim Rechteck ist die Länge doppelt so lang wie die Breite. Der Umfang aller Figuren zusammen ist 86.4 cm. Wie lang ist eine Strecke, die aus einer Dreiecksseite, einer Quadratseite und einer Breite des Rechtecks gebildet wird?",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 21.6, "einheit": "cm" },
+        "rechnung": "86.4 / 3 / 3 + 86.4 / 3 / 4 + 86.4 / 3 / (2 + 1 + 2 + 1)"
+      }
+    ],
+    "loesungsweg": [
+      "Alle drei Figuren haben den gleichen Umfang: 86.4 cm : 3 = 28.8 cm",
+      "Dreiecksseite: 28.8 cm : 3 = 9.6 cm",
+      "Quadratseite: 28.8 cm : 4 = 7.2 cm",
+      "Rechteck: Die Länge ist so lang wie zwei Breiten, der Umfang besteht also aus 6 Breiten. Breite: 28.8 cm : 6 = 4.8 cm",
+      "Strecke: 9.6 cm + 7.2 cm + 4.8 cm = 21.6 cm"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-05",
+    "fach": "mathe",
+    "thema": "M7",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "5" },
+    "umfang": "pruefung",
+    "schwierigkeit": 2,
+    "text": "Eine Familie hat fünf Kinder. A ist das älteste Kind, dann kommt B, dann C und schliesslich kommen die Zwillinge D und E. Diese fünf Kinder schlachten das Sparschweinchen, das 661.60 Fr. enthält. Die beiden Zwillinge bekommen gleich viel Geld. Jedes der Kinder A, B und C erhält jeweils gleich viel Geld wie alle jüngeren Kinder zusammen.\n\nWie viel bekommt B?",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 165.4, "einheit": "Fr." },
+        "rechnung": "661.60 / (8 + 4 + 2 + 1 + 1) * 4"
+      }
+    ],
+    "loesungsweg": [
+      "Rechne mit Teilen: D und E erhalten je 1 Teil.",
+      "C erhält so viel wie D und E zusammen: 1 + 1 = 2 Teile.",
+      "B erhält so viel wie C, D und E zusammen: 2 + 1 + 1 = 4 Teile. A erhält so viel wie B, C, D und E zusammen: 4 + 2 + 1 + 1 = 8 Teile.",
+      "Zusammen sind es 8 + 4 + 2 + 1 + 1 = 16 Teile. Ein Teil: 661.60 Fr. : 16 = 41.35 Fr.",
+      "B bekommt 4 · 41.35 Fr. = 165.40 Fr."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-06",
+    "fach": "mathe",
+    "thema": "M6",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "6" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Für die Kirschenernte würden 15 Bauern 20 Tage benötigen. Da die Bauern eine Regenperiode befürchten, lassen sie sich von 14 Schülern während neun Tagen in den Sommerferien bei der Ernte helfen. Sieben Schüler pflücken gleich viele Kirschen wie fünf Bauern in derselben Zeit. Wie viele Tage dauert die gesamte Kirschenernte nun?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 14,
+        "einheit": "Tage",
+        "rechnung": "9 + (15 * 20 - 9 * (15 + 14 / 7 * 5)) / 15"
+      }
+    ],
+    "loesungsweg": [
+      "Die ganze Ernte: 15 Bauern · 20 Tage = 300 Tagesarbeiten eines Bauern.",
+      "Sieben Schüler leisten so viel wie fünf Bauern, 14 Schüler also so viel wie 10 Bauern.",
+      "An den neun Tagen arbeiten 15 Bauern und 14 Schüler, das ist so viel wie 25 Bauern: 9 · 25 = 225 Tagesarbeiten.",
+      "Es bleiben 300 − 225 = 75 Tagesarbeiten für die 15 Bauern allein: 75 : 15 = 5 Tage.",
+      "Die gesamte Ernte dauert 9 Tage + 5 Tage = 14 Tage."
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-07",
+    "fach": "mathe",
+    "thema": "M5",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "7" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Paula plant mit ihrem Pferd Merlin einen Ritt: Zuerst 18 Minuten Schritt (6 km/h) und dann 8 Minuten Trab (15 km/h). Leider wirft der übermütige Merlin Paula nach 13 Minuten ab. Bis Paula wieder weiterreiten kann, entsteht ein Unterbruch. Um zur geplanten Zeit am Ziel zu sein, reitet Paula den Rest der Strecke im Galopp (25 km/h). Wie lange dauerte der Unterbruch?",
+    "items": [
+      {
+        "id": "a",
+        "format": "groesse",
+        "loesung": { "wert": 7, "einheit": "min" },
+        "rechnung": "18 + 8 - 13 - (18 * 6 / 60 + 8 * 15 / 60 - 13 * 6 / 60) / 25 * 60"
+      }
+    ],
+    "loesungsweg": [
+      "Geplante Strecke: 18 min Schritt sind 6 km : 60 · 18 = 1.8 km, 8 min Trab sind 15 km : 60 · 8 = 2 km. Zusammen 3.8 km in 18 min + 8 min = 26 min.",
+      "Bis zum Abwurf nach 13 min reitet Paula im Schritt: 6 km : 60 · 13 = 1.3 km",
+      "Rest der Strecke: 3.8 km − 1.3 km = 2.5 km",
+      "Im Galopp schafft Merlin 25 km in 60 min. 2.5 km sind ein Zehntel davon: 60 min : 10 = 6 min",
+      "Geritten ist Paula 13 min + 6 min = 19 min. Unterbruch: 26 min − 19 min = 7 min"
+    ],
+    "geprueft": true
+  },
+  {
+    "id": "m-2013-08",
+    "fach": "mathe",
+    "thema": "M4",
+    "quelle": { "art": "original", "jahr": 2013, "nummer": "8" },
+    "umfang": "pruefung",
+    "schwierigkeit": 3,
+    "text": "Eine Alpwiese gibt für 120 Schafe während 75 Tagen Futter. Nach 36 Tagen werden wegen eines kurzen aber schweren Unwetters drei Fünftel der noch nicht abgegrasten Alpwiese mit Geröll bedeckt. Deshalb verlassen zwei Fünftel der Schafe die Alp. Für wie viele Tage haben die auf der Alp verbleibenden Schafe noch Futter?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zahl",
+        "loesung": 26,
+        "einheit": "Tage",
+        "rechnung": "(75 - 36) * 120 * (1 - 3/5) / (120 * (1 - 2/5))"
+      }
+    ],
+    "loesungsweg": [
+      "Nach 36 Tagen reicht das Futter für 120 Schafe noch 75 − 36 = 39 Tage. Das sind 39 · 120 = 4'680 Tagesrationen.",
+      "Drei Fünftel davon sind bedeckt, zwei Fünftel bleiben: 4'680 : 5 · 2 = 1'872 Tagesrationen.",
+      "Zwei Fünftel der Schafe gehen weg, drei Fünftel bleiben: 120 : 5 · 3 = 72 Schafe.",
+      "1'872 : 72 = 26. Die verbleibenden Schafe haben noch für 26 Tage Futter."
+    ],
+    "geprueft": true
+  }
+]
