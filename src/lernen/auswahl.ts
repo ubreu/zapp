@@ -2,8 +2,8 @@ import type { Fortschritt } from "../modell/typen";
 import { istFaellig } from "./leitner";
 import type { Uebung } from "./uebungen";
 
-/** Die fünf Stellen einer Tageseinheit (Spezifikation, Abschnitt 5). */
-const STELLEN: Uebung["art"][] = ["pruefung", "kurz", "set", "set", "set"];
+/** Die vier Stellen einer Tageseinheit (Spezifikation, Abschnitt 5). */
+const STELLEN: Uebung["art"][] = ["pruefung", "kurz", "set", "set"];
 const MAX_WIEDERHOLUNGEN = 2;
 
 export type Tagesplan = {
@@ -71,7 +71,7 @@ function vorrat(uebungen: Uebung[], fortschritt: Fortschritt, heute: string) {
  * Stellt die Tageseinheit zusammen: höchstens zwei fällige Wiederholungen, der Rest neue
  * Aufgaben in aufsteigender Schwierigkeit. Die Mathe-Aufgaben stammen aus verschiedenen
  * Themen, die Deutsch-Sets aus verschiedenen Typen. Reicht der Pool dafür nicht, werden
- * die Regeln schrittweise gelockert, damit der Tag trotzdem fünf Aufgaben hat.
+ * die Regeln schrittweise gelockert, damit der Tag trotzdem vier Aufgaben hat.
  */
 export function planeTag(uebungen: Uebung[], fortschritt: Fortschritt, heute: string): Tagesplan {
   const { faellig, neu, spaeter } = vorrat(uebungen, fortschritt, heute);

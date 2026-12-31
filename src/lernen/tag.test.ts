@@ -38,7 +38,7 @@ describe("beginneTag", () => {
   test("legt den Plan für heute an", () => {
     const stand = beginneTag(fortschritt(), UEBUNGEN, HEUTE);
     expect(stand.tage[HEUTE]).toMatchObject({ erledigt: false, ergebnis: {}, weg: {} });
-    expect(stand.tage[HEUTE]?.plan).toHaveLength(5);
+    expect(stand.tage[HEUTE]?.plan).toHaveLength(4);
   });
 
   test("lässt einen begonnenen Tag unverändert", () => {
@@ -131,10 +131,10 @@ describe("schliesseUebung", () => {
 
   test("der Tag ist erst nach der letzten Aufgabe erledigt", () => {
     let stand = begonnen;
-    for (const id of plan.slice(0, 4)) stand = schliesseUebung(stand, HEUTE, id, { a: "richtig" });
+    for (const id of plan.slice(0, 3)) stand = schliesseUebung(stand, HEUTE, id, { a: "richtig" });
     expect(stand.tage[HEUTE]?.erledigt).toBe(false);
     expect(stand.sterne[HEUTE]).toBeUndefined();
-    stand = schliesseUebung(stand, HEUTE, plan[4]!, { a: "richtig" });
+    stand = schliesseUebung(stand, HEUTE, plan[3]!, { a: "richtig" });
     expect(stand.tage[HEUTE]?.erledigt).toBe(true);
   });
 

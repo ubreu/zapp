@@ -69,7 +69,7 @@ async function loese(nutzer: Nutzer, richtig = true) {
 
 async function loeseTag(nutzer: Nutzer, richtig = true) {
   await nutzer.click(knopf("Heute üben"));
-  for (let i = 0; i < 5; i++) await loese(nutzer, richtig);
+  for (let i = 0; i < 4; i++) await loese(nutzer, richtig);
 }
 
 describe("Startbildschirm", () => {
@@ -91,7 +91,7 @@ describe("Startbildschirm", () => {
   test("bietet die Tageseinheit an", () => {
     starte();
     expect(knopf("Heute üben")).toBeTruthy();
-    expect(screen.getByText("5 Aufgaben, rund 15 Minuten")).toBeTruthy();
+    expect(screen.getByText("4 Aufgaben, rund 15 Minuten")).toBeTruthy();
   });
 
   test("zeigt die Serie", () => {
@@ -114,19 +114,19 @@ describe("Startbildschirm", () => {
 });
 
 describe("Tageseinheit", () => {
-  test("beginnt mit der ersten von fünf Aufgaben", async () => {
+  test("beginnt mit der ersten von vier Aufgaben", async () => {
     const { nutzer } = starte();
     await nutzer.click(knopf("Heute üben"));
-    expect(screen.getByLabelText("Aufgabe 1 von 5")).toBeTruthy();
+    expect(screen.getByLabelText("Aufgabe 1 von 4")).toBeTruthy();
     expect(screen.getByText("Mathematik")).toBeTruthy();
     expect(screen.getByText("Aufgabe p-1")).toBeTruthy();
   });
 
-  test("führt durch fünf Aufgaben zum Abschluss", async () => {
+  test("führt durch vier Aufgaben zum Abschluss", async () => {
     const { nutzer, stand } = starte();
     await nutzer.click(knopf("Heute üben"));
-    for (let i = 0; i < 4; i++) await loese(nutzer);
-    expect(screen.getByLabelText("Aufgabe 5 von 5")).toBeTruthy();
+    for (let i = 0; i < 3; i++) await loese(nutzer);
+    expect(screen.getByLabelText("Aufgabe 4 von 4")).toBeTruthy();
     expect(stand().tage["2027-01-06"]?.erledigt).toBe(false);
 
     await loese(nutzer);
@@ -152,10 +152,10 @@ describe("Tageseinheit", () => {
     await loese(nutzer);
     await loese(nutzer);
     await nutzer.click(knopf("Pause"));
-    expect(screen.getByText("Aufgabe 3 von 5 wartet")).toBeTruthy();
+    expect(screen.getByText("Aufgabe 3 von 4 wartet")).toBeTruthy();
 
     await nutzer.click(knopf("Heute üben"));
-    expect(screen.getByLabelText("Aufgabe 3 von 5")).toBeTruthy();
+    expect(screen.getByLabelText("Aufgabe 3 von 4")).toBeTruthy();
   });
 
   test("nach Schliessen und Neustart geht die Einheit an derselben Stelle weiter", async () => {
@@ -167,7 +167,7 @@ describe("Tageseinheit", () => {
 
     const { nutzer } = starte({ speicher: erste.speicher });
     await nutzer.click(knopf("Heute üben"));
-    expect(screen.getByLabelText("Aufgabe 3 von 5")).toBeTruthy();
+    expect(screen.getByLabelText("Aufgabe 3 von 4")).toBeTruthy();
     expect(screen.getByText("Deutsch")).toBeTruthy();
   });
 
@@ -191,7 +191,7 @@ describe("Abschluss", () => {
     await loeseTag(nutzer);
     expect(screen.getByLabelText("3 von 3 Sternen")).toBeTruthy();
     expect(screen.getByText("Tageseinheit abgeschlossen")).toBeTruthy();
-    expect(screen.getByText("Alle 5 Aufgaben richtig")).toBeTruthy();
+    expect(screen.getByText("Alle 4 Aufgaben richtig")).toBeTruthy();
     expect(stand().sterne).toEqual({ "2027-01-06": 3 });
   });
 
@@ -201,12 +201,12 @@ describe("Abschluss", () => {
     expect(screen.getByLabelText("1 von 3 Sternen")).toBeTruthy();
   });
 
-  test("fasst die fünf Aufgaben zusammen", async () => {
+  test("fasst die vier Aufgaben zusammen", async () => {
     const { nutzer } = starte();
     await loeseTag(nutzer);
     const rueckblick = screen.getByRole("list", { name: "Deine Aufgaben" });
     const zeilen = within(rueckblick).getAllByRole("listitem");
-    expect(zeilen).toHaveLength(5);
+    expect(zeilen).toHaveLength(4);
     expect(zeilen[0]?.textContent).toContain("Proportionalität");
     expect(zeilen[0]?.textContent).toContain("Richtig");
     expect(zeilen[0]?.textContent).toContain("Lösungsweg nachvollziehbar: Ja");
@@ -327,8 +327,7 @@ describe("Weiter üben", () => {
     const { nutzer } = starte();
     await loeseTag(nutzer);
     await nutzer.click(knopf("Weiter üben"));
-    await loese(nutzer);
-    await loese(nutzer);
+    for (let i = 0; i < 3; i++) await loese(nutzer);
     expect(screen.getByRole("heading", { name: "Für heute geschafft" })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "Weiter üben" })).toBeNull();
   });

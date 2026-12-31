@@ -14,7 +14,7 @@ const BEWERTUNG: Record<Bewertung, string> = {
 
 const WEG: Record<Selbsturteil, string> = { ja: "Ja", teilweise: "Teilweise", nein: "Nein" };
 
-/** Zusammenfassung nach der Tageseinheit: Sterne, Serie und die fünf Aufgaben. */
+/** Zusammenfassung nach der Tageseinheit: Sterne, Serie und die Aufgaben des Tages. */
 export function Abschluss(props: {
   tag: Tagesstand;
   sterne: number;

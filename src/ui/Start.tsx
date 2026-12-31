@@ -75,7 +75,7 @@ export function Start(props: {
               <p className="leise">
                 {begonnenBei
                   ? `Aufgabe ${begonnenBei.stelle + 1} von ${begonnenBei.anzahl} wartet`
-                  : "5 Aufgaben, rund 15 Minuten"}
+                  : "4 Aufgaben, rund 15 Minuten"}
               </p>
             </div>
           )}

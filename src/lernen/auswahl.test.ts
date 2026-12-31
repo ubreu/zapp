@@ -28,9 +28,9 @@ function plane(aufgaben: Aufgabe[], stand: Fortschritt = fortschritt()) {
 }
 
 describe("planeTag", () => {
-  test("ein Tag hat eine Prüfungsaufgabe, eine Kurzaufgabe und drei Deutsch-Sets", () => {
+  test("ein Tag hat eine Prüfungsaufgabe, eine Kurzaufgabe und zwei Deutsch-Sets", () => {
     const { uebungen } = plane(POOL);
-    expect(uebungen.map((u) => u.art)).toEqual(["pruefung", "kurz", "set", "set", "set"]);
+    expect(uebungen.map((u) => u.art)).toEqual(["pruefung", "kurz", "set", "set"]);
   });
 
   test("am ersten Tag sind alle Aufgaben neu", () => {
@@ -50,21 +50,19 @@ describe("planeTag", () => {
     expect(plane(pool).plan).toEqual(["p-1", "k-2"]);
   });
 
-  test("die drei Deutsch-Sets stammen aus verschiedenen Typen", () => {
+  test("die beiden Deutsch-Sets stammen aus verschiedenen Typen", () => {
     const pool = [
       deutsch("s-1", "D7", { schwierigkeit: 1 }),
       deutsch("s-2", "D7", { schwierigkeit: 1 }),
-      deutsch("s-3", "D7", { schwierigkeit: 1 }),
-      deutsch("s-4", "D5", { schwierigkeit: 3 }),
-      deutsch("s-5", "D6", { schwierigkeit: 3 }),
+      deutsch("s-3", "D5", { schwierigkeit: 3 }),
     ];
     const themen = plane(pool).uebungen.map((u) => u.aufgabe.thema);
-    expect([...themen].sort()).toEqual(["D5", "D6", "D7"]);
+    expect([...themen].sort()).toEqual(["D5", "D7"]);
   });
 
   test("gibt es zu wenig Typen, darf sich einer wiederholen", () => {
-    const pool = [deutsch("s-1", "D7"), deutsch("s-2", "D7"), deutsch("s-3", "D5")];
-    expect([...plane(pool).plan].sort()).toEqual(["s-1", "s-2", "s-3"]);
+    const pool = [deutsch("s-1", "D7"), deutsch("s-2", "D7")];
+    expect([...plane(pool).plan].sort()).toEqual(["s-1", "s-2"]);
   });
 
   test("neue Aufgaben kommen in aufsteigender Schwierigkeit", () => {
@@ -92,7 +90,7 @@ describe("planeTag", () => {
       },
     });
     const { plan, wiederholungen } = plane(POOL, geuebt);
-    expect(plan).toHaveLength(5);
+    expect(plan).toHaveLength(4);
     expect([...wiederholungen].sort()).toEqual(["s-1", "s-2"]);
     expect(plan).not.toContain("p-1");
     expect(plan).not.toContain("k-1");

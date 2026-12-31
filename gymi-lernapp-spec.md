@@ -93,12 +93,12 @@ Zwei volle Prüfungsaufgaben in Mathematik brauchen bereits 13 Minuten. Damit di
 |---|---|---|
 | Mathe 1 | eine Prüfungsaufgabe (Stammaufgabe mit allen Teilaufgaben) | 6 bis 7 min |
 | Mathe 2 | eine Kurzaufgabe (einzelne Teilaufgabe oder Rechenaufgabe aus M1 bis M3) | 2 bis 3 min |
-| Deutsch | drei Itemsets zu je 3 bis 5 Items aus verschiedenen Typen | 5 min |
+| Deutsch | zwei Itemsets zu je 3 bis 5 Items aus verschiedenen Typen | 3 bis 4 min |
 
 ### Ablauf
 
 1. Startbildschirm mit einem Knopf "Heute üben", Serie und Countdown.
-2. Fünf Aufgaben nacheinander, Fortschrittsanzeige mit fünf Punkten. Kein Zeitdruck, keine sichtbare Uhr.
+2. Vier Aufgaben nacheinander, Fortschrittsanzeige mit vier Punkten. Kein Zeitdruck, keine sichtbare Uhr.
 3. Nach jeder Aufgabe sofort Rückmeldung mit Lösung und Lösungsweg.
 4. Abschluss: Zusammenfassung, Serie erhöht, Schluss für heute.
 5. "Weiter üben" ist danach möglich, zählt aber nicht für die Serie.
@@ -221,8 +221,8 @@ Pro Tag gibt es bis zu drei Sterne, nur für die Tageseinheit (nicht für "Weite
 | Stern | Bedingung |
 |---|---|
 | 1 | Tageseinheit abgeschlossen |
-| 2 | mindestens 4 von 5 Aufgaben richtig oder teilweise richtig |
-| 3 | eine Wiederholungsaufgabe richtig gelöst; an Tagen ohne fällige Wiederholung: alle 5 Aufgaben richtig |
+| 2 | mindestens 3 von 4 Aufgaben richtig oder teilweise richtig |
+| 3 | eine Wiederholungsaufgabe richtig gelöst; an Tagen ohne fällige Wiederholung: alle 4 Aufgaben richtig |
 
 ### Abzeichen
 
