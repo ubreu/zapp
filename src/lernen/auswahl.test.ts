@@ -128,7 +128,7 @@ describe("planeTag", () => {
     expect(plan).not.toContain("k-1");
   });
 
-  test("die am längsten fällige Wiederholung kommt zuerst", () => {
+  test("im selben Fach kommt die am längsten fällige Wiederholung zuerst", () => {
     const geuebt = fortschritt({
       aufgaben: {
         "p-1": stand(1, "2027-01-02"),
@@ -137,6 +137,17 @@ describe("planeTag", () => {
       },
     });
     expect([...plane(POOL, geuebt).wiederholungen].sort()).toEqual(["p-1", "s-2"]);
+  });
+
+  test("eine Wiederholung aus einem tieferen Fach kommt vor einer, die länger fällig ist", () => {
+    const geuebt = fortschritt({
+      aufgaben: {
+        "s-1": stand(3, "2027-01-02"),
+        "s-2": stand(2, "2027-01-05"),
+        "s-3": stand(1, "2027-01-09", "falsch"),
+      },
+    });
+    expect([...plane(POOL, geuebt).wiederholungen].sort()).toEqual(["s-2", "s-3"]);
   });
 
   test("eine Wiederholung steht an der Stelle ihrer Art", () => {
@@ -213,6 +224,13 @@ describe("waehleZusatz", () => {
   test("zieht fällige Wiederholungen den neuen Aufgaben vor", () => {
     const geuebt = fortschritt({ aufgaben: { "s-4": stand(1, "2027-01-09") } });
     expect(waehleZusatz(uebungen, geuebt, HEUTE)?.id).toBe("s-4");
+  });
+
+  test("zieht unter den fälligen Wiederholungen das tiefste Fach vor", () => {
+    const geuebt = fortschritt({
+      aufgaben: { "s-4": stand(3, "2027-01-02"), "p-2": stand(1, "2027-01-09", "falsch") },
+    });
+    expect(waehleZusatz(uebungen, geuebt, HEUTE)?.id).toBe("p-2");
   });
 
   test("liefert nichts, wenn heute alles geübt wurde", () => {

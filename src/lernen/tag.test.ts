@@ -113,8 +113,8 @@ describe("schliesseUebung", () => {
   test("führt den Lernstand der Aufgabe nach", () => {
     const stand = schliesseUebung(begonnen, HEUTE, erste, { a: "richtig" });
     expect(stand.aufgaben[erste]).toEqual({
-      fach: 2,
-      faelligAm: "2027-01-09",
+      fach: 3,
+      faelligAm: "2027-01-13",
       versuche: [{ datum: HEUTE, bewertung: "richtig" }],
     });
   });

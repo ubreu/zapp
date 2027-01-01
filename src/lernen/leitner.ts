@@ -10,6 +10,9 @@ export const SICHER_AB_FACH = 3;
 /**
  * Der Stand nach einem Versuch. Jede Aufgabe beginnt im Fach 1. Richtig rückt ein Fach vor,
  * falsch geht zurück ins erste Fach, teilweise bleibt im Fach.
+ *
+ * Eine neue Aufgabe, die auf Anhieb richtig ist, gilt als sicher und überspringt die frühen
+ * Fächer. So bleiben die wenigen Wiederholungen pro Tag für das, was noch nicht sitzt.
  */
 export function nachVersuch(
   stand: Lernstand | undefined,
@@ -19,7 +22,9 @@ export function nachVersuch(
   const bisher = stand?.fach ?? 1;
   const fach =
     bewertung === "richtig"
-      ? Math.min(bisher + 1, ABSTAENDE.length)
+      ? stand === undefined
+        ? SICHER_AB_FACH
+        : Math.min(bisher + 1, ABSTAENDE.length)
       : bewertung === "falsch"
         ? 1
         : bisher;

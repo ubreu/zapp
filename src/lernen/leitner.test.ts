@@ -9,10 +9,10 @@ function stand(fach: number, faelligAm = HEUTE): Lernstand {
 }
 
 describe("nachVersuch", () => {
-  test("eine neue Aufgabe rückt bei richtig ins Fach 2 und kommt nach 3 Tagen wieder", () => {
+  test("eine neue Aufgabe, die auf Anhieb richtig ist, kommt ins Fach 3 und nach 7 Tagen wieder", () => {
     const neu = nachVersuch(undefined, "richtig", HEUTE);
-    expect(neu.fach).toBe(2);
-    expect(neu.faelligAm).toBe("2027-01-13");
+    expect(neu.fach).toBe(3);
+    expect(neu.faelligAm).toBe("2027-01-17");
   });
 
   test("eine neue Aufgabe bleibt bei falsch im Fach 1 und kommt am nächsten Tag wieder", () => {
@@ -22,6 +22,7 @@ describe("nachVersuch", () => {
   });
 
   test.each([
+    [1, 2, "2027-01-13"],
     [2, 3, "2027-01-17"],
     [3, 4, "2027-01-24"],
   ])("richtig rückt von Fach %i ins Fach %i vor", (von, nach, faellig) => {

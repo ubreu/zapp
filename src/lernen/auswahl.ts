@@ -52,12 +52,17 @@ function vorrat(uebungen: Uebung[], fortschritt: Fortschritt, heute: string) {
     (stand(a)?.fach ?? 0) - (stand(b)?.fach ?? 0) ||
     streuwert(a.id) - streuwert(b.id);
 
+  // Für alle fälligen Aufgaben reicht der Platz im Tag nicht. Darum kommt zuerst, was am
+  // wenigsten sitzt: Eine falsch gelöste Aufgabe wartet nicht hinter allen älteren.
+  const nachFach = (a: Uebung, b: Uebung) =>
+    (stand(a)?.fach ?? 0) - (stand(b)?.fach ?? 0) || nachFaelligkeit(a, b);
+
   const faellig = frei
     .filter((uebung) => {
       const eigener = stand(uebung);
       return eigener !== undefined && istFaellig(eigener, heute);
     })
-    .sort(nachFaelligkeit);
+    .sort(nachFach);
 
   const neu = frei
     .filter((uebung) => !stand(uebung))
@@ -80,8 +85,9 @@ function vorrat(uebungen: Uebung[], fortschritt: Fortschritt, heute: string) {
 }
 
 /**
- * Stellt die Tageseinheit zusammen: höchstens zwei fällige Wiederholungen, der Rest neue
- * Aufgaben, zuerst die Originale und dann die Varianten, je in aufsteigender Schwierigkeit. Die Mathe-Aufgaben stammen aus verschiedenen
+ * Stellt die Tageseinheit zusammen: höchstens zwei fällige Wiederholungen, zuerst aus dem
+ * tiefsten Fach, der Rest neue Aufgaben, zuerst die Originale und dann die Varianten, je in
+ * aufsteigender Schwierigkeit. Die Mathe-Aufgaben stammen aus verschiedenen
  * Themen, die Deutsch-Sets aus verschiedenen Typen. Reicht der Pool dafür nicht, werden
  * die Regeln schrittweise gelockert, damit der Tag trotzdem vier Aufgaben hat.
  */
@@ -134,7 +140,8 @@ export function planeTag(uebungen: Uebung[], fortschritt: Fortschritt, heute: st
 const ZUSATZ_FOLGE: Uebung["art"][] = ["set", "kurz", "set", "pruefung"];
 
 /**
- * Eine weitere Aufgabe für "Weiter üben": zuerst fällige Wiederholungen, dann neue Aufgaben,
+ * Eine weitere Aufgabe für "Weiter üben": zuerst fällige Wiederholungen (tiefstes Fach
+ * voran), dann neue Aufgaben,
  * dann was als Nächstes fällig wird. `anzahlBisher` zählt die Zusatzaufgaben von heute.
  */
 export function waehleZusatz(

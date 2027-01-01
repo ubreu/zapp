@@ -109,8 +109,8 @@ Eine abgebrochene Einheit wird am selben Tag an derselben Stelle fortgesetzt.
 
 ### Auswahl der Aufgaben
 
-- **Wiederholung:** Leitner-System mit Abständen 1, 3, 7 und 14 Tage. Richtig gelöst rückt ein Fach vor, falsch gelöst geht zurück ins erste Fach. "Teilweise" bleibt im Fach.
-- **Pro Tag:** höchstens zwei fällige Wiederholungen, der Rest sind neue Aufgaben. Mathe 1 und Mathe 2 stammen aus verschiedenen Themen, die zwei Deutsch-Sets aus verschiedenen Typen.
+- **Wiederholung:** Leitner-System mit Abständen 1, 3, 7 und 14 Tage. Richtig gelöst rückt ein Fach vor, falsch gelöst geht zurück ins erste Fach. "Teilweise" bleibt im Fach. Eine neue Aufgabe, die auf Anhieb richtig ist, kommt direkt ins Fach 3.
+- **Pro Tag:** höchstens zwei fällige Wiederholungen, der Rest sind neue Aufgaben. Sind mehr als zwei fällig, kommt zuerst das tiefste Fach und darin die am längsten fällige Aufgabe. So kehrt eine falsch gelöste Aufgabe rasch zurück. Mathe 1 und Mathe 2 stammen aus verschiedenen Themen, die zwei Deutsch-Sets aus verschiedenen Typen.
 - **Phasen:** Bis 14. Februar neue Themen in aufsteigender Schwierigkeit. Ab 15. Februar nur noch Wiederholung der Schwachstellen und gemischte Aufgaben auf Prüfungsniveau.
 - **Reihenfolge der Jahrgänge:** Alle Jahrgänge werden von Anfang an gemischt. Es wird kein Jahrgang zurückgehalten.
 
