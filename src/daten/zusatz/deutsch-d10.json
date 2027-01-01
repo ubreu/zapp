@@ -1,0 +1,720 @@
+[
+  {
+    "id": "dz-10-01",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Der Trainer erklärt den Kindern einen Trick.\n\nVerb: **erklären**\n• Der Trainer – wer?\n• den Kindern – wem?\n• einen Trick. – was?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Am Samstag backt Lea ihrem Bruder einen Kuchen.\nVerb: **backen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Am Samstag",
+          "Lea",
+          "ihrem Bruder",
+          "einen Kuchen"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wann?",
+          "wo?",
+          "wohin?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "wem?",
+          "was?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Im Garten vergräbt der Hund seinen Knochen.\nVerb: **vergraben**",
+        "format": "zuordnung",
+        "elemente": [
+          "Im Garten",
+          "der Hund",
+          "seinen Knochen"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wo?",
+          "wohin?"
+        ],
+        "loesung": [
+          "wo?",
+          "wer?",
+          "was?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Nach dem Training fährt Milan mit dem Velo nach Hause.\nVerb: **fahren**",
+        "format": "zuordnung",
+        "elemente": [
+          "Nach dem Training",
+          "Milan",
+          "mit dem Velo",
+          "nach Hause"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "woher?",
+          "womit?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "womit?",
+          "wohin?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb: «**Wer** backt?» – Lea. «**Was** backt Lea?» – einen Kuchen. «**Wem** backt sie ihn?» – ihrem Bruder. «**Wann** backt sie?» – Am Samstag.",
+      "Im zweiten Satz: «**Wer** vergräbt?» – der Hund. «**Was** vergräbt er?» – seinen Knochen. «Im Garten» nennt den Ort, an dem es geschieht, darum «**wo?**». «wohin?» fragt nach einem Ziel.",
+      "Im dritten Satz: «**Wer** fährt?» – Milan. «**Wann** fährt er?» – Nach dem Training. Beginnt die Wortgruppe mit einer Präposition, gehört diese zur Frage: «mit dem Velo» erfragst du mit «**womit?**». «nach Hause» nennt das Ziel, darum «**wohin?**» und nicht «wo?»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-02",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Die Kinder lachen über den Witz.\n\nVerb: **lachen**\n• Die Kinder – wer?\n• über den Witz. – worüber?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Auf dem Pausenplatz erzählt Timo seinen Freunden von der Schulreise.\nVerb: **erzählen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Auf dem Pausenplatz",
+          "Timo",
+          "seinen Freunden",
+          "von der Schulreise"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wo?",
+          "woher?",
+          "wovon?"
+        ],
+        "loesung": [
+          "wo?",
+          "wer?",
+          "wem?",
+          "wovon?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Die Lehrerin dankt den Eltern herzlich für die Hilfe.\nVerb: **danken**",
+        "format": "zuordnung",
+        "elemente": [
+          "Die Lehrerin",
+          "den Eltern",
+          "herzlich",
+          "für die Hilfe"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wann?",
+          "wie?",
+          "wofür?"
+        ],
+        "loesung": [
+          "wer?",
+          "wem?",
+          "wie?",
+          "wofür?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Im Zug denkt Selin an das Fussballspiel.\nVerb: **denken**",
+        "format": "zuordnung",
+        "elemente": [
+          "Im Zug",
+          "Selin",
+          "an das Fussballspiel"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "woran?"
+        ],
+        "loesung": [
+          "wo?",
+          "wer?",
+          "woran?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb: «**Wo** erzählt Timo?» – Auf dem Pausenplatz. «**Wer** erzählt?» – Timo. «**Wem** erzählt er?» – seinen Freunden. Gehört die Präposition zum Verb (erzählen **von**), steckt sie in der Frage: «**Wovon** erzählt er?» – von der Schulreise. «woher?» ist falsch: Die Schulreise ist das Thema, nicht die Herkunft.",
+      "Im zweiten Satz: «**Wer** dankt?» – Die Lehrerin. «danken» verlangt den Dativ: «**Wem** dankt sie?» – den Eltern. «wen?» ist falsch, sonst hiesse es «die Eltern». «**Wie** dankt sie?» – herzlich. «**Wofür** dankt sie?» – für die Hilfe.",
+      "Im dritten Satz: «**Wo** denkt Selin daran?» – Im Zug. «**Wer** denkt?» – Selin. «an das Fussballspiel» beginnt mit einer Präposition, darum «**woran?**». Falsch ist «was?»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-03",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Mia stellt die Vase auf den Tisch.\n\nVerb: **stellen**\n• Mia – wer?\n• die Vase – was?\n• auf den Tisch. – wohin?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Jeden Sommer reist Familie Keller mit dem Nachtzug ans Meer.\nVerb: **reisen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Jeden Sommer",
+          "Familie Keller",
+          "mit dem Nachtzug",
+          "ans Meer"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "womit?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "womit?",
+          "wohin?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Die Schwalben kehren im Frühling aus Afrika zurück.\nVerb: **zurückkehren**",
+        "format": "zuordnung",
+        "elemente": [
+          "Die Schwalben",
+          "im Frühling",
+          "aus Afrika"
+        ],
+        "kategorien": [
+          "wer?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "woher?"
+        ],
+        "loesung": [
+          "wer?",
+          "wann?",
+          "woher?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Der Hauswart hängt das Plakat neben die Eingangstür.\nVerb: **hängen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Der Hauswart",
+          "das Plakat",
+          "neben die Eingangstür"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wo?",
+          "wohin?"
+        ],
+        "loesung": [
+          "wer?",
+          "was?",
+          "wohin?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb. Bei Ortsangaben musst du unterscheiden: «wo?» fragt nach dem Ort, «wohin?» nach dem Ziel, «woher?» nach der Herkunft.",
+      "Im ersten Satz: «**Wann** reist Familie Keller?» – Jeden Sommer. Das ist eine Zeitangabe, auch wenn sie im Akkusativ steht. «wen?» ist darum falsch. «**Wer** reist?» – Familie Keller. «**Womit** reist sie?» – mit dem Nachtzug. «**Wohin** reist sie?» – ans Meer.",
+      "Im zweiten Satz: «**Wer** kehrt zurück?» – Die Schwalben. «**Wann** kehren sie zurück?» – im Frühling. «aus Afrika» nennt die Herkunft, darum «**woher?**».",
+      "Im dritten Satz: «**Wer** hängt?» – Der Hauswart. «**Was** hängt er?» – das Plakat. «neben die Eingangstür» steht im Akkusativ und nennt das Ziel, darum «**wohin?**». Auf «wo?» würde «neben der Eingangstür» antworten."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-04",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Luca bittet seine Schwester um einen Gefallen.\n\nVerb: **bitten**\n• Luca – wer?\n• seine Schwester – wen?\n• um einen Gefallen. – worum?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Am Morgen warnte der Hüttenwart die Wanderer vor Steinschlag.\nVerb: **warnen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Am Morgen",
+          "der Hüttenwart",
+          "die Wanderer",
+          "vor Steinschlag"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wann?",
+          "woran?",
+          "wovor?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "wen?",
+          "wovor?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Im Schulgarten staunte die ganze Klasse über den riesigen Kürbis.\nVerb: **staunen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Im Schulgarten",
+          "die ganze Klasse",
+          "über den riesigen Kürbis"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wo?",
+          "wohin?",
+          "worüber?",
+          "wovon?"
+        ],
+        "loesung": [
+          "wo?",
+          "wer?",
+          "worüber?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Heimlich träumt Anna von einem eigenen Pony.\nVerb: **träumen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Heimlich",
+          "Anna",
+          "von einem eigenen Pony"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wann?",
+          "woher?",
+          "wie?",
+          "wovon?"
+        ],
+        "loesung": [
+          "wie?",
+          "wer?",
+          "wovon?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb. Gehört eine Präposition zum Verb, steckt sie in der Frage: warnen **vor** – «wovor?», staunen **über** – «worüber?», träumen **von** – «wovon?».",
+      "Im ersten Satz: «**Wer** warnte?» – der Hüttenwart. «**Wen** warnte er?» – die Wanderer. «**Wovor** warnte er sie?» – vor Steinschlag. «Am Morgen» ist eine Zeitangabe, darum «**wann?**». «woran?» ist falsch, obwohl die Wortgruppe mit «am» beginnt.",
+      "Im zweiten Satz: «**Wo** staunte die Klasse?» – Im Schulgarten. «**Wer** staunte?» – die ganze Klasse. «**Worüber** staunte sie?» – über den riesigen Kürbis. Falsch ist «wen?», denn die Präposition gehört zur Frage.",
+      "Im dritten Satz: «**Wie** träumt Anna?» – Heimlich. «**Wer** träumt?» – Anna. «**Wovon** träumt sie?» – von einem eigenen Pony. Falsch sind «was?» und «woher?»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-05",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Wegen des Regens bleiben die Kinder im Zimmer.\n\nVerb: **bleiben**\n• Wegen des Regens – warum?\n• die Kinder – wer?\n• im Zimmer. – wo?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Wegen einer Erkältung fehlte Noah gestern in der Schule.\nVerb: **fehlen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Wegen einer Erkältung",
+          "Noah",
+          "gestern",
+          "in der Schule"
+        ],
+        "kategorien": [
+          "wer?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "warum?",
+          "womit?"
+        ],
+        "loesung": [
+          "warum?",
+          "wer?",
+          "wann?",
+          "wo?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Mit einem feinen Pinsel malt die Künstlerin winzige Sterne auf die Leinwand.\nVerb: **malen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Mit einem feinen Pinsel",
+          "die Künstlerin",
+          "winzige Sterne",
+          "auf die Leinwand"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wo?",
+          "wohin?",
+          "womit?"
+        ],
+        "loesung": [
+          "womit?",
+          "wer?",
+          "was?",
+          "wohin?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Vor Freude umarmte Lara ihren Cousin stürmisch.\nVerb: **umarmen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Vor Freude",
+          "Lara",
+          "ihren Cousin",
+          "stürmisch"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wann?",
+          "wie?",
+          "warum?"
+        ],
+        "loesung": [
+          "warum?",
+          "wer?",
+          "wen?",
+          "wie?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb: «**Wer** fehlte?» – Noah. «**Wann** fehlte er?» – gestern. «**Wo** fehlte er?» – in der Schule. «Wegen einer Erkältung» nennt den Grund, darum «**warum?**».",
+      "Im zweiten Satz: «**Wer** malt?» – die Künstlerin. «**Was** malt sie?» – winzige Sterne. «**Womit** malt sie?» – Mit einem feinen Pinsel. «auf die Leinwand» steht im Akkusativ und nennt das Ziel, darum «**wohin?**». Auf «wo?» würde «auf der Leinwand» antworten.",
+      "Im dritten Satz: «**Wer** umarmte?» – Lara. «**Wen** umarmte sie?» – ihren Cousin. «**Wie** umarmte sie ihn?» – stürmisch. «Vor Freude» nennt den Grund, darum «**warum?**». Eine Zeitangabe ist es nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-06",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Die Nachbarin hilft dem Jungen bei den Aufgaben.\n\nVerb: **helfen**\n• Die Nachbarin – wer?\n• dem Jungen – wem?\n• bei den Aufgaben. – wobei?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Nach dem Konzert gratulierte der Dirigent der jungen Geigerin zum Auftritt.\nVerb: **gratulieren**",
+        "format": "zuordnung",
+        "elemente": [
+          "Nach dem Konzert",
+          "der Dirigent",
+          "der jungen Geigerin",
+          "zum Auftritt"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wann?",
+          "wo?",
+          "wozu?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "wem?",
+          "wozu?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Der Tierarzt verbindet dem Kater vorsichtig die verletzte Pfote.\nVerb: **verbinden**",
+        "format": "zuordnung",
+        "elemente": [
+          "Der Tierarzt",
+          "dem Kater",
+          "vorsichtig",
+          "die verletzte Pfote"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wo?",
+          "wie?",
+          "womit?"
+        ],
+        "loesung": [
+          "wer?",
+          "wem?",
+          "wie?",
+          "was?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Im Wald begegnete die Wandergruppe einem Fuchs.\nVerb: **begegnen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Im Wald",
+          "die Wandergruppe",
+          "einem Fuchs"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wo?",
+          "wohin?"
+        ],
+        "loesung": [
+          "wo?",
+          "wer?",
+          "wem?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb. Achte auf den Fall: Auf «wem?» antwortet der Dativ (dem, der, einem), auf «wen?» der Akkusativ (den, die, einen).",
+      "Im ersten Satz: «**Wann** gratulierte er?» – Nach dem Konzert. «**Wer** gratulierte?» – der Dirigent. «**Wem** gratulierte er?» – der jungen Geigerin. Im Nominativ hiesse es «die junge Geigerin», darum ist «wer?» hier falsch. «zum Auftritt» erfragst du mit der Präposition: «**wozu?**».",
+      "Im zweiten Satz: «**Wer** verbindet?» – Der Tierarzt. «**Wem** verbindet er die Pfote?» – dem Kater. «**Wie** verbindet er sie?» – vorsichtig. «**Was** verbindet er?» – die verletzte Pfote.",
+      "Im dritten Satz: «**Wo** begegnete sie ihm?» – Im Wald. «**Wer** begegnete?» – die Wandergruppe. «begegnen» verlangt den Dativ: «**Wem** begegnete sie?» – einem Fuchs. «wen?» ist falsch, sonst hiesse es «einen Fuchs»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-07",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Im Winter füttert Oma die Vögel mit Körnern.\n\nVerb: **füttern**\n• Im Winter – wann?\n• Oma – wer?\n• die Vögel – wen?\n• mit Körnern. – womit?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Gestern Abend brachte der Pöstler unserer Nachbarin ein schweres Paket in den dritten Stock.\nVerb: **bringen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Gestern Abend",
+          "der Pöstler",
+          "unserer Nachbarin",
+          "ein schweres Paket",
+          "in den dritten Stock"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "woher?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "wem?",
+          "was?",
+          "wohin?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Aus Neugier öffnete Finn leise die Schublade seines Bruders.\nVerb: **öffnen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Aus Neugier",
+          "Finn",
+          "leise",
+          "die Schublade seines Bruders"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wie?",
+          "warum?",
+          "woraus?"
+        ],
+        "loesung": [
+          "warum?",
+          "wer?",
+          "wie?",
+          "was?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb. Lange Sätze gehst du Wortgruppe um Wortgruppe durch.",
+      "Im ersten Satz: «**Wann** brachte er es?» – Gestern Abend. «**Wer** brachte?» – der Pöstler. «**Wem** brachte er etwas?» – unserer Nachbarin. «**Was** brachte er?» – ein schweres Paket. «in den dritten Stock» steht im Akkusativ und nennt das Ziel, darum «**wohin?**» und nicht «wo?».",
+      "Im zweiten Satz: «**Wer** öffnete?» – Finn. «**Wie** öffnete er?» – leise. «**Was** öffnete er?» – die Schublade seines Bruders. «seines Bruders» gehört zur Schublade und ist keine eigene Wortgruppe, darum passt «wem?» nirgends.",
+      "«Aus Neugier» nennt den Grund, darum «**warum?**». «woraus?» ist falsch, obwohl die Wortgruppe mit «aus» beginnt: Diese Frage passt zu einem Stoff oder einem Gefäss (Woraus trinkt er? – Aus der Flasche)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-10-08",
+    "fach": "deutsch",
+    "thema": "D10",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Stelle die folgenden Sätze wie im Beispiel dar und gib zu den einzelnen Wortgruppen jeweils die passende Frage an.\n\n**Beispiel:** Die Katze springt vom Dach auf die Mauer.\n\nVerb: **springen**\n• Die Katze – wer?\n• vom Dach – woher?\n• auf die Mauer. – wohin?",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Nach den Ferien zeigte Yara der Klasse stolz ihre Muschelsammlung.\nVerb: **zeigen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Nach den Ferien",
+          "Yara",
+          "der Klasse",
+          "stolz",
+          "ihre Muschelsammlung"
+        ],
+        "kategorien": [
+          "wer?",
+          "was?",
+          "wem?",
+          "wann?",
+          "wo?",
+          "wohin?",
+          "wie?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "wem?",
+          "wie?",
+          "was?"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Am Sonntag begleitet Tante Vera die Zwillinge zum Bahnhof.\nVerb: **begleiten**",
+        "format": "zuordnung",
+        "elemente": [
+          "Am Sonntag",
+          "Tante Vera",
+          "die Zwillinge",
+          "zum Bahnhof"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wem?",
+          "wann?",
+          "wo?",
+          "wohin?"
+        ],
+        "loesung": [
+          "wann?",
+          "wer?",
+          "wen?",
+          "wohin?"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Die Zuschauer klatschten nach dem letzten Lied minutenlang.\nVerb: **klatschen**",
+        "format": "zuordnung",
+        "elemente": [
+          "Die Zuschauer",
+          "nach dem letzten Lied",
+          "minutenlang"
+        ],
+        "kategorien": [
+          "wer?",
+          "wen?",
+          "wann?",
+          "wie lange?",
+          "wo?",
+          "wohin?"
+        ],
+        "loesung": [
+          "wer?",
+          "wann?",
+          "wie lange?"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ersetze die Wortgruppe durch ein Fragewort und stelle die Frage mit dem Verb: «**Wann** zeigte Yara sie?» – Nach den Ferien. «**Wer** zeigte?» – Yara. «**Wem** zeigte sie etwas?» – der Klasse. «**Wie** zeigte sie es?» – stolz. «**Was** zeigte sie?» – ihre Muschelsammlung.",
+      "Im zweiten Satz: «**Wann** begleitet sie sie?» – Am Sonntag. «**Wer** begleitet?» – Tante Vera. «**Wen** begleitet sie?» – die Zwillinge. «zum Bahnhof» nennt das Ziel, darum «**wohin?**» und nicht «wo?».",
+      "Im dritten Satz: «**Wer** klatschte?» – Die Zuschauer. «nach dem letzten Lied» nennt den Zeitpunkt: «**wann?**». «minutenlang» nennt die Dauer: «**wie lange?**»."
+    ],
+    "geprueft": false
+  }
+]

@@ -10,7 +10,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "validiere": "tsx scripts/validiere.ts"
+    "validiere": "tsx scripts/validiere.ts",
+    "varianten": "tsx scripts/zeige-varianten.ts",
+    "verbsets": "tsx scripts/erzeuge-verbsets.ts"
   },
   "dependencies": {
     "@fontsource/bangers": "^6.0.2",

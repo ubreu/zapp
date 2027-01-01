@@ -39,6 +39,11 @@ const FORMAT_NAMEN: Record<Format, string> = {
 
 const STATUS_FILTER = ["Alle", "Freigegeben", "Gesperrt", "Mit Notiz"] as const;
 type StatusFilter = (typeof STATUS_FILTER)[number];
+const QUELLEN: [Aufgabe["quelle"]["art"], string][] = [
+  ["original", "Prüfungen"],
+  ["variante", "Varianten"],
+  ["generiert", "Zusatzpool"],
+];
 
 function quelle(aufgabe: Aufgabe): string {
   const { art, jahr, nummer } = aufgabe.quelle;
@@ -228,6 +233,7 @@ export function Pruefmodus(props: {
   const [speicherFehler, setSpeicherFehler] = useState(false);
   const [fach, setFach] = useState<Fach | null>(null);
   const [status, setStatus] = useState<StatusFilter>("Alle");
+  const [art, setArt] = useState<Aufgabe["quelle"]["art"] | null>(null);
   const [offen, setOffen] = useState<string | null>(null);
 
   const stand = verbinde(freigaben, lokal);
@@ -251,6 +257,7 @@ export function Pruefmodus(props: {
 
   const sichtbar = aufgaben.filter((aufgabe) => {
     if (fach !== null && aufgabe.fach !== fach) return false;
+    if (art !== null && aufgabe.quelle.art !== art) return false;
     if (status === "Freigegeben") return frei(aufgabe);
     if (status === "Gesperrt") return !frei(aufgabe);
     if (status === "Mit Notiz") return notiz(aufgabe) !== "";
@@ -289,6 +296,22 @@ export function Pruefmodus(props: {
               onClick={() => setFach(eintrag)}
             >
               {FAECHER[eintrag]}
+            </button>
+          ))}
+        </div>
+        <div className="wahlreihe" role="group" aria-label="Quelle">
+          <button type="button" className="wahl" aria-pressed={art === null} onClick={() => setArt(null)}>
+            Alle
+          </button>
+          {QUELLEN.map(([eintrag, name]) => (
+            <button
+              key={eintrag}
+              type="button"
+              className="wahl"
+              aria-pressed={art === eintrag}
+              onClick={() => setArt(eintrag)}
+            >
+              {name}
             </button>
           ))}
         </div>

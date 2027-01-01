@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { FREIGABEN, ORIGINALE } from "./daten";
+import { AUFGABEN, FREIGABEN } from "./daten";
 import { waehleZusatz } from "./lernen/auswahl";
 import { tagVon } from "./lernen/datum";
 import { type Pruefstand, ladePruefstand, verbinde, wendeAn } from "./lernen/pruefstand";
@@ -92,7 +92,7 @@ type AppProps = {
 export function App(props: AppProps) {
   const hash = useHash();
   const [ablage] = useState(() => props.ablage ?? standardAblage());
-  const aufgaben = props.aufgaben ?? ORIGINALE;
+  const aufgaben = props.aufgaben ?? AUFGABEN;
   const freigaben = props.freigaben ?? FREIGABEN;
   if (hash === PRUEFMODUS) {
     return <Pruefmodus aufgaben={aufgaben} freigaben={freigaben} ablage={ablage} />;

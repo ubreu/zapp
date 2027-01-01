@@ -1,0 +1,1375 @@
+[
+  {
+    "id": "dz-06-01",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ergänze die Lücken mit einem Wort, in dem das Element **-fahr-** vorkommt.\n\nBeispiel: Die Passstrasse ist im Winter nicht … . → **befahrbar**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Im … steht, wann der nächste Bus kommt.",
+        "format": "text_liste",
+        "loesung": "Fahrplan",
+        "akzeptiert": ["Busfahrplan", "Abfahrtsplan"]
+      },
+      {
+        "id": "b",
+        "frage": "Wer mit der Seilbahn fahren will, muss an der Kasse einen … lösen.",
+        "format": "text_liste",
+        "loesung": "Fahrschein",
+        "akzeptiert": ["Fahrausweis"],
+        "falsch": [
+          {
+            "antwort": "Fahrkarte",
+            "hinweis": "Es heisst «eine Fahrkarte». Zu «einen» passt ein männliches Nomen."
+          },
+          {
+            "antwort": "Billett",
+            "hinweis": "«Billett» passt in den Satz, enthält aber das Element -fahr- nicht."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Der Chauffeur hat sich im dichten Nebel … und musste umkehren.",
+        "format": "text_liste",
+        "loesung": "verfahren",
+        "falsch": [
+          {
+            "antwort": "verirrt",
+            "hinweis": "«verirrt» passt in den Satz, enthält aber das Element -fahr- nicht."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Unsere … lebten vor Jahrhunderten als Bauern im Emmental.",
+        "format": "text_liste",
+        "loesung": "Vorfahren",
+        "falsch": [
+          { "antwort": "Vorfahre", "hinweis": "Hier braucht es die Mehrzahl: «Unsere … lebten»." },
+          {
+            "antwort": "Vorfahrer",
+            "hinweis": "Dieses Wort gibt es nicht. Die Menschen, von denen wir abstammen, heissen «Vorfahren»."
+          },
+          {
+            "antwort": "Nachfahren",
+            "hinweis": "Nachfahren leben nach uns. Wer vor Jahrhunderten lebte, gehört zu unseren …"
+          },
+          {
+            "antwort": "Ahnen",
+            "hinweis": "«Ahnen» passt in den Satz, enthält aber das Element -fahr- nicht."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Wir haben erst gestern …, dass das Klassenlager verschoben wird.",
+        "format": "text_liste",
+        "loesung": "erfahren",
+        "falsch": [
+          {
+            "antwort": "erfuhren",
+            "hinweis": "«erfuhren» enthält -fuhr-, nicht -fahr-. Nach «haben» steht das Partizip."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Alle gesuchten Wörter gehören zur Wortfamilie «fahren». Überlege, welche Vorsilbe oder welche Zusammensetzung in den Satz passt.",
+      "a) der Fahrplan, b) einen Fahrschein oder Fahrausweis, c) sich verfahren (das heisst den falschen Weg fahren), d) die Vorfahren (ein Nomen, darum gross), e) erfahren (das heisst zu wissen bekommen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-02",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Mit dem Wortstamm «zahl» kann man neue Wörter bilden.\n\n• Nomen: Be**zahl**ung\n• Adjektiv: **zahl**reich\n• Verb: aus**zahl**en\n\nSchreibe zwei Nomen, zwei Adjektive und ein Verb mit dem Wortstamm «sorg». Bei den Nomen ist es nicht erlaubt, einfach ein Verb grosszuschreiben.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1. Nomen mit «sorg»",
+        "format": "text_liste",
+        "loesung": "Sorge",
+        "akzeptiert": [
+          "Sorgfalt",
+          "Fürsorge",
+          "Vorsorge",
+          "Versorgung",
+          "Entsorgung",
+          "Besorgung",
+          "Besorgnis",
+          "Sorgenkind",
+          "Sorglosigkeit",
+          "Seelsorge",
+          "Seelsorger",
+          "Seelsorgerin",
+          "Sorgerecht",
+          "Sorgenfalte",
+          "Sorgenfalten",
+          "Sorgentelefon",
+          "Nachsorge",
+          "Versorger",
+          "Versorgerin",
+          "Selbstversorger",
+          "Selbstversorgung",
+          "Stromversorgung",
+          "Wasserversorgung",
+          "Altersvorsorge",
+          "Geldsorgen",
+          "Sorgsamkeit",
+          "Sorgfaltspflicht",
+          "Besorgtheit",
+          "Fürsorglichkeit",
+          "Abfallentsorgung",
+          "Sorgfältigkeit"
+        ],
+        "falsch": [
+          {
+            "antwort": "Sorgen",
+            "hinweis": "«Sorgen» ist die Mehrzahl von «Sorge» oder ein grossgeschriebenes Verb. Schreibe ein Nomen in der Einzahl."
+          },
+          { "antwort": "Besorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Versorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Entsorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Umsorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Vorsorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "b",
+        "frage": "2. Nomen mit «sorg»",
+        "format": "text_liste",
+        "loesung": "Sorgfalt",
+        "akzeptiert": [
+          "Sorge",
+          "Fürsorge",
+          "Vorsorge",
+          "Versorgung",
+          "Entsorgung",
+          "Besorgung",
+          "Besorgnis",
+          "Sorgenkind",
+          "Sorglosigkeit",
+          "Seelsorge",
+          "Seelsorger",
+          "Seelsorgerin",
+          "Sorgerecht",
+          "Sorgenfalte",
+          "Sorgenfalten",
+          "Sorgentelefon",
+          "Nachsorge",
+          "Versorger",
+          "Versorgerin",
+          "Selbstversorger",
+          "Selbstversorgung",
+          "Stromversorgung",
+          "Wasserversorgung",
+          "Altersvorsorge",
+          "Geldsorgen",
+          "Sorgsamkeit",
+          "Sorgfaltspflicht",
+          "Besorgtheit",
+          "Fürsorglichkeit",
+          "Abfallentsorgung",
+          "Sorgfältigkeit"
+        ],
+        "falsch": [
+          {
+            "antwort": "Sorgen",
+            "hinweis": "«Sorgen» ist die Mehrzahl von «Sorge» oder ein grossgeschriebenes Verb. Schreibe ein Nomen in der Einzahl."
+          },
+          { "antwort": "Besorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Versorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Entsorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Umsorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Vorsorgen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "c",
+        "frage": "1. Adjektiv mit «sorg»",
+        "format": "text_liste",
+        "loesung": "sorgfältig",
+        "akzeptiert": [
+          "sorglos",
+          "sorgsam",
+          "besorgt",
+          "sorgenvoll",
+          "sorgenfrei",
+          "fürsorglich",
+          "unbesorgt",
+          "vorsorglich",
+          "besorgniserregend",
+          "sorgenlos",
+          "unsorgfältig",
+          "sorgenschwer",
+          "unversorgt",
+          "sorglich",
+          "seelsorgerisch",
+          "seelsorgerlich",
+          "seelsorglich"
+        ],
+        "toleriert": ["versorgt", "entsorgt", "umsorgt", "sorgend"],
+        "falsch": [
+          { "antwort": "sorgvoll", "hinweis": "Dieses Wort gibt es nicht. Es heisst «sorgenvoll»." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "d",
+        "frage": "2. Adjektiv mit «sorg»",
+        "format": "text_liste",
+        "loesung": "sorglos",
+        "akzeptiert": [
+          "sorgfältig",
+          "sorgsam",
+          "besorgt",
+          "sorgenvoll",
+          "sorgenfrei",
+          "fürsorglich",
+          "unbesorgt",
+          "vorsorglich",
+          "besorgniserregend",
+          "sorgenlos",
+          "unsorgfältig",
+          "sorgenschwer",
+          "unversorgt",
+          "sorglich",
+          "seelsorgerisch",
+          "seelsorgerlich",
+          "seelsorglich"
+        ],
+        "toleriert": ["versorgt", "entsorgt", "umsorgt", "sorgend"],
+        "falsch": [
+          { "antwort": "sorgvoll", "hinweis": "Dieses Wort gibt es nicht. Es heisst «sorgenvoll»." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "e",
+        "frage": "Verb mit «sorg»",
+        "format": "text_liste",
+        "loesung": "sorgen",
+        "akzeptiert": ["besorgen", "versorgen", "entsorgen", "umsorgen", "vorsorgen", "sich sorgen", "aussorgen"],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm «sorg» bleibt in allen Wörtern gleich. Neue Wörter bildest du mit Vorsilben (be-, ver-, ent-, um-, vor-), mit Nachsilben (-ung, -nis, -los, -sam, -lich) oder durch Zusammensetzen (Sorg-falt, Sorgen-kind).",
+      "Nomen schreibst du gross, zum Beispiel **Sorge**, **Sorgfalt**, **Fürsorge**, **Versorgung**. Ein grossgeschriebenes Verb («das Besorgen») zählt nicht.",
+      "Adjektive sagen, wie jemand oder etwas ist: **sorgfältig**, **sorglos**, **sorgsam**, **besorgt**. Verben haben die Grundform auf -en: **sorgen**, **besorgen**, **versorgen**, **entsorgen**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-03",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde ausgehend vom Wortstamm (Stamm-Morphem) der fett gedruckten Wörter ein neues Wort aus derselben Wortfamilie, das in die Lücke passt. Es darf nur ein einziges Wort pro Lücke eingesetzt werden. Die Bedeutung des zweiten Satzes muss mit der des ersten Satzes übereinstimmen. Der Lückentext darf nicht verändert werden.\n\nBeispiel: Der Hund **bellte** die ganze Nacht.\nDas □ des Hundes war die ganze Nacht zu hören. → **Gebell**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Die Schrift auf dem alten Brief kann man kaum **lesen**.\nDie Schrift auf dem alten Brief ist kaum □.",
+        "format": "text_liste",
+        "loesung": "lesbar",
+        "akzeptiert": ["leserlich"],
+        "falsch": [
+          {
+            "antwort": "lesen",
+            "hinweis": "Gesucht ist ein neues Wort aus der Wortfamilie, hier ein Adjektiv."
+          },
+          { "antwort": "unlesbar", "hinweis": "Mit «kaum» davor würde «unlesbar» das Gegenteil bedeuten." },
+          {
+            "antwort": "unleserlich",
+            "hinweis": "Mit «kaum» davor würde «unleserlich» das Gegenteil bedeuten."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Der Zauberer **griff** blitzschnell in den Hut und holte ein Kaninchen hervor.\nMit einem blitzschnellen □ in den Hut holte der Zauberer ein Kaninchen hervor.",
+        "format": "text_liste",
+        "loesung": "Griff",
+        "toleriert": ["Greifen"],
+        "falsch": [
+          {
+            "antwort": "Eingriff",
+            "hinweis": "Ein Eingriff ist eine Operation oder ein Einmischen. Hier greift nur eine Hand zu."
+          },
+          {
+            "antwort": "Handgriff",
+            "hinweis": "Ein Handgriff ist eine kleine Bewegung bei einer Arbeit oder ein Griff zum Festhalten. Hier genügt das einfache Nomen."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Das Gewitter **überraschte** uns auf dem Gipfel.\nDas Gewitter auf dem Gipfel kam für uns □.",
+        "format": "text_liste",
+        "loesung": "überraschend",
+        "falsch": [
+          {
+            "antwort": "überrascht",
+            "hinweis": "«überrascht» beschreibt uns, nicht das Gewitter. Gesucht ist die Form, die sagt, wie das Gewitter kam."
+          },
+          {
+            "antwort": "Überraschung",
+            "hinweis": "Nach «kam für uns» passt hier kein Nomen. Gesucht ist ein Adjektiv."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Niemand im Schulhaus **kannte** den neuen Hauswart.\nDer neue Hauswart war allen im Schulhaus □.",
+        "format": "text_liste",
+        "loesung": "unbekannt",
+        "falsch": [
+          { "antwort": "bekannt", "hinweis": "Das wäre das Gegenteil: Niemand kannte ihn." },
+          {
+            "antwort": "fremd",
+            "hinweis": "«fremd» passt in den Satz, gehört aber nicht zur Wortfamilie von «kennen»."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Die Nachricht war für alle eine grosse **Freude**.\nAlle □ sich sehr über die Nachricht.",
+        "format": "text_liste",
+        "loesung": "freuten",
+        "toleriert": ["freuen"],
+        "falsch": [
+          {
+            "antwort": "erfreuten",
+            "hinweis": "«sich erfreuen» steht mit «an», nicht mit «über». Hier genügt das Verb ohne Vorsilbe."
+          },
+          { "antwort": "freute", "hinweis": "«Alle» steht in der Mehrzahl, also auch das Verb." }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Suche den Wortstamm des fett gedruckten Wortes. Der Stammvokal darf sich ändern: «griff» gehört zu «greifen», «kannte» zu «kennen».",
+      "Überlege, welche Wortart in die Lücke passt. Nach «ist kaum», «kam für uns» und «war allen» passt ein Adjektiv: **lesbar** (oder leserlich), **überraschend**, **unbekannt**. Nach «einem blitzschnellen» braucht es ein Nomen: **Griff**.",
+      "Fehlt im Satz das Verb, bildest du es aus dem Stamm und setzt es in die Zeitform des ersten Satzes: «war» steht im Präteritum, also **freuten**. Die Rechtschreibung zählt: Nomen gross, Adjektive und Verben klein."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-04",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Suche je zwei Verben im Infinitiv (= Grundform), in denen das vorgegebene Wort als Wortstamm auftritt. Umlaute sind erlaubt.\n\nBeispiel: kurz → abkürzen, verkürzen",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Wasser (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "bewässern",
+        "akzeptiert": ["wässern", "entwässern", "verwässern", "wassern", "einwässern", "auswässern", "notwassern"],
+        "toleriert": ["überwässern", "durchwässern"],
+        "falsch": [
+          { "antwort": "waschen", "hinweis": "«waschen» hat einen anderen Wortstamm (wasch)." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Wasser"
+      },
+      {
+        "id": "b",
+        "frage": "Wasser (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "wässern",
+        "akzeptiert": ["bewässern", "entwässern", "verwässern", "wassern", "einwässern", "auswässern", "notwassern"],
+        "toleriert": ["überwässern", "durchwässern"],
+        "falsch": [
+          { "antwort": "waschen", "hinweis": "«waschen» hat einen anderen Wortstamm (wasch)." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Wasser"
+      },
+      {
+        "id": "c",
+        "frage": "scharf (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "schärfen",
+        "akzeptiert": [
+          "verschärfen",
+          "entschärfen",
+          "einschärfen",
+          "nachschärfen",
+          "scharfmachen",
+          "scharfstellen",
+          "sich verschärfen"
+        ],
+        "toleriert": ["anschärfen", "scharfschalten"],
+        "grossKlein": "ignorieren",
+        "gruppe": "scharf"
+      },
+      {
+        "id": "d",
+        "frage": "scharf (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "verschärfen",
+        "akzeptiert": [
+          "schärfen",
+          "entschärfen",
+          "einschärfen",
+          "nachschärfen",
+          "scharfmachen",
+          "scharfstellen",
+          "sich verschärfen"
+        ],
+        "toleriert": ["anschärfen", "scharfschalten"],
+        "grossKlein": "ignorieren",
+        "gruppe": "scharf"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm ist der Kern eines Wortes. Mit Vorsilben und der Endung -n oder -en entstehen daraus Verben: Wasser → bewässern, entwässern, verwässern; scharf → verschärfen, entschärfen, einschärfen.",
+      "Der Stammvokal wird hier meist zum Umlaut: Wasser → **wässern**, scharf → **schärfen**. Ohne Umlaut geht es auch: ein Flugzeug kann **wassern** (auf dem Wasser landen), ein Messer kann man **scharfmachen**.",
+      "Gesucht sind zu jedem Wort zwei verschiedene Verben im Infinitiv. «waschen» zählt nicht: Sein Wortstamm heisst «wasch». Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-05",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ergänze die Lücken mit einem Wort, in dem das Element **-stell-** vorkommt.\n\nBeispiel: Der Kellner nahm unsere … auf. → **Bestellung**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Kannst du dir …, wie es ist, auf dem Mond zu stehen?",
+        "format": "text_liste",
+        "loesung": "vorstellen"
+      },
+      {
+        "id": "b",
+        "frage": "Am Morgen … ich mit Schrecken fest, dass ich verschlafen hatte.",
+        "format": "text_liste",
+        "loesung": "stellte",
+        "toleriert": ["stelle"],
+        "falsch": [
+          {
+            "antwort": "feststellte",
+            "hinweis": "«fest» steht schon weiter hinten im Satz. In die Lücke gehört nur der erste Teil des Verbs."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Der …vertreter unseres Klassenlehrers heisst Herr Keller.",
+        "format": "text_liste",
+        "loesung": "Stell",
+        "akzeptiert": ["Stellvertreter"]
+      },
+      {
+        "id": "d",
+        "frage": "Das Museum zeigt in einer neuen … Werkzeuge aus der Steinzeit.",
+        "format": "text_liste",
+        "loesung": "Ausstellung",
+        "akzeptiert": ["Sonderausstellung", "Wechselausstellung", "Dauerausstellung"],
+        "falsch": [
+          {
+            "antwort": "Vorstellung",
+            "hinweis": "In einer Vorstellung wird etwas aufgeführt, zum Beispiel im Theater. Ein Museum zeigt Gegenstände in einer …"
+          },
+          {
+            "antwort": "Darstellung",
+            "hinweis": "Eine Darstellung ist ein Bild oder eine Beschreibung. Gesucht ist das Wort für das, was ein Museum veranstaltet."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Das … im Wohnzimmer ist voller Bücher und reicht bis zur Decke.",
+        "format": "text_liste",
+        "loesung": "Gestell",
+        "akzeptiert": ["Büchergestell", "Wandgestell"],
+        "falsch": [
+          {
+            "antwort": "Regal",
+            "hinweis": "«Regal» passt in den Satz, enthält aber das Element -stell- nicht."
+          },
+          {
+            "antwort": "Bücherregal",
+            "hinweis": "«Bücherregal» passt in den Satz, enthält aber das Element -stell- nicht."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Alle gesuchten Wörter gehören zur Wortfamilie «stellen». Überlege, welche Vorsilbe oder welche Zusammensetzung in den Satz passt.",
+      "a) sich etwas vorstellen, b) «feststellen» wird im Satz getrennt: ich **stellte** … fest, c) der Stellvertreter, d) die Ausstellung, e) das Gestell oder Büchergestell (Nomen schreibst du gross)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-06",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde ausgehend vom Wortstamm (Stamm-Morphem) der fett gedruckten Wörter ein neues Wort aus derselben Wortfamilie, das in die Lücke passt. Es darf nur ein einziges Wort pro Lücke eingesetzt werden. Die Bedeutung des zweiten Satzes muss mit der des ersten Satzes übereinstimmen. Der Lückentext darf nicht verändert werden.\n\nBeispiel: Die Lehrerin **lobte** den Aufsatz.\nDer Aufsatz erhielt von der Lehrerin ein □. → **Lob**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Die Präsidentin **sprach** an der Feier zu den Gästen.\nDie Präsidentin hielt an der Feier eine □.",
+        "format": "text_liste",
+        "loesung": "Ansprache",
+        "akzeptiert": ["Festansprache"],
+        "falsch": [
+          {
+            "antwort": "Sprache",
+            "hinweis": "Eine Sprache «hält» man nicht. Gesucht ist das Wort für eine kurze Rede vor Gästen."
+          },
+          {
+            "antwort": "Rede",
+            "hinweis": "«Rede» passt in den Satz, gehört aber nicht zur Wortfamilie von «sprechen»."
+          },
+          {
+            "antwort": "Besprechung",
+            "hinweis": "Eine Besprechung ist ein Gespräch unter mehreren. Hier spricht nur die Präsidentin."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Die Lawine **gefährdete** das ganze Dorf.\nDie Lawine war für das ganze Dorf eine □.",
+        "format": "text_liste",
+        "loesung": "Gefahr",
+        "akzeptiert": ["Gefährdung"],
+        "toleriert": ["Lebensgefahr"],
+        "falsch": [
+          {
+            "antwort": "Bedrohung",
+            "hinweis": "«Bedrohung» passt in den Satz, gehört aber nicht zur Wortfamilie von «gefährden»."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Mein Grossvater **sammelt** seit vielen Jahren Briefmarken.\nMein Grossvater ist seit vielen Jahren □ von Briefmarken.",
+        "format": "text_liste",
+        "loesung": "Sammler",
+        "falsch": [
+          {
+            "antwort": "Sammlung",
+            "hinweis": "Eine Sammlung ist die Sache, nicht die Person. Gesucht ist, was der Grossvater ist."
+          },
+          {
+            "antwort": "Briefmarkensammler",
+            "hinweis": "Die Briefmarken stehen schon im Satz («von Briefmarken»)."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Die Kinder **staunten** über den doppelten Regenbogen.\nMit grossem □ betrachteten die Kinder den doppelten Regenbogen.",
+        "format": "text_liste",
+        "loesung": "Staunen",
+        "akzeptiert": ["Erstaunen"]
+      },
+      {
+        "id": "e",
+        "frage": "Sie hat sich **entschieden**, im Chor mitzusingen.\nSie hat die □ getroffen, im Chor mitzusingen.",
+        "format": "text_liste",
+        "loesung": "Entscheidung",
+        "falsch": [
+          {
+            "antwort": "Entscheid",
+            "hinweis": "Es heisst «der Entscheid». Zum Artikel «die» passt nur die Form auf -ung."
+          },
+          {
+            "antwort": "Entschluss",
+            "hinweis": "«Entschluss» gehört zu «sich entschliessen», nicht zur Wortfamilie von «entscheiden»."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Suche den Wortstamm des fett gedruckten Wortes. Der Stammvokal darf sich ändern: «sprach» gehört zu «sprechen», «entschieden» zu «entscheiden», «gefährdete» zu «Gefahr».",
+      "In allen fünf Lücken fehlt ein Nomen. Das erkennst du am Begleiter davor: «eine», «die», «mit grossem». Auch nach «ist» kann ein Nomen stehen: Er ist **Sammler**.",
+      "a) sprechen → die **Ansprache**, b) gefährden → die **Gefahr**, c) sammeln → der **Sammler**, d) staunen → das **Staunen** (oder Erstaunen), e) entscheiden → die **Entscheidung**. Nomen schreibst du gross."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-07",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Mit dem Wortstamm «acht» kann man neue Wörter bilden.\n\n• Nomen: **Acht**ung\n• Adjektiv: **acht**sam\n• Verb: be**acht**en\n\nSchreibe drei Adjektive und zwei Verben mit dem Wortstamm «glück».",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1. Adjektiv mit «glück»",
+        "format": "text_liste",
+        "loesung": "glücklich",
+        "akzeptiert": [
+          "unglücklich",
+          "glückselig",
+          "überglücklich",
+          "glücklos",
+          "unglückselig",
+          "glückstrahlend",
+          "glückbringend",
+          "glückverheissend",
+          "todunglücklich",
+          "kreuzunglücklich",
+          "sterbensunglücklich",
+          "glückhaft",
+          "hochbeglückt"
+        ],
+        "toleriert": ["beglückt", "geglückt", "missglückt", "verunglückt", "beglückend"],
+        "falsch": [
+          {
+            "antwort": "glücklicherweise",
+            "hinweis": "«glücklicherweise» ist ein Adverb, kein Adjektiv: Man kann es nicht vor ein Nomen setzen."
+          },
+          {
+            "antwort": "unglücklicherweise",
+            "hinweis": "«unglücklicherweise» ist ein Adverb, kein Adjektiv: Man kann es nicht vor ein Nomen setzen."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "b",
+        "frage": "2. Adjektiv mit «glück»",
+        "format": "text_liste",
+        "loesung": "unglücklich",
+        "akzeptiert": [
+          "glücklich",
+          "glückselig",
+          "überglücklich",
+          "glücklos",
+          "unglückselig",
+          "glückstrahlend",
+          "glückbringend",
+          "glückverheissend",
+          "todunglücklich",
+          "kreuzunglücklich",
+          "sterbensunglücklich",
+          "glückhaft",
+          "hochbeglückt"
+        ],
+        "toleriert": ["beglückt", "geglückt", "missglückt", "verunglückt", "beglückend"],
+        "falsch": [
+          {
+            "antwort": "glücklicherweise",
+            "hinweis": "«glücklicherweise» ist ein Adverb, kein Adjektiv: Man kann es nicht vor ein Nomen setzen."
+          },
+          {
+            "antwort": "unglücklicherweise",
+            "hinweis": "«unglücklicherweise» ist ein Adverb, kein Adjektiv: Man kann es nicht vor ein Nomen setzen."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "c",
+        "frage": "3. Adjektiv mit «glück»",
+        "format": "text_liste",
+        "loesung": "glückselig",
+        "akzeptiert": [
+          "glücklich",
+          "unglücklich",
+          "überglücklich",
+          "glücklos",
+          "unglückselig",
+          "glückstrahlend",
+          "glückbringend",
+          "glückverheissend",
+          "todunglücklich",
+          "kreuzunglücklich",
+          "sterbensunglücklich",
+          "glückhaft",
+          "hochbeglückt"
+        ],
+        "toleriert": ["beglückt", "geglückt", "missglückt", "verunglückt", "beglückend"],
+        "falsch": [
+          {
+            "antwort": "glücklicherweise",
+            "hinweis": "«glücklicherweise» ist ein Adverb, kein Adjektiv: Man kann es nicht vor ein Nomen setzen."
+          },
+          {
+            "antwort": "unglücklicherweise",
+            "hinweis": "«unglücklicherweise» ist ein Adverb, kein Adjektiv: Man kann es nicht vor ein Nomen setzen."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Adjektiv"
+      },
+      {
+        "id": "d",
+        "frage": "1. Verb mit «glück»",
+        "format": "text_liste",
+        "loesung": "glücken",
+        "akzeptiert": ["beglücken", "missglücken", "verunglücken", "beglückwünschen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      },
+      {
+        "id": "e",
+        "frage": "2. Verb mit «glück»",
+        "format": "text_liste",
+        "loesung": "beglücken",
+        "akzeptiert": ["glücken", "missglücken", "verunglücken", "beglückwünschen"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm «glück» bleibt in allen Wörtern gleich. Neue Wörter bildest du mit Vorsilben (be-, miss-, un-, ver-), mit Nachsilben (-lich, -los, -selig) oder durch Zusammensetzen (über-glücklich, glück-strahlend).",
+      "Adjektive sagen, wie jemand oder etwas ist: **glücklich**, **unglücklich**, **glückselig**, **überglücklich**, **glücklos**. «glücklicherweise» ist ein Adverb und zählt nicht.",
+      "Verben haben die Grundform auf -en: **glücken**, **beglücken**, **missglücken**, **verunglücken**, **beglückwünschen**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-08",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Suche je zwei Verben im Infinitiv (= Grundform), in denen das vorgegebene Wort als Wortstamm auftritt. Umlaute sind erlaubt.\n\nBeispiel: warm → erwärmen, aufwärmen",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Kleid (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "kleiden",
+        "akzeptiert": [
+          "verkleiden",
+          "ankleiden",
+          "bekleiden",
+          "auskleiden",
+          "einkleiden",
+          "umkleiden",
+          "entkleiden",
+          "sich kleiden",
+          "sich verkleiden",
+          "sich ankleiden",
+          "sich bekleiden",
+          "sich auskleiden",
+          "sich einkleiden",
+          "sich umkleiden",
+          "sich entkleiden"
+        ],
+        "falsch": [
+          {
+            "antwort": "anziehen",
+            "hinweis": "«anziehen» bedeutet fast dasselbe, enthält aber den Wortstamm «Kleid» nicht."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Kleid"
+      },
+      {
+        "id": "b",
+        "frage": "Kleid (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "verkleiden",
+        "akzeptiert": [
+          "kleiden",
+          "ankleiden",
+          "bekleiden",
+          "auskleiden",
+          "einkleiden",
+          "umkleiden",
+          "entkleiden",
+          "sich kleiden",
+          "sich verkleiden",
+          "sich ankleiden",
+          "sich bekleiden",
+          "sich auskleiden",
+          "sich einkleiden",
+          "sich umkleiden",
+          "sich entkleiden"
+        ],
+        "falsch": [
+          {
+            "antwort": "anziehen",
+            "hinweis": "«anziehen» bedeutet fast dasselbe, enthält aber den Wortstamm «Kleid» nicht."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Kleid"
+      },
+      {
+        "id": "c",
+        "frage": "Luft (erstes Verb)",
+        "format": "text_liste",
+        "loesung": "lüften",
+        "akzeptiert": ["belüften", "entlüften", "durchlüften", "auslüften"],
+        "toleriert": ["anlüften", "luften"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Luft"
+      },
+      {
+        "id": "d",
+        "frage": "Luft (zweites Verb)",
+        "format": "text_liste",
+        "loesung": "belüften",
+        "akzeptiert": ["lüften", "entlüften", "durchlüften", "auslüften"],
+        "toleriert": ["anlüften", "luften"],
+        "grossKlein": "ignorieren",
+        "gruppe": "Luft"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm ist der Kern eines Wortes. Hänge die Endung -en an und probiere Vorsilben aus: Kleid → **kleiden**, an-kleiden, be-kleiden, ver-kleiden, ein-kleiden, um-kleiden, ent-kleiden.",
+      "Der Stammvokal darf zum Umlaut werden: Luft → **lüften**, belüften, entlüften, durchlüften, auslüften.",
+      "Gesucht sind zu jedem Wort zwei verschiedene Verben im Infinitiv. Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-09",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde ausgehend vom Wortstamm (Stamm-Morphem) der fett gedruckten Wörter ein neues Wort aus derselben Wortfamilie, das in die Lücke passt. Es darf nur ein einziges Wort pro Lücke eingesetzt werden. Die Bedeutung des zweiten Satzes muss mit der des ersten Satzes übereinstimmen. Der Lückentext darf nicht verändert werden.\n\nBeispiel: Das Kind **fürchtet** sich im Dunkeln.\nDas Kind hat im Dunkeln □. → **Furcht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Koch hat das Mehl **gewogen**.\nDer Koch hat das Mehl auf die □ gelegt.",
+        "format": "text_liste",
+        "loesung": "Waage",
+        "akzeptiert": ["Küchenwaage"],
+        "falsch": [
+          { "antwort": "Wage", "hinweis": "Die «Waage» schreibst du mit zwei a." },
+          {
+            "antwort": "Wiege",
+            "hinweis": "Eine Wiege ist ein Bettchen für Säuglinge. Das Gerät zum Wiegen heisst anders."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Die Feuerwehr **rettete** alle Bewohner aus dem brennenden Haus.\nDer Feuerwehr gelang die □ aller Bewohner aus dem brennenden Haus.",
+        "format": "text_liste",
+        "loesung": "Rettung",
+        "akzeptiert": ["Errettung"],
+        "falsch": [
+          {
+            "antwort": "Retter",
+            "hinweis": "Der Retter ist die Person. Gesucht ist das Nomen für den Vorgang."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Wegen des Nebels konnten wir kaum etwas **sehen**.\nDer Nebel nahm uns die □.",
+        "format": "text_liste",
+        "loesung": "Sicht",
+        "akzeptiert": ["Aussicht", "Fernsicht", "Weitsicht"],
+        "toleriert": ["Übersicht"],
+        "falsch": [
+          {
+            "antwort": "Ansicht",
+            "hinweis": "Eine Ansicht ist eine Meinung oder ein Bild. Gesucht ist das Wort dafür, wie weit man sehen kann."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Die Geschichte von der sprechenden Katze kann ich kaum **glauben**.\nDie Geschichte von der sprechenden Katze ist kaum □.",
+        "format": "text_liste",
+        "loesung": "glaubhaft",
+        "akzeptiert": ["glaubwürdig", "glaublich"],
+        "falsch": [
+          {
+            "antwort": "unglaublich",
+            "hinweis": "Mit «kaum» davor würde «unglaublich» das Gegenteil bedeuten."
+          },
+          {
+            "antwort": "unglaubwürdig",
+            "hinweis": "Mit «kaum» davor würde «unglaubwürdig» das Gegenteil bedeuten."
+          },
+          {
+            "antwort": "gläubig",
+            "hinweis": "«gläubig» ist ein Mensch, der an Gott glaubt. Eine Geschichte kann das nicht sein."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Der **Abstieg** ins Tal war für die Bergsteiger mühsam.\nMühsam □ die Bergsteiger ins Tal hinunter.",
+        "format": "text_liste",
+        "loesung": "stiegen",
+        "toleriert": ["steigen"],
+        "falsch": [
+          { "antwort": "stieg", "hinweis": "«die Bergsteiger» steht in der Mehrzahl, also auch das Verb." },
+          {
+            "antwort": "abstiegen",
+            "hinweis": "Im Hauptsatz wird «absteigen» getrennt: «stiegen … ab». Hier steht schon «hinunter», also genügt das Verb ohne Vorsilbe."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Suche den Wortstamm des fett gedruckten Wortes. Der Stammvokal darf sich ändern: «gewogen» gehört zu «wiegen» und «Waage», «sehen» zu «Sicht», «Abstieg» zu «steigen».",
+      "Überlege, welche Wortart in die Lücke passt. Nach «die» braucht es ein Nomen: **Waage**, **Rettung**, **Sicht**. Nach «ist kaum» passt ein Adjektiv: **glaubhaft** (oder glaubwürdig, glaublich).",
+      "Fehlt im Satz das Verb, bildest du es aus dem Stamm und setzt es in die Zeitform des ersten Satzes: «war» steht im Präteritum, also **stiegen**. Die Rechtschreibung zählt: «Waage» mit zwei a, Nomen gross."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-10",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ergänze die Lücken mit einem Wort, in dem das Element **-trag-** vorkommt.\n\nBeispiel: Der Lärm der Baustelle war kaum zu … . → **ertragen**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Am Elternabend hielt die Schulleiterin einen … über das neue Schulhaus.",
+        "format": "text_liste",
+        "loesung": "Vortrag",
+        "akzeptiert": ["Kurzvortrag"]
+      },
+      {
+        "id": "b",
+        "frage": "Bitte … Sie Ihren Namen in die Liste ein.",
+        "format": "text_liste",
+        "loesung": "tragen",
+        "falsch": [
+          {
+            "antwort": "eintragen",
+            "hinweis": "«ein» steht schon am Satzende. In die Lücke gehört nur der erste Teil des Verbs."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Er ist sehr …: Noch nach Jahren erinnert er sich an jede Beleidigung.",
+        "format": "text_liste",
+        "loesung": "nachtragend",
+        "falsch": [
+          {
+            "antwort": "nachträglich",
+            "hinweis": "«nachträglich» heisst «später, hinterher». Gesucht ist das Wort für jemanden, der nicht verzeihen kann."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Die Zwillinge … sich gut, sie streiten fast nie.",
+        "format": "text_liste",
+        "loesung": "vertragen",
+        "falsch": [
+          {
+            "antwort": "vertrugen",
+            "hinweis": "Der Satz steht im Präsens («streiten»). «vertrugen» enthält zudem -trug-, nicht -trag-."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Die Lehrerin gab uns den …, einen Vogel genau zu beobachten.",
+        "format": "text_liste",
+        "loesung": "Auftrag",
+        "akzeptiert": ["Arbeitsauftrag", "Beobachtungsauftrag"]
+      }
+    ],
+    "loesungsweg": [
+      "Alle gesuchten Wörter gehören zur Wortfamilie «tragen». Überlege, welche Vorsilbe oder welche Zusammensetzung in den Satz passt.",
+      "a) einen Vortrag halten, b) «eintragen» wird im Satz getrennt: **tragen** Sie … ein, c) nachtragend (wer nicht verzeihen kann), d) sich vertragen, e) der Auftrag. Nomen schreibst du gross, Verben und Adjektive klein."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-11",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Mit dem Wortstamm «frag» kann man neue Wörter bilden.\n\n• Nomen: An**frag**e\n• Adjektiv: **frag**lich\n• Verb: be**frag**en\n\nSchreibe drei Nomen und zwei Verben mit dem Wortstamm «ruh». Bei den Nomen ist es nicht erlaubt, einfach ein Verb grosszuschreiben.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1. Nomen mit «ruh»",
+        "format": "text_liste",
+        "loesung": "Ruhe",
+        "akzeptiert": [
+          "Unruhe",
+          "Beruhigung",
+          "Ruhepause",
+          "Ruhetag",
+          "Ruhestand",
+          "Ruhezeit",
+          "Ruhezone",
+          "Ruheplatz",
+          "Ruhestörung",
+          "Ruhelosigkeit",
+          "Beunruhigung",
+          "Nachtruhe",
+          "Mittagsruhe",
+          "Bettruhe",
+          "Winterruhe",
+          "Sonntagsruhe",
+          "Seelenruhe",
+          "Gemütsruhe",
+          "Totenruhe",
+          "Ruhebank",
+          "Ruhebett",
+          "Ruhekissen",
+          "Ruhepuls",
+          "Ruheraum",
+          "Ruhestätte",
+          "Ruhelage",
+          "Ruhephase",
+          "Ruheort",
+          "Ruhepol",
+          "Ruhebedürfnis",
+          "Ruhestörer",
+          "Ruheständler",
+          "Unruhestifter",
+          "Unruheherd",
+          "Beruhigungsmittel",
+          "Ruhigstellung",
+          "Waffenruhe",
+          "Grabesruhe",
+          "Unruh"
+        ],
+        "falsch": [
+          { "antwort": "Ruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Ausruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beruhigen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beunruhigen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          {
+            "antwort": "Ruhigkeit",
+            "hinweis": "Dieses Wort gibt es nicht. Das Nomen zu «ruhig» heisst «Ruhe»."
+          },
+          {
+            "antwort": "Ruhm",
+            "hinweis": "«Ruhm» gehört zu «rühmen» und «berühmt», nicht zur Wortfamilie von «Ruhe»."
+          },
+          {
+            "antwort": "Aufruhr",
+            "hinweis": "«Aufruhr» gehört zur Wortfamilie von «rühren», nicht zu «Ruhe»."
+          },
+          {
+            "antwort": "Truhe",
+            "hinweis": "In «Truhe» stecken zwar die Buchstaben r-u-h, das Wort gehört aber nicht zur Wortfamilie von «Ruhe»."
+          }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "b",
+        "frage": "2. Nomen mit «ruh»",
+        "format": "text_liste",
+        "loesung": "Unruhe",
+        "akzeptiert": [
+          "Ruhe",
+          "Beruhigung",
+          "Ruhepause",
+          "Ruhetag",
+          "Ruhestand",
+          "Ruhezeit",
+          "Ruhezone",
+          "Ruheplatz",
+          "Ruhestörung",
+          "Ruhelosigkeit",
+          "Beunruhigung",
+          "Nachtruhe",
+          "Mittagsruhe",
+          "Bettruhe",
+          "Winterruhe",
+          "Sonntagsruhe",
+          "Seelenruhe",
+          "Gemütsruhe",
+          "Totenruhe",
+          "Ruhebank",
+          "Ruhebett",
+          "Ruhekissen",
+          "Ruhepuls",
+          "Ruheraum",
+          "Ruhestätte",
+          "Ruhelage",
+          "Ruhephase",
+          "Ruheort",
+          "Ruhepol",
+          "Ruhebedürfnis",
+          "Ruhestörer",
+          "Ruheständler",
+          "Unruhestifter",
+          "Unruheherd",
+          "Beruhigungsmittel",
+          "Ruhigstellung",
+          "Waffenruhe",
+          "Grabesruhe",
+          "Unruh"
+        ],
+        "falsch": [
+          { "antwort": "Ruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Ausruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beruhigen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beunruhigen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          {
+            "antwort": "Ruhigkeit",
+            "hinweis": "Dieses Wort gibt es nicht. Das Nomen zu «ruhig» heisst «Ruhe»."
+          },
+          {
+            "antwort": "Ruhm",
+            "hinweis": "«Ruhm» gehört zu «rühmen» und «berühmt», nicht zur Wortfamilie von «Ruhe»."
+          },
+          {
+            "antwort": "Aufruhr",
+            "hinweis": "«Aufruhr» gehört zur Wortfamilie von «rühren», nicht zu «Ruhe»."
+          },
+          {
+            "antwort": "Truhe",
+            "hinweis": "In «Truhe» stecken zwar die Buchstaben r-u-h, das Wort gehört aber nicht zur Wortfamilie von «Ruhe»."
+          }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "c",
+        "frage": "3. Nomen mit «ruh»",
+        "format": "text_liste",
+        "loesung": "Beruhigung",
+        "akzeptiert": [
+          "Ruhe",
+          "Unruhe",
+          "Ruhepause",
+          "Ruhetag",
+          "Ruhestand",
+          "Ruhezeit",
+          "Ruhezone",
+          "Ruheplatz",
+          "Ruhestörung",
+          "Ruhelosigkeit",
+          "Beunruhigung",
+          "Nachtruhe",
+          "Mittagsruhe",
+          "Bettruhe",
+          "Winterruhe",
+          "Sonntagsruhe",
+          "Seelenruhe",
+          "Gemütsruhe",
+          "Totenruhe",
+          "Ruhebank",
+          "Ruhebett",
+          "Ruhekissen",
+          "Ruhepuls",
+          "Ruheraum",
+          "Ruhestätte",
+          "Ruhelage",
+          "Ruhephase",
+          "Ruheort",
+          "Ruhepol",
+          "Ruhebedürfnis",
+          "Ruhestörer",
+          "Ruheständler",
+          "Unruhestifter",
+          "Unruheherd",
+          "Beruhigungsmittel",
+          "Ruhigstellung",
+          "Waffenruhe",
+          "Grabesruhe",
+          "Unruh"
+        ],
+        "falsch": [
+          { "antwort": "Ruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Ausruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beruhigen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beunruhigen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          { "antwort": "Beruhen", "hinweis": "Ein grossgeschriebenes Verb zählt hier nicht als Nomen." },
+          {
+            "antwort": "Ruhigkeit",
+            "hinweis": "Dieses Wort gibt es nicht. Das Nomen zu «ruhig» heisst «Ruhe»."
+          },
+          {
+            "antwort": "Ruhm",
+            "hinweis": "«Ruhm» gehört zu «rühmen» und «berühmt», nicht zur Wortfamilie von «Ruhe»."
+          },
+          {
+            "antwort": "Aufruhr",
+            "hinweis": "«Aufruhr» gehört zur Wortfamilie von «rühren», nicht zu «Ruhe»."
+          },
+          {
+            "antwort": "Truhe",
+            "hinweis": "In «Truhe» stecken zwar die Buchstaben r-u-h, das Wort gehört aber nicht zur Wortfamilie von «Ruhe»."
+          }
+        ],
+        "gruppe": "Nomen"
+      },
+      {
+        "id": "d",
+        "frage": "1. Verb mit «ruh»",
+        "format": "text_liste",
+        "loesung": "ruhen",
+        "akzeptiert": [
+          "ausruhen",
+          "beruhigen",
+          "beunruhigen",
+          "beruhen",
+          "ruhigstellen",
+          "aufruhen",
+          "sich ausruhen",
+          "sich beruhigen"
+        ],
+        "toleriert": ["geruhen"],
+        "falsch": [
+          { "antwort": "rühmen", "hinweis": "«rühmen» gehört zu «Ruhm», nicht zur Wortfamilie von «Ruhe»." },
+          { "antwort": "rühren", "hinweis": "«rühren» gehört nicht zur Wortfamilie von «Ruhe»." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      },
+      {
+        "id": "e",
+        "frage": "2. Verb mit «ruh»",
+        "format": "text_liste",
+        "loesung": "ausruhen",
+        "akzeptiert": [
+          "ruhen",
+          "beruhigen",
+          "beunruhigen",
+          "beruhen",
+          "ruhigstellen",
+          "aufruhen",
+          "sich ausruhen",
+          "sich beruhigen"
+        ],
+        "toleriert": ["geruhen"],
+        "falsch": [
+          { "antwort": "rühmen", "hinweis": "«rühmen» gehört zu «Ruhm», nicht zur Wortfamilie von «Ruhe»." },
+          { "antwort": "rühren", "hinweis": "«rühren» gehört nicht zur Wortfamilie von «Ruhe»." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "Verb"
+      }
+    ],
+    "loesungsweg": [
+      "Der Wortstamm «ruh» bleibt in allen Wörtern gleich. Neue Wörter bildest du mit Vorsilben (un-, aus-, be-), mit Nachsilben (-ig, -ung, -los) oder durch Zusammensetzen (Ruhe-tag, Nacht-ruhe).",
+      "Nomen schreibst du gross, zum Beispiel **Ruhe**, **Unruhe**, **Beruhigung**, **Ruhepause**. Ein grossgeschriebenes Verb («das Ausruhen») zählt nicht. «Ruhm» und «Aufruhr» gehören zu anderen Wortfamilien.",
+      "Verben haben die Grundform auf -en: **ruhen**, **ausruhen**, **beruhigen**, **beunruhigen**, **beruhen**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-06-12",
+    "fach": "deutsch",
+    "thema": "D6",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Bilde ausgehend vom Wortstamm (Stamm-Morphem) der fett gedruckten Wörter ein neues Wort aus derselben Wortfamilie, das in die Lücke passt. Es darf nur ein einziges Wort pro Lücke eingesetzt werden. Die Bedeutung des zweiten Satzes muss mit der des ersten Satzes übereinstimmen. Der Lückentext darf nicht verändert werden.\n\nBeispiel: Die Glocke **klang** hell.\nDie Glocke hatte einen hellen □. → **Klang**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Die beiden Dörfer sind nur durch eine schmale Brücke **verbunden**.\nEine schmale Brücke ist die einzige □ zwischen den beiden Dörfern.",
+        "format": "text_liste",
+        "loesung": "Verbindung",
+        "falsch": [
+          {
+            "antwort": "Bindung",
+            "hinweis": "Eine Bindung hält etwas fest, zum Beispiel den Schuh am Ski. Was zwei Orte zusammenbringt, heisst anders."
+          },
+          {
+            "antwort": "Verbundenheit",
+            "hinweis": "«Verbundenheit» ist ein Gefühl der Zusammengehörigkeit. Eine Brücke ist kein Gefühl."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "Der Dieb **floh** über das Dach.\nDem Dieb gelang die □ über das Dach.",
+        "format": "text_liste",
+        "loesung": "Flucht",
+        "falsch": [
+          { "antwort": "Flug", "hinweis": "«Flug» gehört zu «fliegen», nicht zu «fliehen»." }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "Der Zug hatte eine halbe Stunde **Verspätung**.\nDer Zug traf eine halbe Stunde zu □ ein.",
+        "format": "text_liste",
+        "loesung": "spät",
+        "falsch": [
+          {
+            "antwort": "verspätet",
+            "hinweis": "«zu verspätet» sagt man nicht. Gesucht ist das einfache Adjektiv."
+          },
+          { "antwort": "später", "hinweis": "Nach «zu» steht die Grundform des Adjektivs." }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "Dieses Messer **schneidet** hervorragend.\nDieses Messer hat eine scharfe □.",
+        "format": "text_liste",
+        "loesung": "Schneide",
+        "toleriert": ["Schneidkante"],
+        "falsch": [
+          {
+            "antwort": "Klinge",
+            "hinweis": "«Klinge» passt in den Satz, gehört aber nicht zur Wortfamilie von «schneiden»."
+          },
+          {
+            "antwort": "Schnitt",
+            "hinweis": "Der Schnitt ist das, was beim Schneiden entsteht. Die scharfe Kante des Messers heisst anders."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "Wir fuhren auf einer Strasse voller **Staub**.\nWir fuhren auf einer □ Strasse.",
+        "format": "text_liste",
+        "loesung": "staubigen",
+        "akzeptiert": ["staubbedeckten"],
+        "toleriert": ["verstaubten"],
+        "falsch": [
+          {
+            "antwort": "staubige",
+            "hinweis": "Nach «auf einer» steht der Dativ. Das Adjektiv braucht die Endung -en."
+          },
+          { "antwort": "staubig", "hinweis": "Vor einem Nomen braucht das Adjektiv eine Endung." }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Suche den Wortstamm des fett gedruckten Wortes. Der Stammvokal darf sich ändern: «verbunden» gehört zu «verbinden», «floh» zu «fliehen» und «Flucht».",
+      "Überlege, welche Wortart in die Lücke passt. Nach «die einzige», «die» und «eine scharfe» braucht es ein Nomen: **Verbindung**, **Flucht**, **Schneide**. Nach «zu» steht ein Adjektiv ohne Endung: **spät**.",
+      "Vor einem Nomen bekommt das Adjektiv eine Endung: auf einer **staubigen** Strasse. Die Rechtschreibung zählt: Nomen gross, Adjektive klein."
+    ],
+    "geprueft": false
+  }
+]

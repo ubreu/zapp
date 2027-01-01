@@ -1,0 +1,1923 @@
+[
+  {
+    "id": "dz-02-01",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "fliegen → Präteritum, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "flogen",
+        "akzeptiert": [
+          "wir flogen"
+        ],
+        "falsch": [
+          {
+            "antwort": "fliegten",
+            "hinweis": "«fliegen» ist ein unregelmässiges Verb. Merke dir die Stammformen: fliegen – flog – geflogen."
+          },
+          {
+            "antwort": "wir fliegten",
+            "hinweis": "«fliegen» ist ein unregelmässiges Verb. Merke dir die Stammformen: fliegen – flog – geflogen."
+          },
+          {
+            "antwort": "sind geflogen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir flogen."
+          },
+          {
+            "antwort": "wir sind geflogen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir flogen."
+          },
+          {
+            "antwort": "haben geflogen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir flogen."
+          },
+          {
+            "antwort": "wir haben geflogen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir flogen."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "zeichnen → Perfekt, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "haben gezeichnet",
+        "akzeptiert": [
+          "sie haben gezeichnet"
+        ],
+        "falsch": [
+          {
+            "antwort": "sind gezeichnet",
+            "hinweis": "«zeichnen» bildet das Perfekt mit «haben»: sie haben gezeichnet."
+          },
+          {
+            "antwort": "sie sind gezeichnet",
+            "hinweis": "«zeichnen» bildet das Perfekt mit «haben»: sie haben gezeichnet."
+          },
+          {
+            "antwort": "zeichneten",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: sie haben gezeichnet."
+          },
+          {
+            "antwort": "sie zeichneten",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: sie haben gezeichnet."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "sprechen → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "sprecht",
+        "akzeptiert": [
+          "ihr sprecht"
+        ],
+        "falsch": [
+          {
+            "antwort": "spricht",
+            "hinweis": "«sprechen» ändert den Stamm nur im Singular (du sprichst, er spricht). In der 2. Person Plural bleibt er wie im Infinitiv: ihr sprecht."
+          },
+          {
+            "antwort": "ihr spricht",
+            "hinweis": "«sprechen» ändert den Stamm nur im Singular (du sprichst, er spricht). In der 2. Person Plural bleibt er wie im Infinitiv: ihr sprecht."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "beissen → Futur, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "wird beissen",
+        "akzeptiert": [
+          "sie wird beissen"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "verschwinden → Plusquamperfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "war verschwunden",
+        "akzeptiert": [
+          "ich war verschwunden"
+        ],
+        "falsch": [
+          {
+            "antwort": "war verschwindet",
+            "hinweis": "«verschwinden» ist ein unregelmässiges Verb. Merke dir die Stammformen: verschwinden – verschwand – verschwunden."
+          },
+          {
+            "antwort": "ich war verschwindet",
+            "hinweis": "«verschwinden» ist ein unregelmässiges Verb. Merke dir die Stammformen: verschwinden – verschwand – verschwunden."
+          },
+          {
+            "antwort": "hatte verschwunden",
+            "hinweis": "«verschwinden» bildet das Plusquamperfekt mit «sein»: ich war verschwunden."
+          },
+          {
+            "antwort": "ich hatte verschwunden",
+            "hinweis": "«verschwinden» bildet das Plusquamperfekt mit «sein»: ich war verschwunden."
+          },
+          {
+            "antwort": "bin verschwunden",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ich war verschwunden."
+          },
+          {
+            "antwort": "ich bin verschwunden",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ich war verschwunden."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «sprechen» ändert den Stamm nur im Singular (du sprichst), hier bleibt er wie im Infinitiv: «ihr sprecht» (Stammformen: sprechen – sprach – gesprochen).",
+      "Präteritum: «fliegen» ist unregelmässig (Stammformen: fliegen – flog – geflogen): «wir flogen».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Perfekt von «zeichnen» mit «haben»: «sie haben gezeichnet». Plusquamperfekt von «verschwinden» mit «sein» (Stammformen: verschwinden – verschwand – verschwunden): «ich war verschwunden». Wegen der Vorsilbe ver- hat das Partizip II kein ge-.",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «beissen»: «sie wird beissen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-02",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "besuchen → Perfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "habe besucht",
+        "akzeptiert": [
+          "ich habe besucht"
+        ],
+        "falsch": [
+          {
+            "antwort": "bin besucht",
+            "hinweis": "«besuchen» bildet das Perfekt mit «haben»: ich habe besucht."
+          },
+          {
+            "antwort": "ich bin besucht",
+            "hinweis": "«besuchen» bildet das Perfekt mit «haben»: ich habe besucht."
+          },
+          {
+            "antwort": "besuchte",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe besucht."
+          },
+          {
+            "antwort": "ich besuchte",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe besucht."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "gewinnen → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "gewannen",
+        "akzeptiert": [
+          "sie gewannen"
+        ],
+        "falsch": [
+          {
+            "antwort": "gewinnten",
+            "hinweis": "«gewinnen» ist ein unregelmässiges Verb. Merke dir die Stammformen: gewinnen – gewann – gewonnen."
+          },
+          {
+            "antwort": "sie gewinnten",
+            "hinweis": "«gewinnen» ist ein unregelmässiges Verb. Merke dir die Stammformen: gewinnen – gewann – gewonnen."
+          },
+          {
+            "antwort": "haben gewonnen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie gewannen."
+          },
+          {
+            "antwort": "sie haben gewonnen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie gewannen."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "gehen → Präteritum, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "gingst",
+        "akzeptiert": [
+          "du gingst"
+        ],
+        "falsch": [
+          {
+            "antwort": "gehtest",
+            "hinweis": "«gehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: gehen – ging – gegangen."
+          },
+          {
+            "antwort": "du gehtest",
+            "hinweis": "«gehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: gehen – ging – gegangen."
+          },
+          {
+            "antwort": "bist gegangen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du gingst."
+          },
+          {
+            "antwort": "du bist gegangen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du gingst."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "messen → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "messt",
+        "akzeptiert": [
+          "ihr messt"
+        ],
+        "falsch": [
+          {
+            "antwort": "misst",
+            "hinweis": "«messen» ändert den Stamm nur im Singular (du misst, er misst). In der 2. Person Plural bleibt er wie im Infinitiv: ihr messt."
+          },
+          {
+            "antwort": "ihr misst",
+            "hinweis": "«messen» ändert den Stamm nur im Singular (du misst, er misst). In der 2. Person Plural bleibt er wie im Infinitiv: ihr messt."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "wissen → Präsens, 3. Person Singular: es ______",
+        "format": "text_liste",
+        "loesung": "weiss",
+        "akzeptiert": [
+          "es weiss"
+        ],
+        "falsch": [
+          {
+            "antwort": "wisst",
+            "hinweis": "«wissen» ist ein unregelmässiges Verb. Im Präsens heisst es «es weiss»."
+          },
+          {
+            "antwort": "es wisst",
+            "hinweis": "«wissen» ist ein unregelmässiges Verb. Im Präsens heisst es «es weiss»."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «messen» ändert den Stamm nur im Singular (du misst), hier bleibt er wie im Infinitiv: «ihr messt» (Stammformen: messen – mass – gemessen). «wissen» ist unregelmässig und ändert im Präsens den Stamm: «es weiss» (Stammformen: wissen – wusste – gewusst).",
+      "Präteritum: «gewinnen» ist unregelmässig (Stammformen: gewinnen – gewann – gewonnen): «sie gewannen». «gehen» ist unregelmässig (Stammformen: gehen – ging – gegangen): «du gingst».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «besuchen» mit «haben»: «ich habe besucht». Wegen der Vorsilbe be- hat das Partizip II kein ge-."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-03",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "schleichen → Präteritum, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "schlicht",
+        "akzeptiert": [
+          "ihr schlicht"
+        ],
+        "falsch": [
+          {
+            "antwort": "schleichtet",
+            "hinweis": "«schleichen» ist ein unregelmässiges Verb. Merke dir die Stammformen: schleichen – schlich – geschlichen."
+          },
+          {
+            "antwort": "ihr schleichtet",
+            "hinweis": "«schleichen» ist ein unregelmässiges Verb. Merke dir die Stammformen: schleichen – schlich – geschlichen."
+          },
+          {
+            "antwort": "seid geschlichen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ihr schlicht."
+          },
+          {
+            "antwort": "ihr seid geschlichen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ihr schlicht."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "grüssen → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "grüssten",
+        "akzeptiert": [
+          "sie grüssten"
+        ],
+        "falsch": [
+          {
+            "antwort": "haben gegrüsst",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie grüssten."
+          },
+          {
+            "antwort": "sie haben gegrüsst",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie grüssten."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "ziehen → Perfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "habe gezogen",
+        "akzeptiert": [
+          "bin gezogen",
+          "ich habe gezogen",
+          "ich bin gezogen"
+        ],
+        "falsch": [
+          {
+            "antwort": "habe gezieht",
+            "hinweis": "«ziehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: ziehen – zog – gezogen."
+          },
+          {
+            "antwort": "ich habe gezieht",
+            "hinweis": "«ziehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: ziehen – zog – gezogen."
+          },
+          {
+            "antwort": "bin gezieht",
+            "hinweis": "«ziehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: ziehen – zog – gezogen."
+          },
+          {
+            "antwort": "ich bin gezieht",
+            "hinweis": "«ziehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: ziehen – zog – gezogen."
+          },
+          {
+            "antwort": "zog",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe gezogen."
+          },
+          {
+            "antwort": "ich zog",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe gezogen."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "lesen → Präsens, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "liest",
+        "akzeptiert": [
+          "er liest"
+        ],
+        "falsch": [
+          {
+            "antwort": "lest",
+            "hinweis": "«lesen» ist ein unregelmässiges Verb. Im Präsens heisst es «er liest»."
+          },
+          {
+            "antwort": "er lest",
+            "hinweis": "«lesen» ist ein unregelmässiges Verb. Im Präsens heisst es «er liest»."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "reiten → Plusquamperfekt, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "waren geritten",
+        "akzeptiert": [
+          "hatten geritten",
+          "wir waren geritten",
+          "wir hatten geritten"
+        ],
+        "falsch": [
+          {
+            "antwort": "waren gereitet",
+            "hinweis": "«reiten» ist ein unregelmässiges Verb. Merke dir die Stammformen: reiten – ritt – geritten."
+          },
+          {
+            "antwort": "wir waren gereitet",
+            "hinweis": "«reiten» ist ein unregelmässiges Verb. Merke dir die Stammformen: reiten – ritt – geritten."
+          },
+          {
+            "antwort": "hatten gereitet",
+            "hinweis": "«reiten» ist ein unregelmässiges Verb. Merke dir die Stammformen: reiten – ritt – geritten."
+          },
+          {
+            "antwort": "wir hatten gereitet",
+            "hinweis": "«reiten» ist ein unregelmässiges Verb. Merke dir die Stammformen: reiten – ritt – geritten."
+          },
+          {
+            "antwort": "sind geritten",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir waren geritten."
+          },
+          {
+            "antwort": "wir sind geritten",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir waren geritten."
+          },
+          {
+            "antwort": "haben geritten",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir waren geritten."
+          },
+          {
+            "antwort": "wir haben geritten",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir waren geritten."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «lesen» ist unregelmässig und ändert im Präsens den Stamm: «er liest» (Stammformen: lesen – las – gelesen).",
+      "Präteritum: «schleichen» ist unregelmässig (Stammformen: schleichen – schlich – geschlichen): «ihr schlicht». «grüssen» ist regelmässig: «sie grüssten».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Perfekt von «ziehen» mit «haben» oder «sein» (Stammformen: ziehen – zog – gezogen): Beides gilt: «ich habe gezogen» und «ich bin gezogen». Plusquamperfekt von «reiten» mit «sein» oder «haben» (Stammformen: reiten – ritt – geritten): Beides gilt: «wir waren geritten» und «wir hatten geritten»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-04",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "sammeln → Präteritum, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "sammeltet",
+        "akzeptiert": [
+          "ihr sammeltet"
+        ],
+        "falsch": [
+          {
+            "antwort": "habt gesammelt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ihr sammeltet."
+          },
+          {
+            "antwort": "ihr habt gesammelt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ihr sammeltet."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "graben → Futur, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "werden graben",
+        "akzeptiert": [
+          "wir werden graben"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "stehen → Präteritum, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "stand",
+        "akzeptiert": [
+          "sie stand"
+        ],
+        "falsch": [
+          {
+            "antwort": "stehte",
+            "hinweis": "«stehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: stehen – stand – gestanden."
+          },
+          {
+            "antwort": "sie stehte",
+            "hinweis": "«stehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: stehen – stand – gestanden."
+          },
+          {
+            "antwort": "hat gestanden",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie stand."
+          },
+          {
+            "antwort": "sie hat gestanden",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie stand."
+          },
+          {
+            "antwort": "ist gestanden",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie stand."
+          },
+          {
+            "antwort": "sie ist gestanden",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie stand."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "geniessen → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "geniesst",
+        "akzeptiert": [
+          "du geniesst"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "fallen → Perfekt, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "sind gefallen",
+        "akzeptiert": [
+          "sie sind gefallen"
+        ],
+        "falsch": [
+          {
+            "antwort": "sind gefallt",
+            "hinweis": "«fallen» ist ein unregelmässiges Verb. Merke dir die Stammformen: fallen – fiel – gefallen."
+          },
+          {
+            "antwort": "sie sind gefallt",
+            "hinweis": "«fallen» ist ein unregelmässiges Verb. Merke dir die Stammformen: fallen – fiel – gefallen."
+          },
+          {
+            "antwort": "haben gefallen",
+            "hinweis": "«fallen» bildet das Perfekt mit «sein»: sie sind gefallen."
+          },
+          {
+            "antwort": "sie haben gefallen",
+            "hinweis": "«fallen» bildet das Perfekt mit «sein»: sie sind gefallen."
+          },
+          {
+            "antwort": "fielen",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: sie sind gefallen."
+          },
+          {
+            "antwort": "sie fielen",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: sie sind gefallen."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: Der Stamm von «geniessen» endet auf einen s-Laut, deshalb kommt nur -t dazu: «du geniesst» (Stammformen: geniessen – genoss – genossen).",
+      "Präteritum: «sammeln» ist regelmässig: «ihr sammeltet». «stehen» ist unregelmässig (Stammformen: stehen – stand – gestanden): «sie stand».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «fallen» mit «sein» (Stammformen: fallen – fiel – gefallen): «sie sind gefallen».",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «graben»: «wir werden graben»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-05",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "kennen → Futur, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "wird kennen",
+        "akzeptiert": [
+          "sie wird kennen"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "fahren → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "fährst",
+        "akzeptiert": [
+          "du fährst"
+        ],
+        "falsch": [
+          {
+            "antwort": "fahrst",
+            "hinweis": "«fahren» ist ein unregelmässiges Verb. Im Präsens heisst es «du fährst»."
+          },
+          {
+            "antwort": "du fahrst",
+            "hinweis": "«fahren» ist ein unregelmässiges Verb. Im Präsens heisst es «du fährst»."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "greifen → Perfekt, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "habt gegriffen",
+        "akzeptiert": [
+          "ihr habt gegriffen"
+        ],
+        "falsch": [
+          {
+            "antwort": "habt gegreift",
+            "hinweis": "«greifen» ist ein unregelmässiges Verb. Merke dir die Stammformen: greifen – griff – gegriffen."
+          },
+          {
+            "antwort": "ihr habt gegreift",
+            "hinweis": "«greifen» ist ein unregelmässiges Verb. Merke dir die Stammformen: greifen – griff – gegriffen."
+          },
+          {
+            "antwort": "seid gegriffen",
+            "hinweis": "«greifen» bildet das Perfekt mit «haben»: ihr habt gegriffen."
+          },
+          {
+            "antwort": "ihr seid gegriffen",
+            "hinweis": "«greifen» bildet das Perfekt mit «haben»: ihr habt gegriffen."
+          },
+          {
+            "antwort": "grifft",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt gegriffen."
+          },
+          {
+            "antwort": "ihr grifft",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt gegriffen."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "schwimmen → Plusquamperfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "war geschwommen",
+        "akzeptiert": [
+          "hatte geschwommen",
+          "ich war geschwommen",
+          "ich hatte geschwommen"
+        ],
+        "falsch": [
+          {
+            "antwort": "war geschwimmt",
+            "hinweis": "«schwimmen» ist ein unregelmässiges Verb. Merke dir die Stammformen: schwimmen – schwamm – geschwommen."
+          },
+          {
+            "antwort": "ich war geschwimmt",
+            "hinweis": "«schwimmen» ist ein unregelmässiges Verb. Merke dir die Stammformen: schwimmen – schwamm – geschwommen."
+          },
+          {
+            "antwort": "hatte geschwimmt",
+            "hinweis": "«schwimmen» ist ein unregelmässiges Verb. Merke dir die Stammformen: schwimmen – schwamm – geschwommen."
+          },
+          {
+            "antwort": "ich hatte geschwimmt",
+            "hinweis": "«schwimmen» ist ein unregelmässiges Verb. Merke dir die Stammformen: schwimmen – schwamm – geschwommen."
+          },
+          {
+            "antwort": "bin geschwommen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ich war geschwommen."
+          },
+          {
+            "antwort": "ich bin geschwommen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ich war geschwommen."
+          },
+          {
+            "antwort": "habe geschwommen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ich war geschwommen."
+          },
+          {
+            "antwort": "ich habe geschwommen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ich war geschwommen."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "erzählen → Präteritum, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "erzählten",
+        "akzeptiert": [
+          "wir erzählten"
+        ],
+        "falsch": [
+          {
+            "antwort": "haben erzählt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir erzählten."
+          },
+          {
+            "antwort": "wir haben erzählt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir erzählten."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «fahren» ist unregelmässig und ändert im Präsens den Stamm: «du fährst» (Stammformen: fahren – fuhr – gefahren).",
+      "Präteritum: «erzählen» ist regelmässig: «wir erzählten».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Perfekt von «greifen» mit «haben» (Stammformen: greifen – griff – gegriffen): «ihr habt gegriffen». Plusquamperfekt von «schwimmen» mit «sein» oder «haben» (Stammformen: schwimmen – schwamm – geschwommen): Beides gilt: «ich war geschwommen» und «ich hatte geschwommen».",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «kennen»: «sie wird kennen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-06",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "tragen → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "trugen",
+        "akzeptiert": [
+          "sie trugen"
+        ],
+        "falsch": [
+          {
+            "antwort": "tragten",
+            "hinweis": "«tragen» ist ein unregelmässiges Verb. Merke dir die Stammformen: tragen – trug – getragen."
+          },
+          {
+            "antwort": "sie tragten",
+            "hinweis": "«tragen» ist ein unregelmässiges Verb. Merke dir die Stammformen: tragen – trug – getragen."
+          },
+          {
+            "antwort": "haben getragen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie trugen."
+          },
+          {
+            "antwort": "sie haben getragen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie trugen."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "spielen → Perfekt, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "habt gespielt",
+        "akzeptiert": [
+          "ihr habt gespielt"
+        ],
+        "falsch": [
+          {
+            "antwort": "seid gespielt",
+            "hinweis": "«spielen» bildet das Perfekt mit «haben»: ihr habt gespielt."
+          },
+          {
+            "antwort": "ihr seid gespielt",
+            "hinweis": "«spielen» bildet das Perfekt mit «haben»: ihr habt gespielt."
+          },
+          {
+            "antwort": "spieltet",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt gespielt."
+          },
+          {
+            "antwort": "ihr spieltet",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt gespielt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "denken → Präteritum, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "dachten",
+        "akzeptiert": [
+          "wir dachten"
+        ],
+        "falsch": [
+          {
+            "antwort": "denkten",
+            "hinweis": "«denken» ist ein unregelmässiges Verb. Merke dir die Stammformen: denken – dachte – gedacht."
+          },
+          {
+            "antwort": "wir denkten",
+            "hinweis": "«denken» ist ein unregelmässiges Verb. Merke dir die Stammformen: denken – dachte – gedacht."
+          },
+          {
+            "antwort": "haben gedacht",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir dachten."
+          },
+          {
+            "antwort": "wir haben gedacht",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir dachten."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "bitten → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "bittest",
+        "akzeptiert": [
+          "du bittest"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "schliessen → Präsens, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "schliesst",
+        "akzeptiert": [
+          "er schliesst"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: Bei «bitten» kommt ein e vor die Endung, damit sie sich aussprechen lässt: «du bittest» (Stammformen: bitten – bat – gebeten). «schliessen» wird im Präsens wie ein regelmässiges Verb gebeugt: «er schliesst» (Stammformen: schliessen – schloss – geschlossen).",
+      "Präteritum: «tragen» ist unregelmässig (Stammformen: tragen – trug – getragen): «sie trugen». «denken» ist unregelmässig (Stammformen: denken – dachte – gedacht): «wir dachten».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «spielen» mit «haben»: «ihr habt gespielt»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-07",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "trinken → Präteritum, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "trankst",
+        "akzeptiert": [
+          "du trankst"
+        ],
+        "falsch": [
+          {
+            "antwort": "trinktest",
+            "hinweis": "«trinken» ist ein unregelmässiges Verb. Merke dir die Stammformen: trinken – trank – getrunken."
+          },
+          {
+            "antwort": "du trinktest",
+            "hinweis": "«trinken» ist ein unregelmässiges Verb. Merke dir die Stammformen: trinken – trank – getrunken."
+          },
+          {
+            "antwort": "hast getrunken",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du trankst."
+          },
+          {
+            "antwort": "du hast getrunken",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du trankst."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "schreiben → Präteritum, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "schrieb",
+        "akzeptiert": [
+          "ich schrieb"
+        ],
+        "falsch": [
+          {
+            "antwort": "schreibte",
+            "hinweis": "«schreiben» ist ein unregelmässiges Verb. Merke dir die Stammformen: schreiben – schrieb – geschrieben."
+          },
+          {
+            "antwort": "ich schreibte",
+            "hinweis": "«schreiben» ist ein unregelmässiges Verb. Merke dir die Stammformen: schreiben – schrieb – geschrieben."
+          },
+          {
+            "antwort": "habe geschrieben",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ich schrieb."
+          },
+          {
+            "antwort": "ich habe geschrieben",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ich schrieb."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "essen → Plusquamperfekt, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "hatten gegessen",
+        "akzeptiert": [
+          "wir hatten gegessen"
+        ],
+        "falsch": [
+          {
+            "antwort": "hatten geesst",
+            "hinweis": "«essen» ist ein unregelmässiges Verb. Merke dir die Stammformen: essen – ass – gegessen."
+          },
+          {
+            "antwort": "wir hatten geesst",
+            "hinweis": "«essen» ist ein unregelmässiges Verb. Merke dir die Stammformen: essen – ass – gegessen."
+          },
+          {
+            "antwort": "waren gegessen",
+            "hinweis": "«essen» bildet das Plusquamperfekt mit «haben»: wir hatten gegessen."
+          },
+          {
+            "antwort": "wir waren gegessen",
+            "hinweis": "«essen» bildet das Plusquamperfekt mit «haben»: wir hatten gegessen."
+          },
+          {
+            "antwort": "haben gegessen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir hatten gegessen."
+          },
+          {
+            "antwort": "wir haben gegessen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir hatten gegessen."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "reisen → Präsens, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "reist",
+        "akzeptiert": [
+          "er reist"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "geben → Perfekt, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "haben gegeben",
+        "akzeptiert": [
+          "sie haben gegeben"
+        ],
+        "falsch": [
+          {
+            "antwort": "haben gegebt",
+            "hinweis": "«geben» ist ein unregelmässiges Verb. Merke dir die Stammformen: geben – gab – gegeben."
+          },
+          {
+            "antwort": "sie haben gegebt",
+            "hinweis": "«geben» ist ein unregelmässiges Verb. Merke dir die Stammformen: geben – gab – gegeben."
+          },
+          {
+            "antwort": "sind gegeben",
+            "hinweis": "«geben» bildet das Perfekt mit «haben»: sie haben gegeben."
+          },
+          {
+            "antwort": "sie sind gegeben",
+            "hinweis": "«geben» bildet das Perfekt mit «haben»: sie haben gegeben."
+          },
+          {
+            "antwort": "gaben",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: sie haben gegeben."
+          },
+          {
+            "antwort": "sie gaben",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: sie haben gegeben."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «reisen» ist regelmässig: «er reist».",
+      "Präteritum: «trinken» ist unregelmässig (Stammformen: trinken – trank – getrunken): «du trankst». «schreiben» ist unregelmässig (Stammformen: schreiben – schrieb – geschrieben): «ich schrieb».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Plusquamperfekt von «essen» mit «haben» (Stammformen: essen – ass – gegessen): «wir hatten gegessen». Perfekt von «geben» mit «haben» (Stammformen: geben – gab – gegeben): «sie haben gegeben»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-08",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "sehen → Futur, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "werde sehen",
+        "akzeptiert": [
+          "ich werde sehen"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "versprechen → Perfekt, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "habt versprochen",
+        "akzeptiert": [
+          "ihr habt versprochen"
+        ],
+        "falsch": [
+          {
+            "antwort": "habt versprecht",
+            "hinweis": "«versprechen» ist ein unregelmässiges Verb. Merke dir die Stammformen: versprechen – versprach – versprochen."
+          },
+          {
+            "antwort": "ihr habt versprecht",
+            "hinweis": "«versprechen» ist ein unregelmässiges Verb. Merke dir die Stammformen: versprechen – versprach – versprochen."
+          },
+          {
+            "antwort": "seid versprochen",
+            "hinweis": "«versprechen» bildet das Perfekt mit «haben»: ihr habt versprochen."
+          },
+          {
+            "antwort": "ihr seid versprochen",
+            "hinweis": "«versprechen» bildet das Perfekt mit «haben»: ihr habt versprochen."
+          },
+          {
+            "antwort": "verspracht",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt versprochen."
+          },
+          {
+            "antwort": "ihr verspracht",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt versprochen."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "entdecken → Präteritum, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "entdecktest",
+        "akzeptiert": [
+          "du entdecktest"
+        ],
+        "falsch": [
+          {
+            "antwort": "hast entdeckt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du entdecktest."
+          },
+          {
+            "antwort": "du hast entdeckt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du entdecktest."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "liegen → Präteritum, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "lagen",
+        "akzeptiert": [
+          "wir lagen"
+        ],
+        "falsch": [
+          {
+            "antwort": "liegten",
+            "hinweis": "«liegen» ist ein unregelmässiges Verb. Merke dir die Stammformen: liegen – lag – gelegen."
+          },
+          {
+            "antwort": "wir liegten",
+            "hinweis": "«liegen» ist ein unregelmässiges Verb. Merke dir die Stammformen: liegen – lag – gelegen."
+          },
+          {
+            "antwort": "haben gelegen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir lagen."
+          },
+          {
+            "antwort": "wir haben gelegen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir lagen."
+          },
+          {
+            "antwort": "sind gelegen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir lagen."
+          },
+          {
+            "antwort": "wir sind gelegen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir lagen."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "erfinden → Präsens, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "erfindet",
+        "akzeptiert": [
+          "sie erfindet"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: Bei «erfinden» kommt ein e vor die Endung, damit sie sich aussprechen lässt: «sie erfindet» (Stammformen: erfinden – erfand – erfunden).",
+      "Präteritum: «entdecken» ist regelmässig: «du entdecktest». «liegen» ist unregelmässig (Stammformen: liegen – lag – gelegen): «wir lagen».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «versprechen» mit «haben» (Stammformen: versprechen – versprach – versprochen): «ihr habt versprochen». Wegen der Vorsilbe ver- hat das Partizip II kein ge-.",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «sehen»: «ich werde sehen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-09",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "verstehen → Futur, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "werden verstehen",
+        "akzeptiert": [
+          "wir werden verstehen"
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "antworten → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "antwortet",
+        "akzeptiert": [
+          "ihr antwortet"
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "raten → Perfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "habe geraten",
+        "akzeptiert": [
+          "ich habe geraten"
+        ],
+        "falsch": [
+          {
+            "antwort": "habe geratet",
+            "hinweis": "«raten» ist ein unregelmässiges Verb. Merke dir die Stammformen: raten – riet – geraten."
+          },
+          {
+            "antwort": "ich habe geratet",
+            "hinweis": "«raten» ist ein unregelmässiges Verb. Merke dir die Stammformen: raten – riet – geraten."
+          },
+          {
+            "antwort": "bin geraten",
+            "hinweis": "«raten» bildet das Perfekt mit «haben»: ich habe geraten."
+          },
+          {
+            "antwort": "ich bin geraten",
+            "hinweis": "«raten» bildet das Perfekt mit «haben»: ich habe geraten."
+          },
+          {
+            "antwort": "riet",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe geraten."
+          },
+          {
+            "antwort": "ich riet",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe geraten."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "haben → Plusquamperfekt, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "hatte gehabt",
+        "akzeptiert": [
+          "er hatte gehabt"
+        ],
+        "falsch": [
+          {
+            "antwort": "war gehabt",
+            "hinweis": "«haben» bildet das Plusquamperfekt mit «haben»: er hatte gehabt."
+          },
+          {
+            "antwort": "er war gehabt",
+            "hinweis": "«haben» bildet das Plusquamperfekt mit «haben»: er hatte gehabt."
+          },
+          {
+            "antwort": "hat gehabt",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: er hatte gehabt."
+          },
+          {
+            "antwort": "er hat gehabt",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: er hatte gehabt."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "bringen → Präteritum, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "brachtest",
+        "akzeptiert": [
+          "du brachtest"
+        ],
+        "falsch": [
+          {
+            "antwort": "bringtest",
+            "hinweis": "«bringen» ist ein unregelmässiges Verb. Merke dir die Stammformen: bringen – brachte – gebracht."
+          },
+          {
+            "antwort": "du bringtest",
+            "hinweis": "«bringen» ist ein unregelmässiges Verb. Merke dir die Stammformen: bringen – brachte – gebracht."
+          },
+          {
+            "antwort": "hast gebracht",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du brachtest."
+          },
+          {
+            "antwort": "du hast gebracht",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: du brachtest."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: Bei «antworten» kommt ein e vor die Endung, damit sie sich aussprechen lässt: «ihr antwortet».",
+      "Präteritum: «bringen» ist unregelmässig (Stammformen: bringen – brachte – gebracht): «du brachtest».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Perfekt von «raten» mit «haben» (Stammformen: raten – riet – geraten): «ich habe geraten». Plusquamperfekt von «haben» mit «haben» (Stammformen: haben – hatte – gehabt): «er hatte gehabt».",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «verstehen»: «wir werden verstehen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-10",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "verkaufen → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "verkauften",
+        "akzeptiert": [
+          "sie verkauften"
+        ],
+        "falsch": [
+          {
+            "antwort": "haben verkauft",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie verkauften."
+          },
+          {
+            "antwort": "sie haben verkauft",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie verkauften."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "fangen → Präsens, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "fangt",
+        "akzeptiert": [
+          "ihr fangt"
+        ],
+        "falsch": [
+          {
+            "antwort": "fängt",
+            "hinweis": "«fangen» ändert den Stamm nur im Singular (du fängst, er fängt). In der 2. Person Plural bleibt er wie im Infinitiv: ihr fangt."
+          },
+          {
+            "antwort": "ihr fängt",
+            "hinweis": "«fangen» ändert den Stamm nur im Singular (du fängst, er fängt). In der 2. Person Plural bleibt er wie im Infinitiv: ihr fangt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "schieben → Perfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "habe geschoben",
+        "akzeptiert": [
+          "ich habe geschoben"
+        ],
+        "falsch": [
+          {
+            "antwort": "habe geschiebt",
+            "hinweis": "«schieben» ist ein unregelmässiges Verb. Merke dir die Stammformen: schieben – schob – geschoben."
+          },
+          {
+            "antwort": "ich habe geschiebt",
+            "hinweis": "«schieben» ist ein unregelmässiges Verb. Merke dir die Stammformen: schieben – schob – geschoben."
+          },
+          {
+            "antwort": "bin geschoben",
+            "hinweis": "«schieben» bildet das Perfekt mit «haben»: ich habe geschoben."
+          },
+          {
+            "antwort": "ich bin geschoben",
+            "hinweis": "«schieben» bildet das Perfekt mit «haben»: ich habe geschoben."
+          },
+          {
+            "antwort": "schob",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe geschoben."
+          },
+          {
+            "antwort": "ich schob",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe geschoben."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "binden → Präsens, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "bindet",
+        "akzeptiert": [
+          "sie bindet"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "erkennen → Präteritum, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "erkannten",
+        "akzeptiert": [
+          "wir erkannten"
+        ],
+        "falsch": [
+          {
+            "antwort": "erkennten",
+            "hinweis": "«erkennen» ist ein unregelmässiges Verb. Merke dir die Stammformen: erkennen – erkannte – erkannt."
+          },
+          {
+            "antwort": "wir erkennten",
+            "hinweis": "«erkennen» ist ein unregelmässiges Verb. Merke dir die Stammformen: erkennen – erkannte – erkannt."
+          },
+          {
+            "antwort": "haben erkannt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir erkannten."
+          },
+          {
+            "antwort": "wir haben erkannt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: wir erkannten."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «fangen» ändert den Stamm nur im Singular (du fängst), hier bleibt er wie im Infinitiv: «ihr fangt» (Stammformen: fangen – fing – gefangen). Bei «binden» kommt ein e vor die Endung, damit sie sich aussprechen lässt: «sie bindet» (Stammformen: binden – band – gebunden).",
+      "Präteritum: «verkaufen» ist regelmässig: «sie verkauften». «erkennen» ist unregelmässig (Stammformen: erkennen – erkannte – erkannt): «wir erkannten».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «schieben» mit «haben» (Stammformen: schieben – schob – geschoben): «ich habe geschoben»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-11",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "streiten → Perfekt, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "habt gestritten",
+        "akzeptiert": [
+          "ihr habt gestritten"
+        ],
+        "falsch": [
+          {
+            "antwort": "habt gestreitet",
+            "hinweis": "«streiten» ist ein unregelmässiges Verb. Merke dir die Stammformen: streiten – stritt – gestritten."
+          },
+          {
+            "antwort": "ihr habt gestreitet",
+            "hinweis": "«streiten» ist ein unregelmässiges Verb. Merke dir die Stammformen: streiten – stritt – gestritten."
+          },
+          {
+            "antwort": "seid gestritten",
+            "hinweis": "«streiten» bildet das Perfekt mit «haben»: ihr habt gestritten."
+          },
+          {
+            "antwort": "ihr seid gestritten",
+            "hinweis": "«streiten» bildet das Perfekt mit «haben»: ihr habt gestritten."
+          },
+          {
+            "antwort": "strittet",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt gestritten."
+          },
+          {
+            "antwort": "ihr strittet",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ihr habt gestritten."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "schneiden → Präteritum, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "schnitt",
+        "akzeptiert": [
+          "ich schnitt"
+        ],
+        "falsch": [
+          {
+            "antwort": "schneidete",
+            "hinweis": "«schneiden» ist ein unregelmässiges Verb. Merke dir die Stammformen: schneiden – schnitt – geschnitten."
+          },
+          {
+            "antwort": "ich schneidete",
+            "hinweis": "«schneiden» ist ein unregelmässiges Verb. Merke dir die Stammformen: schneiden – schnitt – geschnitten."
+          },
+          {
+            "antwort": "habe geschnitten",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ich schnitt."
+          },
+          {
+            "antwort": "ich habe geschnitten",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ich schnitt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "steigen → Präteritum, 3. Person Singular: er ______",
+        "format": "text_liste",
+        "loesung": "stieg",
+        "akzeptiert": [
+          "er stieg"
+        ],
+        "falsch": [
+          {
+            "antwort": "steigte",
+            "hinweis": "«steigen» ist ein unregelmässiges Verb. Merke dir die Stammformen: steigen – stieg – gestiegen."
+          },
+          {
+            "antwort": "er steigte",
+            "hinweis": "«steigen» ist ein unregelmässiges Verb. Merke dir die Stammformen: steigen – stieg – gestiegen."
+          },
+          {
+            "antwort": "ist gestiegen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: er stieg."
+          },
+          {
+            "antwort": "er ist gestiegen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: er stieg."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "lernen → Plusquamperfekt, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "hatten gelernt",
+        "akzeptiert": [
+          "wir hatten gelernt"
+        ],
+        "falsch": [
+          {
+            "antwort": "waren gelernt",
+            "hinweis": "«lernen» bildet das Plusquamperfekt mit «haben»: wir hatten gelernt."
+          },
+          {
+            "antwort": "wir waren gelernt",
+            "hinweis": "«lernen» bildet das Plusquamperfekt mit «haben»: wir hatten gelernt."
+          },
+          {
+            "antwort": "haben gelernt",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir hatten gelernt."
+          },
+          {
+            "antwort": "wir haben gelernt",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: wir hatten gelernt."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "helfen → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "hilfst",
+        "akzeptiert": [
+          "du hilfst"
+        ],
+        "falsch": [
+          {
+            "antwort": "helfst",
+            "hinweis": "«helfen» ist ein unregelmässiges Verb. Im Präsens heisst es «du hilfst»."
+          },
+          {
+            "antwort": "du helfst",
+            "hinweis": "«helfen» ist ein unregelmässiges Verb. Im Präsens heisst es «du hilfst»."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «helfen» ist unregelmässig und ändert im Präsens den Stamm: «du hilfst» (Stammformen: helfen – half – geholfen).",
+      "Präteritum: «schneiden» ist unregelmässig (Stammformen: schneiden – schnitt – geschnitten): «ich schnitt». «steigen» ist unregelmässig (Stammformen: steigen – stieg – gestiegen): «er stieg».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Perfekt von «streiten» mit «haben» (Stammformen: streiten – stritt – gestritten): «ihr habt gestritten». Plusquamperfekt von «lernen» mit «haben»: «wir hatten gelernt»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-12",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "bleiben → Perfekt, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "sind geblieben",
+        "akzeptiert": [
+          "wir sind geblieben"
+        ],
+        "falsch": [
+          {
+            "antwort": "sind gebleibt",
+            "hinweis": "«bleiben» ist ein unregelmässiges Verb. Merke dir die Stammformen: bleiben – blieb – geblieben."
+          },
+          {
+            "antwort": "wir sind gebleibt",
+            "hinweis": "«bleiben» ist ein unregelmässiges Verb. Merke dir die Stammformen: bleiben – blieb – geblieben."
+          },
+          {
+            "antwort": "haben geblieben",
+            "hinweis": "«bleiben» bildet das Perfekt mit «sein»: wir sind geblieben."
+          },
+          {
+            "antwort": "wir haben geblieben",
+            "hinweis": "«bleiben» bildet das Perfekt mit «sein»: wir sind geblieben."
+          },
+          {
+            "antwort": "blieben",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: wir sind geblieben."
+          },
+          {
+            "antwort": "wir blieben",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: wir sind geblieben."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "braten → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "brätst",
+        "akzeptiert": [
+          "du brätst"
+        ],
+        "falsch": [
+          {
+            "antwort": "bratest",
+            "hinweis": "«braten» ist ein unregelmässiges Verb. Im Präsens heisst es «du brätst»."
+          },
+          {
+            "antwort": "du bratest",
+            "hinweis": "«braten» ist ein unregelmässiges Verb. Im Präsens heisst es «du brätst»."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "nennen → Präteritum, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "nannte",
+        "akzeptiert": [
+          "sie nannte"
+        ],
+        "falsch": [
+          {
+            "antwort": "nennte",
+            "hinweis": "«nennen» ist ein unregelmässiges Verb. Merke dir die Stammformen: nennen – nannte – genannt."
+          },
+          {
+            "antwort": "sie nennte",
+            "hinweis": "«nennen» ist ein unregelmässiges Verb. Merke dir die Stammformen: nennen – nannte – genannt."
+          },
+          {
+            "antwort": "hat genannt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie nannte."
+          },
+          {
+            "antwort": "sie hat genannt",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie nannte."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "schlafen → Futur, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "werdet schlafen",
+        "akzeptiert": [
+          "ihr werdet schlafen"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "öffnen → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "öffneten",
+        "akzeptiert": [
+          "sie öffneten"
+        ],
+        "falsch": [
+          {
+            "antwort": "haben geöffnet",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie öffneten."
+          },
+          {
+            "antwort": "sie haben geöffnet",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie öffneten."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «braten» ist unregelmässig und ändert im Präsens den Stamm: «du brätst» (Stammformen: braten – briet – gebraten).",
+      "Präteritum: «nennen» ist unregelmässig (Stammformen: nennen – nannte – genannt): «sie nannte». «öffnen» ist regelmässig: «sie öffneten».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «bleiben» mit «sein» (Stammformen: bleiben – blieb – geblieben): «wir sind geblieben».",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «schlafen»: «ihr werdet schlafen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-13",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "bauen → Perfekt, 1. Person Singular: ich ______",
+        "format": "text_liste",
+        "loesung": "habe gebaut",
+        "akzeptiert": [
+          "ich habe gebaut"
+        ],
+        "falsch": [
+          {
+            "antwort": "bin gebaut",
+            "hinweis": "«bauen» bildet das Perfekt mit «haben»: ich habe gebaut."
+          },
+          {
+            "antwort": "ich bin gebaut",
+            "hinweis": "«bauen» bildet das Perfekt mit «haben»: ich habe gebaut."
+          },
+          {
+            "antwort": "baute",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe gebaut."
+          },
+          {
+            "antwort": "ich baute",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: ich habe gebaut."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "verlieren → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "verloren",
+        "akzeptiert": [
+          "sie verloren"
+        ],
+        "falsch": [
+          {
+            "antwort": "verlierten",
+            "hinweis": "«verlieren» ist ein unregelmässiges Verb. Merke dir die Stammformen: verlieren – verlor – verloren."
+          },
+          {
+            "antwort": "sie verlierten",
+            "hinweis": "«verlieren» ist ein unregelmässiges Verb. Merke dir die Stammformen: verlieren – verlor – verloren."
+          },
+          {
+            "antwort": "haben verloren",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie verloren."
+          },
+          {
+            "antwort": "sie haben verloren",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie verloren."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "nehmen → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "nimmst",
+        "akzeptiert": [
+          "du nimmst"
+        ],
+        "falsch": [
+          {
+            "antwort": "nehmst",
+            "hinweis": "«nehmen» ist ein unregelmässiges Verb. Im Präsens heisst es «du nimmst»."
+          },
+          {
+            "antwort": "du nehmst",
+            "hinweis": "«nehmen» ist ein unregelmässiges Verb. Im Präsens heisst es «du nimmst»."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "singen → Futur, 3. Person Singular: es ______",
+        "format": "text_liste",
+        "loesung": "wird singen",
+        "akzeptiert": [
+          "es wird singen"
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "fliehen → Plusquamperfekt, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "wart geflohen",
+        "akzeptiert": [
+          "ihr wart geflohen"
+        ],
+        "falsch": [
+          {
+            "antwort": "wart geflieht",
+            "hinweis": "«fliehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: fliehen – floh – geflohen."
+          },
+          {
+            "antwort": "ihr wart geflieht",
+            "hinweis": "«fliehen» ist ein unregelmässiges Verb. Merke dir die Stammformen: fliehen – floh – geflohen."
+          },
+          {
+            "antwort": "hattet geflohen",
+            "hinweis": "«fliehen» bildet das Plusquamperfekt mit «sein»: ihr wart geflohen."
+          },
+          {
+            "antwort": "ihr hattet geflohen",
+            "hinweis": "«fliehen» bildet das Plusquamperfekt mit «sein»: ihr wart geflohen."
+          },
+          {
+            "antwort": "seid geflohen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ihr wart geflohen."
+          },
+          {
+            "antwort": "ihr seid geflohen",
+            "hinweis": "Das ist das Perfekt. Im Plusquamperfekt steht das Hilfsverb im Präteritum: ihr wart geflohen."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: «nehmen» ist unregelmässig und ändert im Präsens den Stamm: «du nimmst» (Stammformen: nehmen – nahm – genommen).",
+      "Präteritum: «verlieren» ist unregelmässig (Stammformen: verlieren – verlor – verloren): «sie verloren».",
+      "Perfekt: Hilfsverb im Präsens (hat, ist) und Partizip II. Plusquamperfekt: Hilfsverb im Präteritum (hatte, war) und Partizip II. Perfekt von «bauen» mit «haben»: «ich habe gebaut». Plusquamperfekt von «fliehen» mit «sein» (Stammformen: fliehen – floh – geflohen): «ihr wart geflohen».",
+      "Das Futur besteht aus dem Präsens von «werden» und dem Infinitiv. Futur von «singen»: «es wird singen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-02-14",
+    "fach": "deutsch",
+    "thema": "D2",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde die verlangten Verbformen und schreibe sie fehlerfrei. Bei zusammengesetzten Zeitformen gehören alle Verbteile in die Lücke.\n\nBeispiel: kochen → Perfekt, 2. Person Singular: du ______ → **hast gekocht**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "tun → Präteritum, 3. Person Plural: sie ______",
+        "format": "text_liste",
+        "loesung": "taten",
+        "akzeptiert": [
+          "sie taten"
+        ],
+        "falsch": [
+          {
+            "antwort": "tuten",
+            "hinweis": "«tun» ist ein unregelmässiges Verb. Merke dir die Stammformen: tun – tat – getan."
+          },
+          {
+            "antwort": "sie tuten",
+            "hinweis": "«tun» ist ein unregelmässiges Verb. Merke dir die Stammformen: tun – tat – getan."
+          },
+          {
+            "antwort": "haben getan",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie taten."
+          },
+          {
+            "antwort": "sie haben getan",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: sie taten."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "beginnen → Präteritum, 2. Person Plural: ihr ______",
+        "format": "text_liste",
+        "loesung": "begannt",
+        "akzeptiert": [
+          "ihr begannt"
+        ],
+        "falsch": [
+          {
+            "antwort": "beginntet",
+            "hinweis": "«beginnen» ist ein unregelmässiges Verb. Merke dir die Stammformen: beginnen – begann – begonnen."
+          },
+          {
+            "antwort": "ihr beginntet",
+            "hinweis": "«beginnen» ist ein unregelmässiges Verb. Merke dir die Stammformen: beginnen – begann – begonnen."
+          },
+          {
+            "antwort": "habt begonnen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ihr begannt."
+          },
+          {
+            "antwort": "ihr habt begonnen",
+            "hinweis": "Das ist das Perfekt. Das Präteritum besteht aus einem einzigen Wort: ihr begannt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "warten → Präsens, 3. Person Singular: sie ______",
+        "format": "text_liste",
+        "loesung": "wartet",
+        "akzeptiert": [
+          "sie wartet"
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "verbringen → Perfekt, 1. Person Plural: wir ______",
+        "format": "text_liste",
+        "loesung": "haben verbracht",
+        "akzeptiert": [
+          "wir haben verbracht"
+        ],
+        "falsch": [
+          {
+            "antwort": "haben verbringt",
+            "hinweis": "«verbringen» ist ein unregelmässiges Verb. Merke dir die Stammformen: verbringen – verbrachte – verbracht."
+          },
+          {
+            "antwort": "wir haben verbringt",
+            "hinweis": "«verbringen» ist ein unregelmässiges Verb. Merke dir die Stammformen: verbringen – verbrachte – verbracht."
+          },
+          {
+            "antwort": "sind verbracht",
+            "hinweis": "«verbringen» bildet das Perfekt mit «haben»: wir haben verbracht."
+          },
+          {
+            "antwort": "wir sind verbracht",
+            "hinweis": "«verbringen» bildet das Perfekt mit «haben»: wir haben verbracht."
+          },
+          {
+            "antwort": "verbrachten",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: wir haben verbracht."
+          },
+          {
+            "antwort": "wir verbrachten",
+            "hinweis": "Das ist das Präteritum. Das Perfekt besteht aus «haben» oder «sein» im Präsens und dem Partizip II: wir haben verbracht."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "vergleichen → Präsens, 2. Person Singular: du ______",
+        "format": "text_liste",
+        "loesung": "vergleichst",
+        "akzeptiert": [
+          "du vergleichst"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Präsens: Bei «warten» kommt ein e vor die Endung, damit sie sich aussprechen lässt: «sie wartet». «vergleichen» wird im Präsens wie ein regelmässiges Verb gebeugt: «du vergleichst» (Stammformen: vergleichen – verglich – verglichen).",
+      "Präteritum: «tun» ist unregelmässig (Stammformen: tun – tat – getan): «sie taten». «beginnen» ist unregelmässig (Stammformen: beginnen – begann – begonnen): «ihr begannt».",
+      "Das Perfekt besteht aus dem Präsens von «haben» oder «sein» und dem Partizip II. Perfekt von «verbringen» mit «haben» (Stammformen: verbringen – verbrachte – verbracht): «wir haben verbracht». Wegen der Vorsilbe ver- hat das Partizip II kein ge-."
+    ],
+    "geprueft": false
+  }
+]

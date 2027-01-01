@@ -1,0 +1,601 @@
+[
+  {
+    "id": "dz-01-01",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• NACH DER PROBE **HOLTE** MIRA IHREN BRUDER AB.\n• DAS **RASCHELN** IM LAUB VERRIET DEN IGEL.\n• **GESTERN** REGNETE ES BIS ZUM ABEND.\n• DER **VERLORENE** SCHLÜSSEL LAG UNTER DER BANK.\n• **NIEMAND** WUSSTE DIE ANTWORT.\n• DIE KINDER HABEN DEN GANZEN KUCHEN **GEGESSEN**.\n• DIE LUFT IM KELLER WAR FEUCHT UND **MODRIG**.\n• DER BUS HIELT ERST AN DER **GRENZE**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "HOLTE",
+          "RASCHELN",
+          "GESTERN",
+          "VERLORENE",
+          "NIEMAND",
+          "GEGESSEN",
+          "MODRIG",
+          "GRENZE"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Verb",
+          "Nomen",
+          "nichts davon",
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "Nomen"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "HOLTE ist ein Verb (sie holt ab, sie holte ab), das AB am Satzende gehört dazu: abholen. GEGESSEN bildet mit HABEN eine Verbform (sie haben gegessen, sie assen). VERLORENE sieht aus wie eine Verbform, steht hier aber zwischen Begleiter und Nomen (der verlorene Schlüssel): Adjektiv. MODRIG ist ebenfalls ein Adjektiv (die modrige Luft).",
+      "RASCHELN hat den Begleiter «das» und ist hier ein Nomen, auch wenn es von einem Verb kommt. GRENZE ist «die Grenze». GESTERN lässt sich nicht verändern (Partikel), NIEMAND ist ein Pronomen: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-02",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• DER HUND **GEHORCHT** NUR DER BÄUERIN.\n• LINA FAND IM ESTRICH ETWAS **MERKWÜRDIGES**.\n• **TROTZDEM** GING DIE KLASSE AUF DIE WANDERUNG.\n• DIE **GLÄNZENDEN** MÜNZEN LAGEN IN EINER SCHACHTEL.\n• WIR WARTETEN LANGE AUF DAS **ESSEN**.\n• MEIN ONKEL HAT **SEIN** VELO SELBER REPARIERT.\n• DAS WASSER IM BERGSEE WAR **EISIG**.\n• DIE GEMEINDE HAT DEN DORFPLATZ NEU **BEPFLANZT**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "GEHORCHT",
+          "MERKWÜRDIGES",
+          "TROTZDEM",
+          "GLÄNZENDEN",
+          "ESSEN",
+          "SEIN",
+          "EISIG",
+          "BEPFLANZT"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Verb",
+          "Nomen",
+          "nichts davon",
+          "Adjektiv",
+          "Nomen",
+          "nichts davon",
+          "Adjektiv",
+          "Verb"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "GEHORCHT beginnt mit GE-, ist aber die Gegenwartsform von «gehorchen» (er gehorcht, er gehorchte): Verb. BEPFLANZT bildet mit HAT eine Verbform (sie hat bepflanzt, sie bepflanzte). SEIN ist hier nicht das Verb, sondern ein Pronomen: Es begleitet VELO (sein Velo, mein Velo).",
+      "Nach «etwas» wird ein Adjektiv zum Nomen, du schreibst es gross: MERKWÜRDIGES ist hier ein Nomen (etwas Merkwürdiges). Auch ESSEN ist hier ein Nomen, davor steht der Begleiter «das».",
+      "GLÄNZENDEN (die glänzenden Münzen) und EISIG (das eisige Wasser) sind Adjektive. TROTZDEM lässt sich nicht verändern (Partikel) und ist wie das Pronomen SEIN «nichts davon»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-03",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• BEIM **KLETTERN** TRÄGT JONAS IMMER EINEN HELM.\n• **MORGEN** FAHREN WIR MIT DEM ZUG NACH LUGANO.\n• DIE LEHRERIN **TEILTE** DIE HEFTE **AUS**.\n• HINTER DEM HAUS STEHT EIN **ALTER** NUSSBAUM.\n• **WÄHREND** DER PAUSE SPIELEN WIR FUSSBALL.\n• DIE STRASSE WURDE NACH DEM ERDRUTSCH **GESPERRT**.\n• SIE SPRACH SO **LEISE**, DASS WIR SIE KAUM VERSTANDEN.\n• **DIESER** FILM HAT MIR NICHT GEFALLEN.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "KLETTERN",
+          "MORGEN",
+          "TEILTE … AUS",
+          "ALTER",
+          "WÄHREND",
+          "GESPERRT",
+          "LEISE",
+          "DIESER"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Nomen",
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "TEILTE … AUS gehört zusammen, der Infinitiv heisst «austeilen» (sie teilt aus, sie teilte aus): Verb. GESPERRT bildet mit WURDE eine Verbform (sie wird gesperrt, man sperrte sie). KLETTERN ist hier ein Nomen: In BEIM steckt der Begleiter (bei dem Klettern).",
+      "ALTER steht zwischen Begleiter und Nomen (ein alter Nussbaum), LEISE lässt sich steigern und vor ein Nomen stellen (leiser, eine leise Stimme): Adjektive.",
+      "MORGEN bedeutet hier «am nächsten Tag» und hat keinen Begleiter, WÄHREND lässt sich nicht verändern: Partikeln. DIESER ist ein Pronomen. Alle drei sind «nichts davon»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-04",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• **VIELLEICHT** SCHNEIT ES IN DER NACHT.\n• DAS **BLAU** DES HIMMELS SPIEGELTE SICH IM SEE.\n• DER FUCHS IST DURCH DAS LOCH IM ZAUN **ENTWISCHT**.\n• AUF DEM TISCH STAND EIN KRUG MIT **FRISCHEM** SIRUP.\n• KANNST DU **MIR** DEN LEIM REICHEN?\n• ZUM **GLÜCK** HATTE ER EINE TASCHENLAMPE DABEI.\n• NORA **VERGASS** IHRE TURNSCHUHE IN DER GARDEROBE.\n• DER LÄRM DER BAUSTELLE WAR **UNERTRÄGLICH**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "VIELLEICHT",
+          "BLAU",
+          "ENTWISCHT",
+          "FRISCHEM",
+          "MIR",
+          "GLÜCK",
+          "VERGASS",
+          "UNERTRÄGLICH"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "nichts davon",
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Nomen",
+          "Verb",
+          "Adjektiv"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "ENTWISCHT bildet mit IST eine Verbform (er entwischt, er entwischte, er ist entwischt), VERGASS ist die Vergangenheitsform von «vergessen»: Verben. FRISCHEM (der frische Sirup) und UNERTRÄGLICH (der unerträgliche Lärm) passen zwischen Begleiter und Nomen: Adjektive.",
+      "BLAU ist sonst ein Adjektiv. Hier steht der Begleiter «das» davor, und es folgt kein Nomen, zu dem es gehört (das Blau des Himmels): Nomen. Auch GLÜCK ist ein Nomen: In ZUM steckt der Begleiter (zu dem Glück).",
+      "VIELLEICHT ist eine Partikel, MIR ein Pronomen: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-05",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• DIE **REISE** NACH GENF DAUERTE DREI STUNDEN.\n• DIE FEUERWEHR **RÜCKTE** KURZ NACH MITTERNACHT AUS.\n• DAS **GEFRORENE** WASSER SPRENGTE DIE FLASCHE.\n• FÜR DEN AUSFLUG BRAUCHT **MAN** GUTE SCHUHE.\n• ELIF HAT IHRE GROSSMUTTER ZUM GEBURTSTAG **ÜBERRASCHT**.\n• SEIN LAUTES **GÄHNEN** WAR BIS IN DEN GANG ZU HÖREN.\n• **OBWOHL** ES STÜRMTE, LIEFEN SIE WEITER.\n• DER WEG ZUR HÜTTE FÜHRT DURCH EINE **SCHLUCHT**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "REISE",
+          "RÜCKTE",
+          "GEFRORENE",
+          "MAN",
+          "ÜBERRASCHT",
+          "GÄHNEN",
+          "OBWOHL",
+          "SCHLUCHT"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "Nomen",
+          "nichts davon",
+          "Nomen"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "RÜCKTE ist ein Verb, das AUS am Satzende gehört dazu (sie rückt aus, sie rückte aus). ÜBERRASCHT bildet mit HAT eine Verbform (sie überraschte). GEFRORENE kommt zwar vom Verb «gefrieren», steht hier aber zwischen Begleiter und Nomen (das gefrorene Wasser): Adjektiv.",
+      "GÄHNEN hat einen Begleiter (sein lautes Gähnen) und ist hier ein Nomen, auch wenn es von einem Verb kommt. REISE (die Reise) und SCHLUCHT (eine Schlucht) sind ebenfalls Nomen.",
+      "OBWOHL ist eine Partikel, MAN ein Pronomen: nichts davon. Verwechsle MAN nicht mit dem Nomen «Mann»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-06",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• **DORT** DRÜBEN WOHNT MEINE TANTE.\n• PLÖTZLICH **FLOGEN** DIE TAUBEN AUF.\n• AUF DEM PULT LAG EIN **ZERKNITTERTER** ZETTEL.\n• DAS TRAM HATTE ZEHN MINUTEN **VERSPÄTUNG**.\n• DIE SCHÜLER HÖRTEN **EINANDER** AUFMERKSAM ZU.\n• NACH DEM GEWITTER WAR DER SEE **RUHIGER** ALS ZUVOR.\n• AN DER FENSTERSCHEIBE KRABBELTEN ZWEI **FLIEGEN**.\n• **WESHALB** KOMMST DU SO SPÄT?",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "DORT",
+          "FLOGEN",
+          "ZERKNITTERTER",
+          "VERSPÄTUNG",
+          "EINANDER",
+          "RUHIGER",
+          "FLIEGEN",
+          "WESHALB"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "Nomen",
+          "nichts davon",
+          "Adjektiv",
+          "Nomen",
+          "nichts davon"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "FLOGEN ist die Vergangenheitsform von «fliegen», AUF gehört dazu (sie fliegen auf, sie flogen auf): Verb. FLIEGEN ist hier dagegen ein Nomen: Gemeint sind die Tiere (die Fliegen, zwei Fliegen). Auch VERSPÄTUNG ist ein Nomen (die Verspätung).",
+      "ZERKNITTERTER steht zwischen Begleiter und Nomen (ein zerknitterter Zettel), RUHIGER ist die Steigerungsform von «ruhig» (der ruhige See): Adjektive.",
+      "DORT und WESHALB lassen sich nicht verändern (Partikeln), EINANDER ist ein Pronomen: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-07",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• DER **HEULENDE** WIND RÜTTELTE AN DEN FENSTERLÄDEN.\n• AUF EINMAL WAR DIE KATZE **WEG**.\n• SARA **BEHAUPTET**, SIE HABE EINEN LUCHS GESEHEN.\n• DAS **KNARREN** DER TREPPE WECKTE DAS BABY.\n• **JEMAND** HAT DAS LICHT BRENNEN LASSEN.\n• ER HAT DEN BRIEF NOCH NICHT **ABGESCHICKT**.\n• DIE LETZTE AUFGABE WAR ZIEMLICH **SCHWIERIG**.\n• WIR MÜSSEN UNS **BEEILEN**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "HEULENDE",
+          "WEG",
+          "BEHAUPTET",
+          "KNARREN",
+          "JEMAND",
+          "ABGESCHICKT",
+          "SCHWIERIG",
+          "BEEILEN"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "Nomen",
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "Verb"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "BEHAUPTET ist die Gegenwartsform von «behaupten» (sie behauptete). ABGESCHICKT bildet mit HAT eine Verbform (er schickt ab, er schickte ab). BEEILEN ist die Grundform, die zu MÜSSEN gehört (wir beeilen uns, wir beeilten uns). Alle drei sind Verben.",
+      "KNARREN sieht gleich aus wie die Grundform eines Verbs, hat hier aber den Begleiter «das»: Nomen. HEULENDE kommt vom Verb «heulen», steht aber zwischen Begleiter und Nomen (der heulende Wind): Adjektiv. SCHWIERIG ist ebenfalls ein Adjektiv (die schwierige Aufgabe).",
+      "WEG bedeutet hier «fort» und ist eine Partikel. Das Nomen «der Weg» passt nicht in den Satz. JEMAND ist ein Pronomen. Beide sind «nichts davon»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-08",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• **WELCHES** BUCH LIEST DU GERADE?\n• IM **DUNKELN** STOLPERTE SIE ÜBER EINE WURZEL.\n• PAUL **KENNT** JEDE ABKÜRZUNG IM QUARTIER.\n• DIE POLIZEI FAND DAS **GESTOHLENE** TROTTINETT IM GEBÜSCH.\n• DAS PAKET IST **BEREITS** ANGEKOMMEN.\n• MEINE SCHWESTER **WÜRDE** AM LIEBSTEN JEDEN TAG REITEN.\n• DIE TOMATEN SIND NOCH NICHT **REIF**.\n• DAS FEUER WURDE RASCH **GELÖSCHT**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "WELCHES",
+          "DUNKELN",
+          "KENNT",
+          "GESTOHLENE",
+          "BEREITS",
+          "WÜRDE",
+          "REIF",
+          "GELÖSCHT"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "nichts davon",
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "Verb"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "KENNT ist ein Verb (er kannte). WÜRDE ist hier eine Form von «werden» (sie würde reiten) und nicht das Nomen «die Würde»: Es steht kein Begleiter davor. GELÖSCHT bildet mit WURDE eine Verbform (es wird gelöscht, man löschte es).",
+      "GESTOHLENE kommt vom Verb «stehlen», steht hier aber zwischen Begleiter und Nomen (das gestohlene Trottinett): Adjektiv. REIF ist ein Adjektiv (die reifen Tomaten). DUNKELN ist hier ein Nomen: In IM steckt der Begleiter (in dem Dunkeln), und es folgt kein Nomen, zu dem es gehört.",
+      "WELCHES ist ein Pronomen, BEREITS eine Partikel: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-09",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• **MANCHE** PILZE SIND GIFTIG.\n• BEIM **AUFRÄUMEN** FAND MIA EIN ALTES TAGEBUCH.\n• IM FRÜHLING **ROCH** DER WALD NACH BÄRLAUCH.\n• DAS **SCHLAFENDE** KIND HIELT SEINEN TEDDY FEST.\n• **DRINNEN** WAR ES WARM UND GEMÜTLICH.\n• ER VERSPRACH, PÜNKTLICH **ZURÜCKZUKOMMEN**.\n• DIE ALTE HOLZBRÜCKE IST DAS **WAHRZEICHEN** DER STADT.\n• DIE SUPPE SCHMECKTE **SALZIG**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "MANCHE",
+          "AUFRÄUMEN",
+          "ROCH",
+          "SCHLAFENDE",
+          "DRINNEN",
+          "ZURÜCKZUKOMMEN",
+          "WAHRZEICHEN",
+          "SALZIG"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "nichts davon",
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Verb",
+          "Nomen",
+          "Adjektiv"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "ROCH ist die Vergangenheitsform von «riechen»: Verb. In ZURÜCKZUKOMMEN steckt die Grundform «zurückkommen» mit «zu» in der Mitte (er kommt zurück, er kam zurück): Verb. AUFRÄUMEN ist hier dagegen ein Nomen: In BEIM steckt der Begleiter (bei dem Aufräumen).",
+      "SCHLAFENDE kommt vom Verb «schlafen», steht aber zwischen Begleiter und Nomen (das schlafende Kind): Adjektiv. SALZIG ist ein Adjektiv (die salzige Suppe). WAHRZEICHEN hat den Begleiter «das»: Nomen.",
+      "MANCHE ist ein Pronomen, DRINNEN eine Partikel: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-10",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• **LEIDER** FÄLLT DAS KONZERT AUS.\n• EIN SELTSAMER **LAUT** DRANG AUS DEM SCHUPPEN.\n• DER KOCH **WÜRZT** DIE SAUCE MIT PFEFFER.\n• DAS IST DIE **SPANNENDSTE** GESCHICHTE DES BUCHES.\n• ICH HABE **NICHTS** GEHÖRT.\n• DAS FRÖHLICHE **LACHEN** DER NACHBARN SCHALLTE DURCH DAS TREPPENHAUS.\n• SEINE STIMME KLANG **HEISER**.\n• DIE MANNSCHAFT HAT SICH GUT **VORBEREITET**.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "LEIDER",
+          "LAUT",
+          "WÜRZT",
+          "SPANNENDSTE",
+          "NICHTS",
+          "LACHEN",
+          "HEISER",
+          "VORBEREITET"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "nichts davon",
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon",
+          "Nomen",
+          "Adjektiv",
+          "Verb"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "WÜRZT ist ein Verb (er würzte). VORBEREITET bildet mit HAT eine Verbform (sie bereitet sich vor, sie bereitete sich vor). LACHEN hat einen Begleiter (das fröhliche Lachen) und ist hier ein Nomen. LAUT ist oft ein Adjektiv, hier aber ein Nomen: Davor stehen ein Begleiter und ein Adjektiv (ein seltsamer Laut).",
+      "SPANNENDSTE steht zwischen Begleiter und Nomen und ist die höchste Steigerungsform von «spannend»: Adjektiv. HEISER ist ein Adjektiv (die heisere Stimme).",
+      "LEIDER ist eine Partikel, NICHTS ein Pronomen: nichts davon."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-11",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• WIR **WAGEN** DEN SPRUNG VOM DREIMETERBRETT.\n• **SOFORT** RANNTEN ALLE ZUM AUSGANG.\n• DER **GEFLICKTE** REIFEN HIELT BIS NACH HAUSE.\n• DER **REGEN** PRASSELTE AUF DAS BLECHDACH.\n• AN DIESEM TAG GESCHAH NICHTS **BESONDERES**.\n• DER GÄRTNER HAT DIE HECKE **GESCHNITTEN**.\n• **WEGEN** DES NEBELS BLIEB DAS FLUGZEUG AM BODEN.\n• SIE TRUG EIN KLEID AUS **FEINEM** STOFF.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "WAGEN",
+          "SOFORT",
+          "GEFLICKTE",
+          "REGEN",
+          "BESONDERES",
+          "GESCHNITTEN",
+          "WEGEN",
+          "FEINEM"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Verb",
+          "nichts davon",
+          "Adjektiv",
+          "Nomen",
+          "Nomen",
+          "Verb",
+          "nichts davon",
+          "Adjektiv"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "WAGEN ist hier ein Verb: Du kannst die Zeitform ändern (wir wagten den Sprung). Das Nomen «der Wagen» passt nicht in den Satz. GESCHNITTEN bildet mit HAT eine Verbform (er schneidet, er schnitt). REGEN hat den Begleiter «der» und ist hier ein Nomen.",
+      "GEFLICKTE kommt vom Verb «flicken», steht aber zwischen Begleiter und Nomen (der geflickte Reifen): Adjektiv. FEINEM ist ein Adjektiv (der feine Stoff). Nach «nichts» wird ein Adjektiv zum Nomen, du schreibst es gross: BESONDERES ist hier ein Nomen (nichts Besonderes).",
+      "SOFORT und WEGEN lassen sich nicht verändern. Sie sind Partikeln, also «nichts davon»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-01-12",
+    "fach": "deutsch",
+    "thema": "D1",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Kreuze an, ob es sich bei den fett gedruckten Wörtern um Nomen, Verben oder Adjektive handelt. Falls sie zu keiner dieser Wortarten gehören, setzt du das Kreuz bei «nichts davon».\n\n• **ANFANG** MAI BLÜHEN DIE APFELBÄUME.\n• **DESHALB** KAM SIE ZU SPÄT ZUM UNTERRICHT.\n• DIE GÄSTE **TRAFEN** KURZ VOR SECHS UHR **EIN**.\n• DIE **GEBRATENEN** KARTOFFELN DUFTETEN KÖSTLICH.\n• DAS **SUMMEN** DER BIENEN ERFÜLLTE DEN GARTEN.\n• MÖCHTEST DU **ETWAS** TRINKEN?\n• DAS MUSEUM WIRD NÄCHSTE WOCHE **ERÖFFNET**.\n• ZUM **ABSCHIED** SCHENKTE SIE UNS EINE ZEICHNUNG.",
+    "items": [
+      {
+        "id": "a",
+        "format": "zuordnung",
+        "elemente": [
+          "ANFANG",
+          "DESHALB",
+          "TRAFEN … EIN",
+          "GEBRATENEN",
+          "SUMMEN",
+          "ETWAS",
+          "ERÖFFNET",
+          "ABSCHIED"
+        ],
+        "kategorien": [
+          "Nomen",
+          "Verb",
+          "Adjektiv",
+          "nichts davon"
+        ],
+        "loesung": [
+          "Nomen",
+          "nichts davon",
+          "Verb",
+          "Adjektiv",
+          "Nomen",
+          "nichts davon",
+          "Verb",
+          "Nomen"
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Die Sätze stehen in Grossbuchstaben, die Grossschreibung hilft dir also nicht. Mache die Proben: Ein Verb lässt sich in eine andere Zeitform setzen, ein Nomen hat einen Begleiter, ein Adjektiv passt zwischen Begleiter und Nomen oder lässt sich steigern.",
+      "TRAFEN … EIN gehört zusammen, der Infinitiv heisst «eintreffen» (sie treffen ein, sie trafen ein): Verb. ERÖFFNET bildet mit WIRD eine Verbform (es wird eröffnet, man eröffnete es). GEBRATENEN kommt vom Verb «braten», steht aber zwischen Begleiter und Nomen (die gebratenen Kartoffeln): Adjektiv.",
+      "ANFANG steht hier ohne Begleiter, kann aber einen erhalten (der Anfang): Nomen. SUMMEN hat den Begleiter «das», und vor ABSCHIED steckt er in ZUM (zu dem Abschied): Nomen.",
+      "DESHALB ist eine Partikel, ETWAS ein Pronomen: nichts davon."
+    ],
+    "geprueft": false
+  }
+]

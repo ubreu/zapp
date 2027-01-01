@@ -74,6 +74,38 @@ describe("planeTag", () => {
     expect(plane(pool).plan).toEqual(["p-2", "p-3"]);
   });
 
+  test("Originale kommen vor den Varianten, auch wenn eine Variante leichter ist", () => {
+    const variante = (id: string, teil: Partial<Aufgabe> = {}) =>
+      mathe(id, "M4", { quelle: { art: "variante", jahr: 2011, nummer: "4" }, ...teil });
+    const pool = [
+      variante("m-2011-04-v1", { schwierigkeit: 1 }),
+      mathe("m-2011-04", "M4", { schwierigkeit: 3 }),
+    ];
+    expect(plane(pool).plan[0]).toBe("m-2011-04");
+  });
+
+  test("alle ersten Varianten kommen vor den zweiten", () => {
+    const variante = (id: string, thema: string) =>
+      mathe(id, thema, { quelle: { art: "variante", jahr: 2011, nummer: "4" } });
+    const pool = [
+      variante("m-2011-04-v2", "M4"),
+      variante("m-2011-04-v1", "M4"),
+      variante("m-2012-08-v2", "M5"),
+      variante("m-2012-08-v1", "M5"),
+    ];
+    const geuebt = fortschritt({ aufgaben: { "m-2011-04-v1": stand(2, "2027-01-20") } });
+    expect(plane(pool, geuebt).plan[0]).toBe("m-2012-08-v1");
+  });
+
+  test("Deutsch-Sets aus dem Zusatzpool kommen nach den Sets aus den Prüfungen", () => {
+    const pool = [
+      deutsch("dz-06-01", "D6", { quelle: { art: "generiert" }, schwierigkeit: 1 }),
+      deutsch("d-2012-07", "D6", { schwierigkeit: 2 }),
+      deutsch("d-2013-10", "D5", { schwierigkeit: 3 }),
+    ];
+    expect([...plane(pool).plan].sort()).toEqual(["d-2012-07", "d-2013-10"]);
+  });
+
   test("bei gleicher Schwierigkeit kommt zuerst das Thema, das am wenigsten geübt wurde", () => {
     const pool = [mathe("p-1", "M4"), mathe("p-2", "M4"), mathe("p-3", "M5")];
     const geuebt = fortschritt({ aufgaben: { "p-1": stand(2, "2027-01-20") } });

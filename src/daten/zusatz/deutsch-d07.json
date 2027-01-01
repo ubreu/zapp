@@ -1,0 +1,1785 @@
+[
+  {
+    "id": "dz-07-01",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde je zwei zusammengesetzte Adjektive, indem du ein Nomen voranstellst.\n\n**Beispiel:** rot – **feuerrot**, **blutrot**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "klar (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "glasklar",
+        "akzeptiert": ["sonnenklar", "kristallklar", "sternenklar", "sternklar", "glockenklar", "wasserklar", "quellklar"],
+        "toleriert": ["spiegelklar"],
+        "falsch": [
+          { "antwort": "lupenklar", "hinweis": "Dieses Wort steht nicht im Duden. Es heisst «lupenrein»." },
+          { "antwort": "unklar", "hinweis": "«un-» ist eine Vorsilbe, kein Nomen." },
+          { "antwort": "superklar", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." },
+          { "antwort": "megaklar", "hinweis": "«mega-» ist kein Nomen. Stelle ein Nomen voran." },
+          {
+            "antwort": "blitzklar",
+            "hinweis": "Dieses Wort steht nicht im Duden. Blitz passt zu «schnell» oder «blank», nicht zu «klar»."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "klar"
+      },
+      {
+        "id": "b",
+        "frage": "klar (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "sonnenklar",
+        "akzeptiert": ["glasklar", "kristallklar", "sternenklar", "sternklar", "glockenklar", "wasserklar", "quellklar"],
+        "toleriert": ["spiegelklar"],
+        "falsch": [
+          { "antwort": "lupenklar", "hinweis": "Dieses Wort steht nicht im Duden. Es heisst «lupenrein»." },
+          { "antwort": "unklar", "hinweis": "«un-» ist eine Vorsilbe, kein Nomen." },
+          { "antwort": "superklar", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." },
+          { "antwort": "megaklar", "hinweis": "«mega-» ist kein Nomen. Stelle ein Nomen voran." },
+          {
+            "antwort": "blitzklar",
+            "hinweis": "Dieses Wort steht nicht im Duden. Blitz passt zu «schnell» oder «blank», nicht zu «klar»."
+          }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "klar"
+      },
+      {
+        "id": "c",
+        "frage": "glatt (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "spiegelglatt",
+        "akzeptiert": ["aalglatt", "eisglatt", "schneeglatt", "regenglatt"],
+        "toleriert": ["seidenglatt"],
+        "falsch": [
+          {
+            "antwort": "sauglatt",
+            "hinweis": "«sauglatt» ist Mundart und heisst «sehr lustig». Mit «glatt» im Sinn von «rutschig» hat es nichts zu tun."
+          },
+          {
+            "antwort": "Glatteis",
+            "hinweis": "«Glatteis» ist ein Nomen. Gesucht ist ein Adjektiv, das auf «glatt» endet."
+          },
+          { "antwort": "superglatt", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." },
+          { "antwort": "megaglatt", "hinweis": "«mega-» ist kein Nomen. Stelle ein Nomen voran." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "glatt"
+      },
+      {
+        "id": "d",
+        "frage": "glatt (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "aalglatt",
+        "akzeptiert": ["spiegelglatt", "eisglatt", "schneeglatt", "regenglatt"],
+        "toleriert": ["seidenglatt"],
+        "falsch": [
+          {
+            "antwort": "sauglatt",
+            "hinweis": "«sauglatt» ist Mundart und heisst «sehr lustig». Mit «glatt» im Sinn von «rutschig» hat es nichts zu tun."
+          },
+          {
+            "antwort": "Glatteis",
+            "hinweis": "«Glatteis» ist ein Nomen. Gesucht ist ein Adjektiv, das auf «glatt» endet."
+          },
+          { "antwort": "superglatt", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." },
+          { "antwort": "megaglatt", "hinweis": "«mega-» ist kein Nomen. Stelle ein Nomen voran." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "glatt"
+      }
+    ],
+    "loesungsweg": [
+      "Stelle ein Nomen vor das Adjektiv, oft als Vergleich: klar wie Glas ist «glasklar», klar wie die Sonne ist «sonnenklar», glatt wie ein Spiegel ist «spiegelglatt», glatt wie ein Aal ist «aalglatt».",
+      "Das Wort muss es wirklich geben. Massgebend ist der Duden. Weitere Lösungen: kristallklar, sternenklar, glockenklar, eisglatt, schneeglatt, regenglatt.",
+      "Vorsilben und Verstärker wie un-, super- oder mega- sind keine Nomen. Ein Fugen-n ist erlaubt (sternenklar). Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-02",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ersetze bei den folgenden Begriffen jeweils den ersten Wortbaustein so, dass die **gegenteilige** Bedeutung entsteht. Jeder Wortbaustein darf nur einmal verwendet werden.\n\nBeispiele: **ein**-atmen → **aus**-atmen, **Hoch**-druck → **Tief**-druck\n\nWortbausteine: **ab-**, **auf-**, **ent-**, **gegen-**, **miss-**, **nach-**, **neben-**, **un-**, **unter-**, **zu-**, **zer-**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "ermutigen",
+        "format": "text_liste",
+        "loesung": "entmutigen",
+        "toleriert": ["ent-mutigen"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Vertrauen",
+        "format": "text_liste",
+        "loesung": "Misstrauen",
+        "toleriert": ["Miss-trauen", "Mistrauen"],
+        "falsch": [
+          {
+            "antwort": "Zutrauen",
+            "hinweis": "«Zutrauen» bedeutet fast dasselbe wie «Vertrauen». Gesucht ist das Gegenteil."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Hauptsache",
+        "format": "text_liste",
+        "loesung": "Nebensache",
+        "toleriert": ["Neben-sache"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "anwesend",
+        "format": "text_liste",
+        "loesung": "abwesend",
+        "toleriert": ["ab-wesend"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "überschätzen",
+        "format": "text_liste",
+        "loesung": "unterschätzen",
+        "toleriert": ["unter-schätzen"],
+        "falsch": [
+          {
+            "antwort": "abschätzen",
+            "hinweis": "«abschätzen» heisst «ungefähr bestimmen» und ist nicht das Gegenteil von «überschätzen»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Trenne den ersten Wortbaustein ab und probiere die Bausteine der Liste aus: er-mutigen → ent-mutigen, Ver-trauen → Miss-trauen, an-wesend → ab-wesend.",
+      "Prüfe, ob das neue Wort wirklich das Gegenteil bedeutet: Haupt-sache → Neben-sache, über-schätzen → unter-schätzen. «Zutrauen» ist kein Gegenteil von «Vertrauen», sondern bedeutet fast dasselbe.",
+      "Jeder Baustein darf nur einmal vorkommen. Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-03",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In jeder Gruppe steht ein Wortpaar als Muster. Die beiden Wörter stehen **in einer bestimmten Beziehung zueinander**. Wähle aus den drei weiteren Wortpaaren dasjenige, das eine **gleichartige** Beziehung aufweist wie das Muster. Auch die **Reihenfolge** (links – rechts) muss stimmen.\n\nBeispiel: Fisch : Schuppen\n• Feder : Vogel\n• **Katze : Fell**\n• Baum : Wald",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Hand : Finger",
+        "format": "auswahl",
+        "optionen": ["Zehe : Fuss", "Fuss : Zehe", "Arm : Bein"],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Bäcker : Brot",
+        "format": "auswahl",
+        "optionen": ["Schreiner : Tisch", "Buch : Autorin", "Gärtner : Schaufel"],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Durst : trinken",
+        "format": "auswahl",
+        "optionen": ["essen : Hunger", "Kälte : schwitzen", "Müdigkeit : schlafen"],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "Kapitän : Schiff",
+        "format": "auswahl",
+        "optionen": ["Flugzeug : Pilotin", "Lokführerin : Zug", "Passagier : Zug"],
+        "loesung": 1
+      },
+      {
+        "id": "e",
+        "frage": "Blatt : Baum",
+        "format": "auswahl",
+        "optionen": ["Seite : Buch", "Haus : Dach", "Apfel : Birne"],
+        "loesung": 0
+      }
+    ],
+    "loesungsweg": [
+      "Beschreibe die Beziehung im Muster mit einem Satz und prüfe, auf welches Wortpaar derselbe Satz passt. Achte auf die Reihenfolge. Im Beispiel: Ein Fisch ist mit Schuppen bedeckt, eine Katze ist mit Fell bedeckt.",
+      "a) Eine Hand hat Finger, ein Fuss hat Zehen. Bei «Zehe : Fuss» ist die Reihenfolge verkehrt. b) Ein Bäcker stellt Brot her, ein Schreiner stellt Tische her. Eine Schaufel ist dagegen nur das Werkzeug des Gärtners. c) Gegen Durst hilft trinken, gegen Müdigkeit hilft schlafen.",
+      "d) Ein Kapitän steuert ein Schiff, eine Lokführerin steuert einen Zug. Ein Passagier fährt nur mit. e) Ein Blatt ist ein Teil des Baums, eine Seite ist ein Teil des Buchs. Bei «Haus : Dach» ist die Reihenfolge verkehrt."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-04",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Finde je ein passendes zusammengesetztes Adjektiv. Es muss jeweils das Gegenteil zum vorgegebenen Adjektiv bilden. Lösungen mit **super-, mega-, sau-, ultra-** sind nicht erlaubt.\n\nBeispiel: brandneu → **steinalt**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "stockfinster",
+        "format": "text_liste",
+        "loesung": "taghell",
+        "akzeptiert": ["tageshell", "sonnenhell", "helllicht"],
+        "toleriert": ["mondhell", "sternhell", "sternenhell", "lichtdurchflutet", "sonnendurchflutet"],
+        "falsch": [
+          {
+            "antwort": "hell",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          { "antwort": "glockenhell", "hinweis": "«glockenhell» beschreibt einen Klang, nicht das Licht." },
+          {
+            "antwort": "schneeweiss",
+            "hinweis": "«schneeweiss» beschreibt eine Farbe, nicht die Helligkeit."
+          },
+          {
+            "antwort": "sonnenklar",
+            "hinweis": "«sonnenklar» heisst «völlig offensichtlich» und nicht «sehr hell»."
+          },
+          {
+            "antwort": "hellwach",
+            "hinweis": "«hellwach» ist das Gegenteil von «todmüde», nicht von «stockfinster»."
+          },
+          {
+            "antwort": "superhell",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megahell",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauhell",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultrahell",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "kerngesund",
+        "format": "text_liste",
+        "loesung": "todkrank",
+        "akzeptiert": ["sterbenskrank", "schwerkrank", "todsterbenskrank", "sterbenselend", "hundeelend", "todelend"],
+        "toleriert": ["schwerstkrank", "bettlägerig", "speiübel", "hundsmiserabel"],
+        "teilweise": [
+          {
+            "antwort": "totkrank",
+            "hinweis": "Das Wort stimmt, aber es kommt von «Tod» und hat darum ein d."
+          }
+        ],
+        "falsch": [
+          {
+            "antwort": "krank",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "ungesund",
+            "hinweis": "«un-» ist eine Vorsilbe. Gesucht ist ein zusammengesetztes Adjektiv, das «sehr krank» bedeutet."
+          },
+          {
+            "antwort": "superkrank",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megakrank",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saukrank",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultrakrank",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "staubtrocken",
+        "format": "text_liste",
+        "loesung": "pudelnass",
+        "akzeptiert": [
+          "klatschnass",
+          "patschnass",
+          "pitschnass",
+          "tropfnass",
+          "klitschnass",
+          "triefnass",
+          "platschnass",
+          "pitschenass",
+          "pitschepatschenass",
+          "quatschnass",
+          "regennass",
+          "waschelnass"
+        ],
+        "toleriert": ["schweissnass", "taunass", "tränennass", "durchnässt", "pflotschnass"],
+        "falsch": [
+          {
+            "antwort": "nass",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "feucht",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "supernass",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "meganass",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saunass",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultranass",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "todunglücklich",
+        "format": "text_liste",
+        "loesung": "überglücklich",
+        "akzeptiert": [
+          "glückselig",
+          "kreuzfidel",
+          "quietschvergnügt",
+          "quietschfidel",
+          "freudestrahlend",
+          "glückstrahlend",
+          "hocherfreut",
+          "hochbeglückt",
+          "mopsfidel",
+          "puppenlustig",
+          "seelenvergnügt",
+          "seelenfroh",
+          "freudetrunken",
+          "frohgemut"
+        ],
+        "toleriert": ["lebensfroh", "heilfroh", "pudelwohl"],
+        "falsch": [
+          {
+            "antwort": "glücklich",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "froh",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "fröhlich",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "todglücklich",
+            "hinweis": "Dieses Wort gibt es nicht. «tod-» verstärkt nur Unangenehmes wie «todmüde» oder «todtraurig»."
+          },
+          {
+            "antwort": "superglücklich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megaglücklich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauglücklich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultraglücklich",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "grundfalsch",
+        "format": "text_liste",
+        "loesung": "goldrichtig",
+        "toleriert": ["grundrichtig"],
+        "falsch": [
+          {
+            "antwort": "richtig",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "korrekt",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "folgerichtig",
+            "hinweis": "«folgerichtig» heisst «logisch» und nicht «ganz und gar richtig»."
+          },
+          {
+            "antwort": "aufrichtig",
+            "hinweis": "«aufrichtig» heisst «ehrlich» und nicht «ganz und gar richtig»."
+          },
+          {
+            "antwort": "superrichtig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megarichtig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saurichtig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultrarichtig",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ein zusammengesetztes Adjektiv verstärkt die Bedeutung mit einem Bild: «stockfinster» heisst sehr dunkel, «kerngesund» heisst ganz gesund.",
+      "Suche zuerst das einfache Gegenteil (finster – hell, gesund – krank, trocken – nass, unglücklich – glücklich, falsch – richtig) und dann ein Wort, das es verstärkt.",
+      "Mögliche Lösungen: taghell, todkrank, pudelnass, überglücklich, goldrichtig."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-05",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Welches Wort kann das hervorgehobene Wort ersetzen, ohne dass sich die Bedeutung des Satzes ändert? Wähle das **passende** Wort.\n\nBeispiel: Sie **flüsterte** ihm etwas ins Ohr.\n• rief\n• **wisperte**\n• sang\n• schrieb",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Die Wanderer **rasteten** auf einer Alp.",
+        "format": "auswahl",
+        "optionen": ["übernachteten", "pausierten", "schlenderten", "wohnten"],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Die Nachricht **verblüffte** alle.",
+        "format": "auswahl",
+        "optionen": ["erstaunte", "erschreckte", "erfreute", "beruhigte"],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Mein Onkel ist ein **knausriger** Mensch.",
+        "format": "auswahl",
+        "optionen": ["grosszügiger", "gieriger", "geiziger", "armer"],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "Sie **zögerte**, bevor sie die Tür öffnete.",
+        "format": "auswahl",
+        "optionen": ["zitterte", "lauschte", "klopfte", "zauderte"],
+        "loesung": 3
+      },
+      {
+        "id": "e",
+        "frage": "Der Fuchs gilt als **listiges** Tier.",
+        "format": "auswahl",
+        "optionen": ["scheues", "schlaues", "flinkes", "lustiges"],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Setze jedes Wort in den Satz ein und prüfe, ob er noch dasselbe bedeutet. Wörter, die nur ähnlich klingen oder nur ungefähr passen, scheiden aus.",
+      "a) «rasten» heisst eine Pause machen: pausierten. b) «verblüffen» heisst in Staunen versetzen: erstaunte. c) «knausrig» ist, wer nichts hergeben will: geiziger. «grosszügig» ist das Gegenteil davon.",
+      "d) «zögern» und «zaudern» heissen beide, etwas nicht sofort zu tun, weil man unsicher ist. e) «listig» ist, wer schlau vorgeht: schlaues. «lustiges» klingt nur ähnlich."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-06",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Finde 5 Adjektive mit der Endung **-herzig**.\n\nBeispiel: …herzig → **warmherzig**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1. Adjektiv auf …herzig",
+        "format": "text_liste",
+        "loesung": "gutherzig",
+        "akzeptiert": [
+          "barmherzig",
+          "hartherzig",
+          "offenherzig",
+          "treuherzig",
+          "kaltherzig",
+          "weichherzig",
+          "grossherzig",
+          "engherzig",
+          "halbherzig",
+          "hochherzig",
+          "leichtherzig",
+          "mildherzig",
+          "unbarmherzig",
+          "weitherzig",
+          "hasenherzig",
+          "kleinherzig",
+          "edelherzig",
+          "starkherzig"
+        ],
+        "toleriert": ["reinherzig"],
+        "falsch": [
+          {
+            "antwort": "warmherzig",
+            "hinweis": "«warmherzig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "herzig", "hinweis": "Vor «-herzig» fehlt der erste Wortteil." },
+          {
+            "antwort": "herzlich",
+            "hinweis": "In «herzlich» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzlos",
+            "hinweis": "In «herzlos» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzhaft",
+            "hinweis": "In «herzhaft» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          { "antwort": "beherzt", "hinweis": "«beherzt» endet nicht auf «-herzig»." },
+          { "antwort": "liebherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "bösherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "schwerherzig", "hinweis": "Dieses Wort steht nicht im Duden." }
+        ],
+        "gruppe": "herzig"
+      },
+      {
+        "id": "b",
+        "frage": "2. Adjektiv auf …herzig",
+        "format": "text_liste",
+        "loesung": "barmherzig",
+        "akzeptiert": [
+          "gutherzig",
+          "hartherzig",
+          "offenherzig",
+          "treuherzig",
+          "kaltherzig",
+          "weichherzig",
+          "grossherzig",
+          "engherzig",
+          "halbherzig",
+          "hochherzig",
+          "leichtherzig",
+          "mildherzig",
+          "unbarmherzig",
+          "weitherzig",
+          "hasenherzig",
+          "kleinherzig",
+          "edelherzig",
+          "starkherzig"
+        ],
+        "toleriert": ["reinherzig"],
+        "falsch": [
+          {
+            "antwort": "warmherzig",
+            "hinweis": "«warmherzig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "herzig", "hinweis": "Vor «-herzig» fehlt der erste Wortteil." },
+          {
+            "antwort": "herzlich",
+            "hinweis": "In «herzlich» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzlos",
+            "hinweis": "In «herzlos» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzhaft",
+            "hinweis": "In «herzhaft» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          { "antwort": "beherzt", "hinweis": "«beherzt» endet nicht auf «-herzig»." },
+          { "antwort": "liebherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "bösherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "schwerherzig", "hinweis": "Dieses Wort steht nicht im Duden." }
+        ],
+        "gruppe": "herzig"
+      },
+      {
+        "id": "c",
+        "frage": "3. Adjektiv auf …herzig",
+        "format": "text_liste",
+        "loesung": "hartherzig",
+        "akzeptiert": [
+          "gutherzig",
+          "barmherzig",
+          "offenherzig",
+          "treuherzig",
+          "kaltherzig",
+          "weichherzig",
+          "grossherzig",
+          "engherzig",
+          "halbherzig",
+          "hochherzig",
+          "leichtherzig",
+          "mildherzig",
+          "unbarmherzig",
+          "weitherzig",
+          "hasenherzig",
+          "kleinherzig",
+          "edelherzig",
+          "starkherzig"
+        ],
+        "toleriert": ["reinherzig"],
+        "falsch": [
+          {
+            "antwort": "warmherzig",
+            "hinweis": "«warmherzig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "herzig", "hinweis": "Vor «-herzig» fehlt der erste Wortteil." },
+          {
+            "antwort": "herzlich",
+            "hinweis": "In «herzlich» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzlos",
+            "hinweis": "In «herzlos» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzhaft",
+            "hinweis": "In «herzhaft» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          { "antwort": "beherzt", "hinweis": "«beherzt» endet nicht auf «-herzig»." },
+          { "antwort": "liebherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "bösherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "schwerherzig", "hinweis": "Dieses Wort steht nicht im Duden." }
+        ],
+        "gruppe": "herzig"
+      },
+      {
+        "id": "d",
+        "frage": "4. Adjektiv auf …herzig",
+        "format": "text_liste",
+        "loesung": "offenherzig",
+        "akzeptiert": [
+          "gutherzig",
+          "barmherzig",
+          "hartherzig",
+          "treuherzig",
+          "kaltherzig",
+          "weichherzig",
+          "grossherzig",
+          "engherzig",
+          "halbherzig",
+          "hochherzig",
+          "leichtherzig",
+          "mildherzig",
+          "unbarmherzig",
+          "weitherzig",
+          "hasenherzig",
+          "kleinherzig",
+          "edelherzig",
+          "starkherzig"
+        ],
+        "toleriert": ["reinherzig"],
+        "falsch": [
+          {
+            "antwort": "warmherzig",
+            "hinweis": "«warmherzig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "herzig", "hinweis": "Vor «-herzig» fehlt der erste Wortteil." },
+          {
+            "antwort": "herzlich",
+            "hinweis": "In «herzlich» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzlos",
+            "hinweis": "In «herzlos» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzhaft",
+            "hinweis": "In «herzhaft» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          { "antwort": "beherzt", "hinweis": "«beherzt» endet nicht auf «-herzig»." },
+          { "antwort": "liebherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "bösherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "schwerherzig", "hinweis": "Dieses Wort steht nicht im Duden." }
+        ],
+        "gruppe": "herzig"
+      },
+      {
+        "id": "e",
+        "frage": "5. Adjektiv auf …herzig",
+        "format": "text_liste",
+        "loesung": "treuherzig",
+        "akzeptiert": [
+          "gutherzig",
+          "barmherzig",
+          "hartherzig",
+          "offenherzig",
+          "kaltherzig",
+          "weichherzig",
+          "grossherzig",
+          "engherzig",
+          "halbherzig",
+          "hochherzig",
+          "leichtherzig",
+          "mildherzig",
+          "unbarmherzig",
+          "weitherzig",
+          "hasenherzig",
+          "kleinherzig",
+          "edelherzig",
+          "starkherzig"
+        ],
+        "toleriert": ["reinherzig"],
+        "falsch": [
+          {
+            "antwort": "warmherzig",
+            "hinweis": "«warmherzig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "herzig", "hinweis": "Vor «-herzig» fehlt der erste Wortteil." },
+          {
+            "antwort": "herzlich",
+            "hinweis": "In «herzlich» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzlos",
+            "hinweis": "In «herzlos» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          {
+            "antwort": "herzhaft",
+            "hinweis": "In «herzhaft» steht «herz» am Anfang. Gesucht ist ein Adjektiv, das auf «-herzig» endet."
+          },
+          { "antwort": "beherzt", "hinweis": "«beherzt» endet nicht auf «-herzig»." },
+          { "antwort": "liebherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "bösherzig", "hinweis": "Dieses Wort steht nicht im Duden." },
+          { "antwort": "schwerherzig", "hinweis": "Dieses Wort steht nicht im Duden." }
+        ],
+        "gruppe": "herzig"
+      }
+    ],
+    "loesungsweg": [
+      "Setze vor «-herzig» ein Adjektiv, das sagt, wie das Herz eines Menschen ist: gut → gutherzig, hart → hartherzig, offen → offenherzig, treu → treuherzig.",
+      "Gesucht sind fünf verschiedene Adjektive. Weitere Lösungen: barmherzig, kaltherzig, weichherzig, grossherzig, engherzig, halbherzig, hochherzig, leichtherzig, mildherzig, unbarmherzig. «herzlich» und «herzlos» zählen nicht: Dort steht «herz» am Anfang."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-07",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Das Verb **ausmachen** kann verschiedene Bedeutungen haben. Wähle zu jedem Satz das Verb, das dort dasselbe bedeutet.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "In der Ferne konnte der Kapitän ein Schiff ausmachen.\nausmachen =",
+        "format": "auswahl",
+        "optionen": ["ausschalten", "betragen", "erkennen", "stören", "vereinbaren"],
+        "loesung": 2
+      },
+      {
+        "id": "b",
+        "frage": "Vergiss nicht, vor dem Schlafen das Licht auszumachen.\nausmachen =",
+        "format": "auswahl",
+        "optionen": ["ausschalten", "betragen", "erkennen", "stören", "vereinbaren"],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Wir haben ausgemacht, dass wir uns um drei Uhr am Bahnhof treffen.\nausmachen =",
+        "format": "auswahl",
+        "optionen": ["ausschalten", "betragen", "erkennen", "stören", "vereinbaren"],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "Der Regen macht mir überhaupt nichts aus.\nausmachen =",
+        "format": "auswahl",
+        "optionen": ["ausschalten", "betragen", "erkennen", "stören", "vereinbaren"],
+        "loesung": 3
+      },
+      {
+        "id": "e",
+        "frage": "Die Kosten für das Lager machen pro Kind achtzig Franken aus.\nausmachen =",
+        "format": "auswahl",
+        "optionen": ["ausschalten", "betragen", "erkennen", "stören", "vereinbaren"],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Ein Wort kann mehrere Bedeutungen haben. Welche gemeint ist, zeigt der Satz: Überlege, was mit dem Schiff, dem Licht, dem Treffen, dem Regen und den Kosten gemeint ist.",
+      "Mache die Probe und setze das gewählte Verb in den Satz ein. Er muss gleich viel bedeuten: a) ein Schiff erkennen, b) das Licht ausschalten, c) Wir haben vereinbart, dass wir uns treffen.",
+      "d) Der Regen stört mich überhaupt nicht. e) Die Kosten betragen pro Kind achtzig Franken."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-08",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bilde je zwei zusammengesetzte Adjektive, indem du ein Nomen voranstellst.\n\n**Beispiel:** grün – **grasgrün**, **moosgrün**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "gerade (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "kerzengerade",
+        "akzeptiert": ["schnurgerade", "pfeilgerade", "bolzengerade", "fadengerade"],
+        "toleriert": ["kerzengrade", "schnurgrade", "pfeilgrade", "kerzengrad", "schnurgrad"],
+        "falsch": [
+          { "antwort": "ungerade", "hinweis": "«un-» ist eine Vorsilbe, kein Nomen." },
+          {
+            "antwort": "geradeaus",
+            "hinweis": "In «geradeaus» steht «gerade» am Anfang. Gesucht ist ein Adjektiv mit einem Nomen davor."
+          },
+          {
+            "antwort": "geradlinig",
+            "hinweis": "In «geradlinig» steht «gerade» am Anfang. Gesucht ist ein Adjektiv mit einem Nomen davor."
+          },
+          { "antwort": "stockgerade", "hinweis": "Dieses Wort steht nicht im Duden. Es heisst «stocksteif»." },
+          { "antwort": "supergerade", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "gerade"
+      },
+      {
+        "id": "b",
+        "frage": "gerade (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "schnurgerade",
+        "akzeptiert": ["kerzengerade", "pfeilgerade", "bolzengerade", "fadengerade"],
+        "toleriert": ["kerzengrade", "schnurgrade", "pfeilgrade", "kerzengrad", "schnurgrad"],
+        "falsch": [
+          { "antwort": "ungerade", "hinweis": "«un-» ist eine Vorsilbe, kein Nomen." },
+          {
+            "antwort": "geradeaus",
+            "hinweis": "In «geradeaus» steht «gerade» am Anfang. Gesucht ist ein Adjektiv mit einem Nomen davor."
+          },
+          {
+            "antwort": "geradlinig",
+            "hinweis": "In «geradlinig» steht «gerade» am Anfang. Gesucht ist ein Adjektiv mit einem Nomen davor."
+          },
+          { "antwort": "stockgerade", "hinweis": "Dieses Wort steht nicht im Duden. Es heisst «stocksteif»." },
+          { "antwort": "supergerade", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "gerade"
+      },
+      {
+        "id": "c",
+        "frage": "dicht (erstes Adjektiv)",
+        "format": "text_liste",
+        "loesung": "wasserdicht",
+        "akzeptiert": [
+          "luftdicht",
+          "winddicht",
+          "schalldicht",
+          "blickdicht",
+          "staubdicht",
+          "regendicht",
+          "lichtdicht",
+          "gasdicht"
+        ],
+        "toleriert": ["dampfdicht", "öldicht", "rauchdicht", "druckdicht"],
+        "falsch": [
+          { "antwort": "wasserfest", "hinweis": "«wasserfest» endet nicht auf «dicht»." },
+          { "antwort": "undicht", "hinweis": "«un-» ist eine Vorsilbe, kein Nomen." },
+          { "antwort": "superdicht", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." },
+          { "antwort": "megadicht", "hinweis": "«mega-» ist kein Nomen. Stelle ein Nomen voran." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "dicht"
+      },
+      {
+        "id": "d",
+        "frage": "dicht (zweites Adjektiv)",
+        "format": "text_liste",
+        "loesung": "luftdicht",
+        "akzeptiert": [
+          "wasserdicht",
+          "winddicht",
+          "schalldicht",
+          "blickdicht",
+          "staubdicht",
+          "regendicht",
+          "lichtdicht",
+          "gasdicht"
+        ],
+        "toleriert": ["dampfdicht", "öldicht", "rauchdicht", "druckdicht"],
+        "falsch": [
+          { "antwort": "wasserfest", "hinweis": "«wasserfest» endet nicht auf «dicht»." },
+          { "antwort": "undicht", "hinweis": "«un-» ist eine Vorsilbe, kein Nomen." },
+          { "antwort": "superdicht", "hinweis": "«super-» ist kein Nomen. Stelle ein Nomen voran." },
+          { "antwort": "megadicht", "hinweis": "«mega-» ist kein Nomen. Stelle ein Nomen voran." }
+        ],
+        "grossKlein": "ignorieren",
+        "gruppe": "dicht"
+      }
+    ],
+    "loesungsweg": [
+      "Stelle ein Nomen vor das Adjektiv. Bei «gerade» ist es ein Vergleich: gerade wie eine Kerze ist «kerzengerade», gerade wie eine gespannte Schnur ist «schnurgerade».",
+      "Bei «dicht» sagt das Nomen, was nicht durchkommt: Wasser bei «wasserdicht», Luft bei «luftdicht». Weitere Lösungen: pfeilgerade, winddicht, schalldicht, blickdicht, staubdicht.",
+      "Das Wort muss es wirklich geben. Massgebend ist der Duden. Vorsilben wie un- sind keine Nomen. Ein Fugen-n ist erlaubt (kerzengerade). Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-09",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In jeder Gruppe steht ein Wortpaar als Muster. Die beiden Wörter stehen **in einer bestimmten Beziehung zueinander**. Wähle aus den drei weiteren Wortpaaren dasjenige, das eine **gleichartige** Beziehung aufweist wie das Muster. Auch die **Reihenfolge** (links – rechts) muss stimmen.\n\nBeispiel: Hammer : Nagel\n• Brett : Säge\n• Zange : Werkzeug\n• **Schraubenzieher : Schraube**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Welpe : Hund",
+        "format": "auswahl",
+        "optionen": ["Kuh : Kalb", "Fohlen : Pferd", "Katze : Maus"],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "warm : heiss",
+        "format": "auswahl",
+        "optionen": ["kühl : kalt", "nass : trocken", "riesig : gross"],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Auge : sehen",
+        "format": "auswahl",
+        "optionen": ["hören : Ohr", "Mund : Zähne", "Nase : riechen"],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "Maler : Pinsel",
+        "format": "auswahl",
+        "optionen": ["Gärtnerin : Rechen", "Nadel : Schneiderin", "Coiffeur : Haare"],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "Minute : Stunde",
+        "format": "auswahl",
+        "optionen": ["Jahr : Monat", "Tag : Woche", "Uhr : Zeit"],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Beschreibe die Beziehung im Muster mit einem Satz und prüfe, auf welches Wortpaar derselbe Satz passt. Achte auf die Reihenfolge. Im Beispiel: Mit dem Hammer schlägt man den Nagel ein, mit dem Schraubenzieher dreht man die Schraube ein.",
+      "a) Ein Welpe ist ein junger Hund, ein Fohlen ist ein junges Pferd. Bei «Kuh : Kalb» ist die Reihenfolge verkehrt. b) «heiss» ist mehr als «warm», «kalt» ist mehr als «kühl». «nass : trocken» ist dagegen ein Gegensatz. c) Mit dem Auge sieht man, mit der Nase riecht man.",
+      "d) Ein Maler arbeitet mit dem Pinsel, eine Gärtnerin arbeitet mit dem Rechen. Haare sind kein Werkzeug. e) Mehrere Minuten ergeben eine Stunde, mehrere Tage ergeben eine Woche. Bei «Jahr : Monat» ist die Reihenfolge verkehrt."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-10",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ersetze bei den folgenden Begriffen jeweils den ersten Wortbaustein so, dass die **gegenteilige** Bedeutung entsteht. Jeder Wortbaustein darf nur einmal verwendet werden.\n\nBeispiele: **Ein**-gang → **Aus**-gang, **gut**-gelaunt → **schlecht**-gelaunt\n\nWortbausteine: **ab-**, **auf-**, **be-**, **ent-**, **ex-**, **hinter-**, **minder-**, **nach-**, **un-**, **unter-**, **ver-**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "zuschliessen",
+        "format": "text_liste",
+        "loesung": "aufschliessen",
+        "toleriert": ["auf-schliessen"],
+        "falsch": [
+          {
+            "antwort": "aufmachen",
+            "hinweis": "Ersetze nur den ersten Wortbaustein: «-schliessen» bleibt stehen."
+          },
+          {
+            "antwort": "abschliessen",
+            "hinweis": "«abschliessen» bedeutet dasselbe wie «zuschliessen». Gesucht ist das Gegenteil."
+          },
+          {
+            "antwort": "verschliessen",
+            "hinweis": "«verschliessen» bedeutet dasselbe wie «zuschliessen». Gesucht ist das Gegenteil."
+          },
+          {
+            "antwort": "entschliessen",
+            "hinweis": "«sich entschliessen» heisst «sich entscheiden» und ist kein Gegenteil von «zuschliessen»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Mehrheit",
+        "format": "text_liste",
+        "loesung": "Minderheit",
+        "toleriert": ["Minder-heit"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Vorderrad",
+        "format": "text_liste",
+        "loesung": "Hinterrad",
+        "toleriert": ["Hinter-rad", "Hinterad"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "zunehmen",
+        "format": "text_liste",
+        "loesung": "abnehmen",
+        "toleriert": ["ab-nehmen"],
+        "falsch": [
+          {
+            "antwort": "aufnehmen",
+            "hinweis": "«aufnehmen» ist kein Gegenteil von «zunehmen». Wer nicht schwerer wird, wird leichter."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "importieren",
+        "format": "text_liste",
+        "loesung": "exportieren",
+        "toleriert": ["ex-portieren", "exportiren"],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Trenne den ersten Wortbaustein ab und probiere die Bausteine der Liste aus: zu-schliessen → auf-schliessen, zu-nehmen → ab-nehmen. Derselbe Baustein «zu-» hat hier zwei verschiedene Gegenteile.",
+      "Prüfe, ob das neue Wort wirklich das Gegenteil bedeutet: Mehr-heit → Minder-heit, Vorder-rad → Hinter-rad, im-portieren (einführen) → ex-portieren (ausführen). «abschliessen» und «verschliessen» bedeuten dasselbe wie «zuschliessen».",
+      "Jeder Baustein darf nur einmal vorkommen. Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-11",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Finde je ein passendes zusammengesetztes Adjektiv. Es muss jeweils das Gegenteil zum vorgegebenen Adjektiv bilden. Lösungen mit **super-, mega-, sau-, ultra-** sind nicht erlaubt.\n\nBeispiel: himmelhoch → **abgrundtief**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "todmüde",
+        "format": "text_liste",
+        "loesung": "hellwach",
+        "akzeptiert": ["putzmunter", "quicklebendig", "quietschlebendig", "springlebendig", "topfit", "taufrisch"],
+        "toleriert": ["quietschfidel", "kreuzfidel", "mopsfidel", "ausgeschlafen"],
+        "falsch": [
+          {
+            "antwort": "wach",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "munter",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "superwach",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megawach",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauwach",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultrawach",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "frage": "mucksmäuschenstill",
+        "format": "text_liste",
+        "loesung": "ohrenbetäubend",
+        "akzeptiert": ["lautstark", "überlaut", "markerschütternd", "stimmgewaltig"],
+        "toleriert": ["ohrenzerreissend", "geräuschvoll", "lauthals"],
+        "falsch": [
+          {
+            "antwort": "laut",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          { "antwort": "vorlaut", "hinweis": "«vorlaut» heisst «vorwitzig, frech» und nicht «sehr laut»." },
+          {
+            "antwort": "kleinlaut",
+            "hinweis": "«kleinlaut» heisst «verlegen, beschämt» und nicht «sehr laut»."
+          },
+          {
+            "antwort": "halblaut",
+            "hinweis": "«halblaut» heisst «eher leise» und ist kein Gegenteil von «mucksmäuschenstill»."
+          },
+          {
+            "antwort": "superlaut",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megalaut",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saulaut",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultralaut",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "frage": "bleischwer",
+        "format": "text_liste",
+        "loesung": "federleicht",
+        "akzeptiert": ["leichtgewichtig"],
+        "toleriert": ["daunenleicht", "schwerelos"],
+        "falsch": [
+          {
+            "antwort": "leicht",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "kinderleicht",
+            "hinweis": "«kinderleicht» heisst «sehr einfach». Hier geht es um das Gewicht."
+          },
+          {
+            "antwort": "babyleicht",
+            "hinweis": "«babyleicht» heisst «sehr einfach». Hier geht es um das Gewicht."
+          },
+          {
+            "antwort": "pflegeleicht",
+            "hinweis": "«pflegeleicht» heisst «einfach zu pflegen». Hier geht es um das Gewicht."
+          },
+          {
+            "antwort": "superleicht",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megaleicht",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauleicht",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultraleicht",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "frage": "spindeldürr",
+        "format": "text_liste",
+        "loesung": "kugelrund",
+        "akzeptiert": [
+          "dickleibig",
+          "fettleibig",
+          "wohlbeleibt",
+          "wohlgenährt",
+          "übergewichtig",
+          "schwergewichtig",
+          "dickbäuchig"
+        ],
+        "toleriert": ["vollschlank"],
+        "falsch": [
+          {
+            "antwort": "dick",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "rund",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "fett",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "mollig",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "pummelig",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "rundlich",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "superdick",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megadick",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "saudick",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultradick",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "frage": "riesengross",
+        "format": "text_liste",
+        "loesung": "klitzeklein",
+        "akzeptiert": ["kleinwinzig", "klimperklein"],
+        "toleriert": ["winzigklein", "erbsengross", "stecknadelkopfgross"],
+        "falsch": [
+          {
+            "antwort": "klein",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "winzig",
+            "hinweis": "Das ist kein zusammengesetztes Adjektiv. Suche ein Wort, das die Bedeutung mit einem Bild verstärkt."
+          },
+          {
+            "antwort": "haarklein",
+            "hinweis": "«haarklein» heisst «ganz genau, in allen Einzelheiten» und nicht «sehr klein»."
+          },
+          {
+            "antwort": "kleinlich",
+            "hinweis": "«kleinlich» heisst «pingelig, engherzig» und nicht «sehr klein»."
+          },
+          {
+            "antwort": "superklein",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "megaklein",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "sauklein",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          },
+          {
+            "antwort": "ultraklein",
+            "hinweis": "Lösungen mit super-, mega-, sau- und ultra- sind in dieser Aufgabe nicht erlaubt."
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "Ein zusammengesetztes Adjektiv verstärkt die Bedeutung mit einem Bild: «bleischwer» heisst schwer wie Blei, «spindeldürr» heisst dünn wie eine Spindel.",
+      "Suche zuerst das einfache Gegenteil (müde – wach, still – laut, schwer – leicht, dürr – rund, gross – klein) und dann ein Wort, das es verstärkt.",
+      "Mögliche Lösungen: hellwach, ohrenbetäubend, federleicht, kugelrund, klitzeklein."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-12",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ersetze die hervorgehobenen Wörter durch **ein einziges**, gleichbedeutendes Wort. Der erste Buchstabe ist vorgegeben.\n\nBeispiel: Der Hund ist sehr **artig**. (b…) → brav",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Plötzlich **fing** es **an** zu regnen. (b…)",
+        "format": "text_liste",
+        "loesung": "begann",
+        "teilweise": [
+          {
+            "antwort": "beginnt",
+            "hinweis": "Das Wort stimmt, aber der Satz steht im Präteritum: «fing an»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Der Pfad wurde immer **schmaler**. (e…)",
+        "format": "text_liste",
+        "loesung": "enger",
+        "teilweise": [
+          {
+            "antwort": "eng",
+            "hinweis": "Das Wort stimmt, aber es braucht dieselbe Form wie «schmaler», also die Vergleichsform."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Meine Tante **bekam** gestern einen langen Brief. (e…)",
+        "format": "text_liste",
+        "loesung": "erhielt",
+        "akzeptiert": ["empfing"],
+        "teilweise": [
+          { "antwort": "erhält", "hinweis": "Das Wort stimmt, aber der Satz steht im Präteritum: «bekam»." }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Der Fernseher ist seit gestern **kaputt**. (d…)",
+        "format": "text_liste",
+        "loesung": "defekt",
+        "toleriert": ["defeckt", "deffekt"],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Sie antwortete **sofort**. (u…)",
+        "format": "text_liste",
+        "loesung": "umgehend",
+        "akzeptiert": ["unverzüglich", "ungesäumt"],
+        "toleriert": ["unmittelbar"],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Setze dein Wort in den Satz ein. Der Satz muss gleich viel bedeuten und grammatikalisch stimmen. Darum braucht dein Wort dieselbe Form wie das ersetzte: fing an → begann (Präteritum), schmaler → enger (Vergleichsform).",
+      "a) begann, b) enger, c) erhielt (oder empfing), d) defekt, e) umgehend (oder unverzüglich).",
+      "Die Rechtschreibung zählt hier nicht."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-13",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Finde 5 Adjektive mit der Endung **-sinnig**.\n\nBeispiel: …sinnig → **tiefsinnig**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "1. Adjektiv auf …sinnig",
+        "format": "text_liste",
+        "loesung": "leichtsinnig",
+        "akzeptiert": [
+          "wahnsinnig",
+          "unsinnig",
+          "eigensinnig",
+          "scharfsinnig",
+          "blödsinnig",
+          "irrsinnig",
+          "feinsinnig",
+          "starrsinnig",
+          "widersinnig",
+          "schwachsinnig",
+          "stumpfsinnig",
+          "trübsinnig",
+          "hintersinnig",
+          "doppelsinnig",
+          "gleichsinnig",
+          "gegensinnig",
+          "freisinnig",
+          "kunstsinnig",
+          "frohsinnig",
+          "hochsinnig",
+          "zartsinnig",
+          "geradsinnig"
+        ],
+        "falsch": [
+          {
+            "antwort": "übersinnig",
+            "hinweis": "Dieses Wort gibt es nicht. Es heisst «übersinnlich», und das endet nicht auf «-sinnig»."
+          },
+          { "antwort": "Leichtsinn", "hinweis": "«Leichtsinn» ist ein Nomen. Gesucht ist das Adjektiv dazu." },
+          {
+            "antwort": "tiefsinnig",
+            "hinweis": "«tiefsinnig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "sinnig", "hinweis": "Vor «-sinnig» fehlt der erste Wortteil." },
+          {
+            "antwort": "sinnlos",
+            "hinweis": "In «sinnlos» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnvoll",
+            "hinweis": "In «sinnvoll» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnlich",
+            "hinweis": "In «sinnlich» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          { "antwort": "übersinnlich", "hinweis": "«übersinnlich» endet nicht auf «-sinnig»." },
+          { "antwort": "gleichgesinnt", "hinweis": "«gleichgesinnt» endet nicht auf «-sinnig»." },
+          { "antwort": "besinnlich", "hinweis": "«besinnlich» endet nicht auf «-sinnig»." }
+        ],
+        "gruppe": "sinnig"
+      },
+      {
+        "id": "b",
+        "frage": "2. Adjektiv auf …sinnig",
+        "format": "text_liste",
+        "loesung": "wahnsinnig",
+        "akzeptiert": [
+          "leichtsinnig",
+          "unsinnig",
+          "eigensinnig",
+          "scharfsinnig",
+          "blödsinnig",
+          "irrsinnig",
+          "feinsinnig",
+          "starrsinnig",
+          "widersinnig",
+          "schwachsinnig",
+          "stumpfsinnig",
+          "trübsinnig",
+          "hintersinnig",
+          "doppelsinnig",
+          "gleichsinnig",
+          "gegensinnig",
+          "freisinnig",
+          "kunstsinnig",
+          "frohsinnig",
+          "hochsinnig",
+          "zartsinnig",
+          "geradsinnig"
+        ],
+        "falsch": [
+          {
+            "antwort": "übersinnig",
+            "hinweis": "Dieses Wort gibt es nicht. Es heisst «übersinnlich», und das endet nicht auf «-sinnig»."
+          },
+          { "antwort": "Leichtsinn", "hinweis": "«Leichtsinn» ist ein Nomen. Gesucht ist das Adjektiv dazu." },
+          {
+            "antwort": "tiefsinnig",
+            "hinweis": "«tiefsinnig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "sinnig", "hinweis": "Vor «-sinnig» fehlt der erste Wortteil." },
+          {
+            "antwort": "sinnlos",
+            "hinweis": "In «sinnlos» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnvoll",
+            "hinweis": "In «sinnvoll» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnlich",
+            "hinweis": "In «sinnlich» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          { "antwort": "übersinnlich", "hinweis": "«übersinnlich» endet nicht auf «-sinnig»." },
+          { "antwort": "gleichgesinnt", "hinweis": "«gleichgesinnt» endet nicht auf «-sinnig»." },
+          { "antwort": "besinnlich", "hinweis": "«besinnlich» endet nicht auf «-sinnig»." }
+        ],
+        "gruppe": "sinnig"
+      },
+      {
+        "id": "c",
+        "frage": "3. Adjektiv auf …sinnig",
+        "format": "text_liste",
+        "loesung": "unsinnig",
+        "akzeptiert": [
+          "leichtsinnig",
+          "wahnsinnig",
+          "eigensinnig",
+          "scharfsinnig",
+          "blödsinnig",
+          "irrsinnig",
+          "feinsinnig",
+          "starrsinnig",
+          "widersinnig",
+          "schwachsinnig",
+          "stumpfsinnig",
+          "trübsinnig",
+          "hintersinnig",
+          "doppelsinnig",
+          "gleichsinnig",
+          "gegensinnig",
+          "freisinnig",
+          "kunstsinnig",
+          "frohsinnig",
+          "hochsinnig",
+          "zartsinnig",
+          "geradsinnig"
+        ],
+        "falsch": [
+          {
+            "antwort": "übersinnig",
+            "hinweis": "Dieses Wort gibt es nicht. Es heisst «übersinnlich», und das endet nicht auf «-sinnig»."
+          },
+          { "antwort": "Leichtsinn", "hinweis": "«Leichtsinn» ist ein Nomen. Gesucht ist das Adjektiv dazu." },
+          {
+            "antwort": "tiefsinnig",
+            "hinweis": "«tiefsinnig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "sinnig", "hinweis": "Vor «-sinnig» fehlt der erste Wortteil." },
+          {
+            "antwort": "sinnlos",
+            "hinweis": "In «sinnlos» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnvoll",
+            "hinweis": "In «sinnvoll» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnlich",
+            "hinweis": "In «sinnlich» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          { "antwort": "übersinnlich", "hinweis": "«übersinnlich» endet nicht auf «-sinnig»." },
+          { "antwort": "gleichgesinnt", "hinweis": "«gleichgesinnt» endet nicht auf «-sinnig»." },
+          { "antwort": "besinnlich", "hinweis": "«besinnlich» endet nicht auf «-sinnig»." }
+        ],
+        "gruppe": "sinnig"
+      },
+      {
+        "id": "d",
+        "frage": "4. Adjektiv auf …sinnig",
+        "format": "text_liste",
+        "loesung": "eigensinnig",
+        "akzeptiert": [
+          "leichtsinnig",
+          "wahnsinnig",
+          "unsinnig",
+          "scharfsinnig",
+          "blödsinnig",
+          "irrsinnig",
+          "feinsinnig",
+          "starrsinnig",
+          "widersinnig",
+          "schwachsinnig",
+          "stumpfsinnig",
+          "trübsinnig",
+          "hintersinnig",
+          "doppelsinnig",
+          "gleichsinnig",
+          "gegensinnig",
+          "freisinnig",
+          "kunstsinnig",
+          "frohsinnig",
+          "hochsinnig",
+          "zartsinnig",
+          "geradsinnig"
+        ],
+        "falsch": [
+          {
+            "antwort": "übersinnig",
+            "hinweis": "Dieses Wort gibt es nicht. Es heisst «übersinnlich», und das endet nicht auf «-sinnig»."
+          },
+          { "antwort": "Leichtsinn", "hinweis": "«Leichtsinn» ist ein Nomen. Gesucht ist das Adjektiv dazu." },
+          {
+            "antwort": "tiefsinnig",
+            "hinweis": "«tiefsinnig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "sinnig", "hinweis": "Vor «-sinnig» fehlt der erste Wortteil." },
+          {
+            "antwort": "sinnlos",
+            "hinweis": "In «sinnlos» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnvoll",
+            "hinweis": "In «sinnvoll» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnlich",
+            "hinweis": "In «sinnlich» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          { "antwort": "übersinnlich", "hinweis": "«übersinnlich» endet nicht auf «-sinnig»." },
+          { "antwort": "gleichgesinnt", "hinweis": "«gleichgesinnt» endet nicht auf «-sinnig»." },
+          { "antwort": "besinnlich", "hinweis": "«besinnlich» endet nicht auf «-sinnig»." }
+        ],
+        "gruppe": "sinnig"
+      },
+      {
+        "id": "e",
+        "frage": "5. Adjektiv auf …sinnig",
+        "format": "text_liste",
+        "loesung": "scharfsinnig",
+        "akzeptiert": [
+          "leichtsinnig",
+          "wahnsinnig",
+          "unsinnig",
+          "eigensinnig",
+          "blödsinnig",
+          "irrsinnig",
+          "feinsinnig",
+          "starrsinnig",
+          "widersinnig",
+          "schwachsinnig",
+          "stumpfsinnig",
+          "trübsinnig",
+          "hintersinnig",
+          "doppelsinnig",
+          "gleichsinnig",
+          "gegensinnig",
+          "freisinnig",
+          "kunstsinnig",
+          "frohsinnig",
+          "hochsinnig",
+          "zartsinnig",
+          "geradsinnig"
+        ],
+        "falsch": [
+          {
+            "antwort": "übersinnig",
+            "hinweis": "Dieses Wort gibt es nicht. Es heisst «übersinnlich», und das endet nicht auf «-sinnig»."
+          },
+          { "antwort": "Leichtsinn", "hinweis": "«Leichtsinn» ist ein Nomen. Gesucht ist das Adjektiv dazu." },
+          {
+            "antwort": "tiefsinnig",
+            "hinweis": "«tiefsinnig» ist das Beispiel der Aufgabe. Finde ein anderes Adjektiv."
+          },
+          { "antwort": "sinnig", "hinweis": "Vor «-sinnig» fehlt der erste Wortteil." },
+          {
+            "antwort": "sinnlos",
+            "hinweis": "In «sinnlos» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnvoll",
+            "hinweis": "In «sinnvoll» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          {
+            "antwort": "sinnlich",
+            "hinweis": "In «sinnlich» steht «sinn» am Anfang. Gesucht ist ein Adjektiv, das auf «-sinnig» endet."
+          },
+          { "antwort": "übersinnlich", "hinweis": "«übersinnlich» endet nicht auf «-sinnig»." },
+          { "antwort": "gleichgesinnt", "hinweis": "«gleichgesinnt» endet nicht auf «-sinnig»." },
+          { "antwort": "besinnlich", "hinweis": "«besinnlich» endet nicht auf «-sinnig»." }
+        ],
+        "gruppe": "sinnig"
+      }
+    ],
+    "loesungsweg": [
+      "Setze vor «-sinnig» ein Wort, das zum Denken oder zur Stimmung passt: leicht → leichtsinnig, eigen → eigensinnig, scharf → scharfsinnig. Auch eine Vorsilbe oder ein Nomen geht: un-sinnig, wahn-sinnig.",
+      "Gesucht sind fünf verschiedene Adjektive. Weitere Lösungen: blödsinnig, irrsinnig, feinsinnig, starrsinnig, widersinnig, stumpfsinnig, trübsinnig, hintersinnig, doppelsinnig. «sinnlos» und «sinnvoll» zählen nicht: Dort steht «sinn» am Anfang."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-07-14",
+    "fach": "deutsch",
+    "thema": "D7",
+    "quelle": { "art": "generiert" },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Ersetze bei den folgenden Adjektiven jeweils den **letzten** Wortbaustein so, dass die **gegenteilige** Bedeutung entsteht.\n\nBeispiele: sinn-**voll** → sinn-**los**, fett-**arm** → fett-**reich**\n\nWortbausteine: **-arm**, **-frei**, **-haft**, **-haltig**, **-los**, **-reich**, **-sam**, **-voll**",
+    "items": [
+      {
+        "id": "a",
+        "frage": "liebevoll",
+        "format": "text_liste",
+        "loesung": "lieblos",
+        "toleriert": ["lieb-los"],
+        "falsch": [
+          { "antwort": "liebelos", "hinweis": "Dieses Wort gibt es nicht: Vor «-los» fällt das e weg." }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "mühelos",
+        "format": "text_liste",
+        "loesung": "mühevoll",
+        "akzeptiert": ["mühsam", "mühselig"],
+        "toleriert": ["mühe-voll", "müh-sam"],
+        "falsch": [
+          { "antwort": "mühesam", "hinweis": "Dieses Wort gibt es nicht: Vor «-sam» fällt das e weg." }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "zuckerfrei",
+        "format": "text_liste",
+        "loesung": "zuckerhaltig",
+        "toleriert": ["zuckerreich", "zucker-haltig"],
+        "falsch": [
+          {
+            "antwort": "zuckersüss",
+            "hinweis": "«zuckersüss» sagt, wie etwas schmeckt. Gesucht ist das Gegenteil von «ohne Zucker»."
+          },
+          {
+            "antwort": "zuckerarm",
+            "hinweis": "«zuckerarm» heisst «mit wenig Zucker» und ist fast dasselbe wie «zuckerfrei». Gesucht ist das Gegenteil."
+          },
+          {
+            "antwort": "zuckervoll",
+            "hinweis": "Dieses Wort gibt es nicht. Probiere einen anderen Baustein der Liste."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "fehlerhaft",
+        "format": "text_liste",
+        "loesung": "fehlerfrei",
+        "akzeptiert": ["fehlerlos"],
+        "toleriert": ["fehler-frei", "fehler-los"],
+        "falsch": [
+          {
+            "antwort": "fehlerarm",
+            "hinweis": "Wenige Fehler sind immer noch Fehler. Gesucht ist das Wort für «ganz ohne Fehler»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "kinderreich",
+        "format": "text_liste",
+        "loesung": "kinderlos",
+        "akzeptiert": ["kinderarm"],
+        "toleriert": ["kinder-los", "kinderfrei"],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Trenne den letzten Wortbaustein ab und überlege, was er bedeutet: «-voll» und «-reich» heissen «mit viel», «-haltig» und «-haft» heissen «mit», «-los» und «-frei» heissen «ohne», «-arm» heisst «mit wenig».",
+      "Ersetze ihn durch einen Baustein mit der gegenteiligen Bedeutung: liebe-voll → lieb-los, mühe-los → mühe-voll, zucker-frei → zucker-haltig, fehler-haft → fehler-frei, kinder-reich → kinder-los.",
+      "Prüfe, ob es das neue Wort wirklich gibt: Es heisst «lieblos», nicht «liebelos». Ob du gross oder klein schreibst, zählt hier nicht."
+    ],
+    "geprueft": false
+  }
+]

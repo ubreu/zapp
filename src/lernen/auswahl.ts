@@ -1,4 +1,4 @@
-import type { Fortschritt } from "../modell/typen";
+import type { Aufgabe, Fortschritt } from "../modell/typen";
 import { istFaellig } from "./leitner";
 import type { Uebung } from "./uebungen";
 
@@ -20,6 +20,17 @@ function streuwert(text: string): number {
     wert = Math.imul(wert ^ text.charCodeAt(i), 16777619);
   }
   return wert >>> 0;
+}
+
+/**
+ * In welcher Runde eine Aufgabe neu drankommt: zuerst die Originale aus den Prüfungen,
+ * dann von jeder Vorlage die erste Variante, dann die zweite. So liegen zwischen zwei
+ * Fassungen derselben Aufgabe möglichst viele andere. Der Zusatzpool folgt auf die Originale.
+ */
+export function runde(aufgabe: Aufgabe): number {
+  if (aufgabe.quelle.art === "original") return 0;
+  const nummer = /-v(\d+)$/.exec(aufgabe.id)?.[1];
+  return nummer === undefined ? 1 : Number(nummer);
 }
 
 /** Die Übungen, die heute in Frage kommen, in der Reihenfolge ihrer Dringlichkeit. */
@@ -52,6 +63,7 @@ function vorrat(uebungen: Uebung[], fortschritt: Fortschritt, heute: string) {
     .filter((uebung) => !stand(uebung))
     .sort(
       (a, b) =>
+        runde(a.aufgabe) - runde(b.aufgabe) ||
         a.aufgabe.schwierigkeit - b.aufgabe.schwierigkeit ||
         (geuebtProThema.get(a.aufgabe.thema) ?? 0) - (geuebtProThema.get(b.aufgabe.thema) ?? 0) ||
         streuwert(a.id) - streuwert(b.id),
@@ -69,7 +81,7 @@ function vorrat(uebungen: Uebung[], fortschritt: Fortschritt, heute: string) {
 
 /**
  * Stellt die Tageseinheit zusammen: höchstens zwei fällige Wiederholungen, der Rest neue
- * Aufgaben in aufsteigender Schwierigkeit. Die Mathe-Aufgaben stammen aus verschiedenen
+ * Aufgaben, zuerst die Originale und dann die Varianten, je in aufsteigender Schwierigkeit. Die Mathe-Aufgaben stammen aus verschiedenen
  * Themen, die Deutsch-Sets aus verschiedenen Typen. Reicht der Pool dafür nicht, werden
  * die Regeln schrittweise gelockert, damit der Tag trotzdem vier Aufgaben hat.
  */

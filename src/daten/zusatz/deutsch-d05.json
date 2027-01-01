@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "dz-05-01",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "______ es seit Tagen regnete, fand das Sportfest wie geplant statt.",
+        "format": "text_liste",
+        "loesung": "Obwohl",
+        "akzeptiert": [
+          "Obgleich",
+          "Obschon",
+          "Obzwar",
+          "Wenngleich",
+          "Wiewohl"
+        ],
+        "falsch": [
+          {
+            "antwort": "Auch wenn",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          },
+          {
+            "antwort": "Trotz",
+            "hinweis": "«Trotz» ist eine Präposition und steht vor einem Nomen (trotz des Regens). Hier folgt ein Nebensatz mit dem Verb am Schluss, dafür braucht es «obwohl»."
+          },
+          {
+            "antwort": "Trotzdem",
+            "hinweis": "«Trotzdem» leitet in der Standardsprache einen Hauptsatz ein (Trotzdem fand das Fest statt). Den Nebensatz leitet «obwohl» ein."
+          },
+          {
+            "antwort": "Weil",
+            "hinweis": "Der Regen ist kein Grund für das Fest, sondern ein Gegengrund. Dazu passt «obwohl»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Die Trainerin, ______ Mannschaft das Turnier gewann, strahlte über das ganze Gesicht.",
+        "format": "text_liste",
+        "loesung": "deren",
+        "falsch": [
+          {
+            "antwort": "dessen",
+            "hinweis": "«dessen» bezieht sich auf ein männliches oder sächliches Nomen. «Die Trainerin» ist weiblich: deren."
+          },
+          {
+            "antwort": "die",
+            "hinweis": "Die Mannschaft gehört zur Trainerin. Das drückt der Genitiv aus: deren Mannschaft."
+          },
+          {
+            "antwort": "ihre",
+            "hinweis": "«ihre» kann keinen Relativsatz einleiten. Es braucht das Relativpronomen im Genitiv: deren."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "______ des starken Schneefalls blieben alle Schulen im Tal geschlossen.",
+        "format": "text_liste",
+        "loesung": "Wegen",
+        "akzeptiert": [
+          "Aufgrund",
+          "Infolge",
+          "Angesichts",
+          "Während",
+          "Ob"
+        ],
+        "falsch": [
+          {
+            "antwort": "Weil",
+            "hinweis": "«Weil» leitet einen Nebensatz mit Verb ein (weil es stark schneite). Vor einem Nomen im Genitiv steht die Präposition «wegen»."
+          },
+          {
+            "antwort": "Durch",
+            "hinweis": "«Durch» verlangt den Akkusativ (durch den Schneefall). Nach der Lücke steht aber der Genitiv."
+          },
+          {
+            "antwort": "Trotz",
+            "hinweis": "Der Schneefall ist der Grund für die geschlossenen Schulen, kein Gegengrund."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Der Koffer war zu schwer, ______ ihn allein die Treppe hinaufzutragen.",
+        "format": "text_liste",
+        "loesung": "um",
+        "falsch": [
+          {
+            "antwort": "damit",
+            "hinweis": "Nach «damit» folgt ein Nebensatz mit Subjekt und gebeugtem Verb. Vor «… hinaufzutragen» steht «um»."
+          },
+          {
+            "antwort": "ohne",
+            "hinweis": "«ohne … zu» passt inhaltlich nicht. Zu «zu schwer» gehört «um … zu»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Je länger wir auf den Bus warteten, ______ ungeduldiger wurden wir.",
+        "format": "text_liste",
+        "loesung": "desto",
+        "akzeptiert": [
+          "umso"
+        ],
+        "falsch": [
+          {
+            "antwort": "immer",
+            "hinweis": "Zu «je» gehört als Gegenstück «desto» oder «umso»."
+          },
+          {
+            "antwort": "um so",
+            "hinweis": "«umso» schreibt man in einem Wort."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Überlege zuerst, wie die Satzteile zusammenhängen, und schau dann, was nach der Lücke steht: Ein Nebensatz mit dem Verb am Schluss braucht eine Konjunktion, ein Nomen im Genitiv eine Präposition.",
+      "a) Der Regen ist ein Gegengrund, und das Verb «regnete» steht am Schluss: **Obwohl** (auch «obgleich», «obschon»). c) Der Schneefall ist der Grund, und «des starken Schneefalls» ist Genitiv: **Wegen** (auch «aufgrund», «infolge»).",
+      "b) Die Mannschaft gehört zur Trainerin. Das zeigt das Relativpronomen im Genitiv, bei einem weiblichen Nomen heisst es **deren**.",
+      "d) Zu «zu schwer» gehört «**um** … zu». e) Zu «je» gehört als Gegenstück **desto** oder «umso»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-02",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "______ des ganzen Konzerts sass der kleine Bruder mucksmäuschenstill auf seinem Stuhl.",
+        "format": "text_liste",
+        "loesung": "Während",
+        "falsch": [
+          {
+            "antwort": "In",
+            "hinweis": "«In» verlangt hier den Dativ (im ganzen Konzert). Nach der Lücke steht der Genitiv «des ganzen Konzerts», dazu passt «während»."
+          },
+          {
+            "antwort": "Bei",
+            "hinweis": "«Bei» verlangt den Dativ (beim ganzen Konzert). Nach der Lücke steht der Genitiv «des ganzen Konzerts», dazu passt «während»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Stell den Wecker lieber auf sechs Uhr, ______ du den ersten Zug nicht verpasst.",
+        "format": "text_liste",
+        "loesung": "damit",
+        "akzeptiert": [
+          "sodass"
+        ],
+        "toleriert": [
+          "so dass",
+          "dass"
+        ],
+        "falsch": [
+          {
+            "antwort": "um",
+            "hinweis": "«um» braucht «zu» und die Grundform (um den Zug nicht zu verpassen). Hier steht ein Nebensatz mit «du … verpasst»."
+          },
+          {
+            "antwort": "sonst",
+            "hinweis": "Nach «sonst» stünde das Verb an zweiter Stelle (sonst verpasst du den Zug). Hier steht es am Schluss."
+          },
+          {
+            "antwort": "wenn",
+            "hinweis": "Gemeint ist keine Bedingung, sondern der Zweck des Weckers: damit."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Das sind die Nachbarn, ______ wir beim Umzug geholfen haben.",
+        "format": "text_liste",
+        "loesung": "denen",
+        "akzeptiert": [
+          "welchen"
+        ],
+        "falsch": [
+          {
+            "antwort": "die",
+            "hinweis": "«helfen» verlangt den Dativ (wem?). Das Relativpronomen heisst im Dativ der Mehrzahl «denen»."
+          },
+          {
+            "antwort": "den",
+            "hinweis": "Im Dativ der Mehrzahl heisst das Relativpronomen «denen», nicht «den»."
+          },
+          {
+            "antwort": "wo",
+            "hinweis": "«wo» ist kein Relativpronomen für Personen. «helfen» verlangt den Dativ: denen."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "______ es morgen regnen sollte, verschieben wir den Ausflug auf nächste Woche.",
+        "format": "text_liste",
+        "loesung": "Falls",
+        "akzeptiert": [
+          "Wenn",
+          "Sofern"
+        ],
+        "falsch": [
+          {
+            "antwort": "Ob",
+            "hinweis": "«Ob» leitet eine indirekte Frage ein (Ich weiss nicht, ob es regnet). Für eine Bedingung braucht es «falls» oder «wenn»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Unser Klassenlager war ______ lehrreich als auch lustig.",
+        "format": "text_liste",
+        "loesung": "sowohl",
+        "falsch": [
+          {
+            "antwort": "nicht nur",
+            "hinweis": "Das sind zwei Wörter, und zu «nicht nur» gehört «sondern auch». Zu «als auch» gehört «sowohl»."
+          },
+          {
+            "antwort": "so",
+            "hinweis": "Zu «als auch» gehört «sowohl»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Lies den ganzen Satz und überlege, wie die Teile zusammenhängen (b: Zweck, d: Bedingung). Achte darauf, was nach der Lücke steht.",
+      "a) «des ganzen Konzerts» ist Genitiv, und gemeint ist die Dauer: **Während**. «In» und «bei» verlangen den Dativ (im Konzert, beim Konzert).",
+      "b) Der Wecker hat einen Zweck, und das Verb «verpasst» steht am Schluss: **damit** (auch «sodass»). d) Die Bedingung leitest du mit **Falls** ein (auch «wenn», «sofern»).",
+      "c) «helfen» verlangt den Dativ (wem?). In der Mehrzahl heisst das Relativpronomen **denen**. e) Zu «als auch» gehört **sowohl**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-03",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Erst ______ wir das Zelt aufgestellt hatten, durften wir im See baden.",
+        "format": "text_liste",
+        "loesung": "nachdem",
+        "akzeptiert": [
+          "als"
+        ],
+        "toleriert": [
+          "wenn",
+          "sobald",
+          "seit",
+          "seitdem"
+        ],
+        "falsch": [
+          {
+            "antwort": "nach",
+            "hinweis": "«nach» ist eine Präposition und steht vor einem Nomen (nach dem Aufstellen). Einen Nebensatz leitet «nachdem» ein."
+          },
+          {
+            "antwort": "bevor",
+            "hinweis": "Die Reihenfolge stimmt nicht: Zuerst wurde das Zelt aufgestellt, dann durften die Kinder baden."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Der Junge, ______ Hund entlaufen war, hängte im ganzen Quartier Zettel auf.",
+        "format": "text_liste",
+        "loesung": "dessen",
+        "falsch": [
+          {
+            "antwort": "deren",
+            "hinweis": "«deren» bezieht sich auf ein weibliches Nomen oder auf die Mehrzahl. «Der Junge» ist männlich: dessen."
+          },
+          {
+            "antwort": "dem",
+            "hinweis": "Der Hund gehört dem Jungen. Im Relativsatz drückt das der Genitiv aus: dessen Hund."
+          },
+          {
+            "antwort": "sein",
+            "hinweis": "«sein» kann keinen Relativsatz einleiten. Es braucht das Relativpronomen im Genitiv: dessen."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "______ seiner Höhenangst kletterte Jonas bis auf die oberste Plattform des Turms.",
+        "format": "text_liste",
+        "loesung": "Trotz",
+        "akzeptiert": [
+          "Ungeachtet"
+        ],
+        "falsch": [
+          {
+            "antwort": "Obwohl",
+            "hinweis": "«Obwohl» leitet einen Nebensatz mit Verb ein (obwohl er Höhenangst hatte). Vor einem Nomen steht die Präposition «trotz»."
+          },
+          {
+            "antwort": "Wegen",
+            "hinweis": "Die Höhenangst ist kein Grund zum Klettern, sondern ein Gegengrund: trotz."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Wir mussten das Fussballspiel abbrechen, ______ es zog ein heftiges Gewitter auf.",
+        "format": "text_liste",
+        "loesung": "denn",
+        "falsch": [
+          {
+            "antwort": "weil",
+            "hinweis": "Nach «weil» steht das Verb am Schluss (weil ein Gewitter aufzog). Hier steht «zog» an zweiter Stelle, also «denn»."
+          },
+          {
+            "antwort": "da",
+            "hinweis": "Nach «da» steht das Verb am Schluss (da ein Gewitter aufzog). Hier steht «zog» an zweiter Stelle, also «denn»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Im verlassenen Haus gab es weder Strom ______ fliessendes Wasser.",
+        "format": "text_liste",
+        "loesung": "noch",
+        "falsch": [
+          {
+            "antwort": "oder",
+            "hinweis": "Zu «weder» gehört als Gegenstück «noch»."
+          },
+          {
+            "antwort": "und",
+            "hinweis": "Zu «weder» gehört als Gegenstück «noch»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Achte auf die Stellung des Verbs nach der Lücke. a) «aufgestellt hatten» steht am Schluss und nennt, was vorher geschah: **nachdem** (auch «als»). «nach» allein ist eine Präposition (nach dem Aufstellen).",
+      "d) Nach der Lücke folgt ein Hauptsatz, das Verb «zog» steht an zweiter Stelle: **denn**. Nach «weil» oder «da» stünde das Verb am Schluss (weil ein Gewitter aufzog).",
+      "b) Der Hund gehört dem Jungen: Relativpronomen im Genitiv, bei einem männlichen Nomen **dessen**. c) Die Höhenangst ist ein Gegengrund, und es folgt ein Nomen, kein Nebensatz: Präposition **Trotz**.",
+      "e) Zu «weder» gehört **noch**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-04",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Mia war schon hellwach, lange ______ der Wecker klingelte.",
+        "format": "text_liste",
+        "loesung": "bevor",
+        "akzeptiert": [
+          "ehe"
+        ],
+        "falsch": [
+          {
+            "antwort": "nachdem",
+            "hinweis": "«schon» zeigt: Mia war früher wach, als der Wecker klingelte. Dazu passt «bevor»."
+          },
+          {
+            "antwort": "vor",
+            "hinweis": "«vor» ist eine Präposition und steht vor einem Nomen (vor dem Klingeln). Einen Nebensatz leitet «bevor» ein."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Pack bitte alles ein, ______ du für das Lager brauchst.",
+        "format": "text_liste",
+        "loesung": "was",
+        "falsch": [
+          {
+            "antwort": "das",
+            "hinweis": "Nach «alles», «etwas» und «nichts» beginnt der Relativsatz mit «was»."
+          },
+          {
+            "antwort": "dass",
+            "hinweis": "«dass» ist eine Konjunktion. Hier braucht es ein Relativpronomen, und nach «alles» heisst es «was»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Die Bergsteiger waren ______ die Hilfe des Rettungsdienstes angewiesen.",
+        "format": "text_liste",
+        "loesung": "auf",
+        "falsch": [
+          {
+            "antwort": "an",
+            "hinweis": "Es heisst «auf etwas angewiesen sein»."
+          },
+          {
+            "antwort": "von",
+            "hinweis": "«von» verlangt den Dativ (abhängig von der Hilfe). Es heisst «auf etwas angewiesen sein»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Meine Schwester liest am liebsten Krimis, ______ ich mich eher für Sachbücher begeistere.",
+        "format": "text_liste",
+        "loesung": "während",
+        "akzeptiert": [
+          "wohingegen",
+          "wogegen",
+          "indes",
+          "indessen"
+        ],
+        "falsch": [
+          {
+            "antwort": "aber",
+            "hinweis": "Nach «aber» stünde das Verb an zweiter Stelle (aber ich begeistere mich …). Hier steht es am Schluss, es braucht also ein Wort, das einen Nebensatz einleitet."
+          },
+          {
+            "antwort": "hingegen",
+            "hinweis": "«hingegen» leitet keinen Nebensatz ein. Das Verb steht hier am Schluss, dazu passt «während» oder «wohingegen»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Die Wanderung dauerte viel länger, ______ wir gedacht hatten.",
+        "format": "text_liste",
+        "loesung": "als",
+        "falsch": [
+          {
+            "antwort": "wie",
+            "hinweis": "Nach einer Steigerungsform wie «länger» steht «als». «wie» steht bei Gleichheit (so lang wie)."
+          },
+          {
+            "antwort": "als wie",
+            "hinweis": "Das sind zwei Wörter, und «als wie» ist falsch. Nach «länger» steht nur «als»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Mia war wach, und erst danach klingelte der Wecker: **bevor** (auch «ehe»). «vor» allein steht vor einem Nomen (vor dem Klingeln).",
+      "d) Die beiden Teilsätze bilden einen Gegensatz, und das Verb «begeistere» steht am Schluss. Es braucht also ein Wort, das einen Nebensatz einleitet: **während** (auch «wohingegen»). Nach «aber» stünde das Verb an zweiter Stelle.",
+      "b) Nach «alles», «etwas» und «nichts» beginnt der Relativsatz mit **was**. c) Es heisst «**auf** etwas angewiesen sein».",
+      "e) Nach einer Steigerungsform wie «länger» steht **als**, nicht «wie»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-05",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Nebel war so dicht, ______ wir die andere Strassenseite kaum erkennen konnten.",
+        "format": "text_liste",
+        "loesung": "dass",
+        "falsch": [
+          {
+            "antwort": "das",
+            "hinweis": "«das» mit einem s ist Artikel oder Pronomen. Die Konjunktion, die den Nebensatz einleitet, schreibt man mit zwei s: dass."
+          },
+          {
+            "antwort": "sodass",
+            "hinweis": "Das «so» steht schon im Hauptsatz (so dicht). Darum folgt nur noch «dass»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Die Zwillinge, ______ Eltern eine Bäckerei führen, bringen oft frische Gipfeli mit.",
+        "format": "text_liste",
+        "loesung": "deren",
+        "falsch": [
+          {
+            "antwort": "dessen",
+            "hinweis": "«dessen» bezieht sich auf ein einzelnes männliches oder sächliches Nomen. «Die Zwillinge» stehen in der Mehrzahl: deren."
+          },
+          {
+            "antwort": "denen",
+            "hinweis": "«denen» ist Dativ. Die Eltern gehören zu den Zwillingen, das drückt der Genitiv aus: deren Eltern."
+          },
+          {
+            "antwort": "ihre",
+            "hinweis": "«ihre» kann keinen Relativsatz einleiten. Es braucht das Relativpronomen im Genitiv: deren."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "______ weniger Minuten war der ganze Kuchen aufgegessen.",
+        "format": "text_liste",
+        "loesung": "Innerhalb",
+        "akzeptiert": [
+          "Binnen",
+          "Innert"
+        ],
+        "falsch": [
+          {
+            "antwort": "In",
+            "hinweis": "«In» verlangt den Dativ (in wenigen Minuten). «weniger Minuten» ist Genitiv, dazu passt «innerhalb»."
+          },
+          {
+            "antwort": "Nach",
+            "hinweis": "«Nach» verlangt den Dativ (nach wenigen Minuten). «weniger Minuten» ist Genitiv, dazu passt «innerhalb»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Ich weiss noch nicht, ______ ich am Samstag ins Training gehe oder zu Hause bleibe.",
+        "format": "text_liste",
+        "loesung": "ob",
+        "falsch": [
+          {
+            "antwort": "dass",
+            "hinweis": "Wer etwas nicht weiss, stellt sich eine Frage. Eine indirekte Frage mit «… oder …» beginnt mit «ob»."
+          },
+          {
+            "antwort": "wenn",
+            "hinweis": "«wenn» nennt eine Bedingung. Hier steht eine indirekte Frage, sie beginnt mit «ob»."
+          },
+          {
+            "antwort": "falls",
+            "hinweis": "«falls» nennt eine Bedingung. Hier steht eine indirekte Frage, sie beginnt mit «ob»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "______ kommst du jetzt mit, oder du wartest hier auf uns.",
+        "format": "text_liste",
+        "loesung": "Entweder",
+        "falsch": [
+          {
+            "antwort": "Weder",
+            "hinweis": "Zu «weder» gehört «noch». Zu «oder» gehört «entweder»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "Einige Wörter treten als Paar auf. a) «so dicht, **dass** …»: die Konjunktion mit zwei s. e) Zu «oder» gehört **Entweder**.",
+      "b) Die Eltern gehören zu den Zwillingen: Relativpronomen im Genitiv, in der Mehrzahl **deren**.",
+      "c) «weniger Minuten» ist Genitiv, gemeint ist eine Zeitspanne: **Innerhalb** (auch «binnen», «innert»). «In» verlangt den Dativ (in wenigen Minuten).",
+      "d) Wer etwas nicht weiss, stellt sich eine Frage. Eine indirekte Frage mit «… oder …» beginnt mit **ob**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-06",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Baum, unter ______ Ästen wir Schatten fanden, ist über hundert Jahre alt.",
+        "format": "text_liste",
+        "loesung": "dessen",
+        "falsch": [
+          {
+            "antwort": "dem",
+            "hinweis": "Die Äste gehören zum Baum. Das drückt der Genitiv aus: unter dessen Ästen."
+          },
+          {
+            "antwort": "deren",
+            "hinweis": "«deren» bezieht sich auf ein weibliches Nomen oder auf die Mehrzahl. «Der Baum» ist männlich: dessen."
+          },
+          {
+            "antwort": "seinen",
+            "hinweis": "«seinen» kann keinen Relativsatz einleiten. Es braucht das Relativpronomen im Genitiv: dessen."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Mein Bruder tat so, ______ hätte er die Frage nicht gehört.",
+        "format": "text_liste",
+        "loesung": "als",
+        "falsch": [
+          {
+            "antwort": "als ob",
+            "hinweis": "Das sind zwei Wörter. Nach «als ob» stünde das Verb zudem am Schluss (als ob er die Frage nicht gehört hätte)."
+          },
+          {
+            "antwort": "ob",
+            "hinweis": "Nach «so tun» folgt ein Vergleich. Steht das Verb gleich nach der Lücke, heisst es «als»."
+          },
+          {
+            "antwort": "wie",
+            "hinweis": "Nach «so tun» folgt «als» oder «als ob», nicht «wie»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Fremden ______ ist unsere Katze sehr misstrauisch.",
+        "format": "text_liste",
+        "loesung": "gegenüber",
+        "falsch": [
+          {
+            "antwort": "gegen",
+            "hinweis": "«gegen» steht vor dem Nomen und verlangt den Akkusativ. Hinter dem Dativ «Fremden» steht «gegenüber»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Es hatte die ganze Nacht geschneit, ______ am Morgen kein einziger Bus fuhr.",
+        "format": "text_liste",
+        "loesung": "sodass",
+        "akzeptiert": [
+          "weshalb",
+          "weswegen",
+          "wodurch",
+          "worauf",
+          "woraufhin"
+        ],
+        "toleriert": [
+          "so dass"
+        ],
+        "falsch": [
+          {
+            "antwort": "weil",
+            "hinweis": "Ursache und Folge sind vertauscht: Der Schnee ist der Grund, dass kein Bus fuhr."
+          },
+          {
+            "antwort": "damit",
+            "hinweis": "«damit» nennt eine Absicht. Hier geht es um eine Folge: sodass."
+          },
+          {
+            "antwort": "deshalb",
+            "hinweis": "Nach «deshalb» stünde das Verb an zweiter Stelle (deshalb fuhr kein Bus). Hier steht es am Schluss."
+          },
+          {
+            "antwort": "darum",
+            "hinweis": "Nach «darum» stünde das Verb an zweiter Stelle (darum fuhr kein Bus). Hier steht es am Schluss."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Es gibt nichts, ______ ich mich lieber erinnere als an unser Klassenlager.",
+        "format": "text_liste",
+        "loesung": "woran",
+        "falsch": [
+          {
+            "antwort": "an das",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          },
+          {
+            "antwort": "an was",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          },
+          {
+            "antwort": "was",
+            "hinweis": "Es heisst «sich an etwas erinnern». Aus «an» und «was» wird ein einziges Wort: woran."
+          },
+          {
+            "antwort": "wo",
+            "hinweis": "Es heisst «sich an etwas erinnern». Aus «an» und «was» wird ein einziges Wort: woran."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Die Äste gehören zum Baum. Auch nach einer Präposition steht dafür das Relativpronomen im Genitiv: «unter **dessen** Ästen».",
+      "b) Nach «so tun» folgt ein Vergleich, der nicht zutrifft. Steht das Verb gleich nach der Lücke («hätte»), genügt **als**. Mit «als ob» stünde das Verb am Schluss (als ob er die Frage nicht gehört hätte).",
+      "c) **gegenüber** verlangt den Dativ und kann hinter dem Nomen stehen: «Fremden gegenüber». d) Der Schnee hat eine Folge, und das Verb «fuhr» steht am Schluss: **sodass** (auch «weshalb»).",
+      "e) Es heisst «sich **an** etwas erinnern». Nach «nichts» wird aus «an» und «was» ein einziges Wort: **woran**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-07",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Leo kam zu spät ins Training, ______ sein Velo einen platten Reifen hatte.",
+        "format": "text_liste",
+        "loesung": "weil",
+        "akzeptiert": [
+          "da"
+        ],
+        "toleriert": [
+          "zumal"
+        ],
+        "falsch": [
+          {
+            "antwort": "denn",
+            "hinweis": "Nach «denn» stünde das Verb an zweiter Stelle (denn sein Velo hatte …). Hier steht «hatte» am Schluss, also «weil»."
+          },
+          {
+            "antwort": "wegen",
+            "hinweis": "«wegen» ist eine Präposition und steht vor einem Nomen (wegen des platten Reifens). Einen Nebensatz leitet «weil» ein."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Der Lehrer, ______ wir die gelungene Aufführung verdanken, bekam einen Blumenstrauss.",
+        "format": "text_liste",
+        "loesung": "dem",
+        "akzeptiert": [
+          "welchem"
+        ],
+        "falsch": [
+          {
+            "antwort": "den",
+            "hinweis": "«verdanken» verlangt für die Person den Dativ (wem?): dem."
+          },
+          {
+            "antwort": "dessen",
+            "hinweis": "Gefragt ist nicht der Besitz, sondern: Wem verdanken wir die Aufführung? Dativ: dem."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "______ dem Wetterbericht soll es am Wochenende schneien.",
+        "format": "text_liste",
+        "loesung": "Laut",
+        "akzeptiert": [
+          "Gemäss",
+          "Nach"
+        ],
+        "falsch": [
+          {
+            "antwort": "Zufolge",
+            "hinweis": "«zufolge» steht hinter dem Nomen (dem Wetterbericht zufolge). Vor dem Nomen steht «laut» oder «gemäss»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "______ höher wir stiegen, desto dünner wurde die Luft.",
+        "format": "text_liste",
+        "loesung": "Je",
+        "falsch": [
+          {
+            "antwort": "Umso",
+            "hinweis": "Zu «desto» gehört als Gegenstück «je»."
+          },
+          {
+            "antwort": "Desto",
+            "hinweis": "«desto» steht im zweiten Teil. Der erste Teil beginnt mit «je»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Wir mussten so lange unter dem Vordach warten, ______ der Regen nachliess.",
+        "format": "text_liste",
+        "loesung": "bis",
+        "falsch": [
+          {
+            "antwort": "als",
+            "hinweis": "Gemeint ist das Ende des Wartens. Zu «so lange» gehört «bis»."
+          },
+          {
+            "antwort": "dass",
+            "hinweis": "Gemeint ist das Ende des Wartens. Zu «so lange» gehört «bis»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Der platte Reifen ist der Grund, und das Verb «hatte» steht am Schluss: **weil** (auch «da»). Nach «denn» stünde das Verb an zweiter Stelle.",
+      "b) «verdanken» verlangt den Dativ (wem?), «der Lehrer» ist männlich: **dem**. c) Wer sagt, woher eine Auskunft stammt, braucht **Laut** (auch «gemäss», «nach»). «zufolge» steht hinter dem Nomen.",
+      "d) Zu «desto» gehört **Je**. e) Zu «so lange» gehört **bis**: Es nennt das Ende des Wartens."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-08",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Erst ______ wir in das neue Haus gezogen sind, habe ich ein eigenes Zimmer.",
+        "format": "text_liste",
+        "loesung": "seit",
+        "akzeptiert": [
+          "seitdem"
+        ],
+        "toleriert": [
+          "nachdem"
+        ],
+        "falsch": [
+          {
+            "antwort": "seid",
+            "hinweis": "«seid» mit d ist eine Form von «sein» (ihr seid). Die Zeitangabe schreibt man mit t: seit."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Weisst du, ______ ich gestern im Tram getroffen habe?",
+        "format": "text_liste",
+        "loesung": "wen",
+        "falsch": [
+          {
+            "antwort": "wem",
+            "hinweis": "«treffen» verlangt den Akkusativ: Wen habe ich getroffen?"
+          },
+          {
+            "antwort": "wer",
+            "hinweis": "«ich» ist schon das Subjekt. Gefragt ist das Akkusativobjekt: wen."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "______ eines Geschenks wünschte sich die Grossmutter einen gemeinsamen Ausflug.",
+        "format": "text_liste",
+        "loesung": "Statt",
+        "akzeptiert": [
+          "Anstatt",
+          "Anstelle"
+        ],
+        "falsch": [
+          {
+            "antwort": "An Stelle",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Die neue Mitschülerin spricht nicht nur Deutsch, ______ auch Spanisch und Portugiesisch.",
+        "format": "text_liste",
+        "loesung": "sondern",
+        "falsch": [
+          {
+            "antwort": "aber",
+            "hinweis": "Zu «nicht nur» gehört als Gegenstück «sondern auch»."
+          },
+          {
+            "antwort": "und",
+            "hinweis": "Zu «nicht nur» gehört als Gegenstück «sondern auch»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Süssigkeiten sind das Einzige, ______ mein kleiner Bruder nicht verzichten kann.",
+        "format": "text_liste",
+        "loesung": "worauf",
+        "falsch": [
+          {
+            "antwort": "auf das",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          },
+          {
+            "antwort": "auf was",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          },
+          {
+            "antwort": "was",
+            "hinweis": "Es heisst «auf etwas verzichten». Aus «auf» und «was» wird ein einziges Wort: worauf."
+          },
+          {
+            "antwort": "wo",
+            "hinweis": "Es heisst «auf etwas verzichten». Aus «auf» und «was» wird ein einziges Wort: worauf."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Der Zustand begann mit dem Umzug und dauert bis heute: **seit** (auch «seitdem»). «seid» mit d ist eine Form von «sein» (ihr seid).",
+      "b) «treffen» verlangt den Akkusativ: **wen** habe ich getroffen? c) «eines Geschenks» ist Genitiv, und der Ausflug ersetzt das Geschenk: **Statt** (auch «anstatt», «anstelle»).",
+      "d) Zu «nicht nur» gehört «**sondern** auch». e) Es heisst «**auf** etwas verzichten». Nach «das Einzige» wird aus «auf» und «was» ein einziges Wort: **worauf**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-09",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Das Rätsel war zwar schwierig, ______ Tim gab nicht auf.",
+        "format": "text_liste",
+        "loesung": "aber",
+        "akzeptiert": [
+          "doch",
+          "jedoch"
+        ],
+        "toleriert": [
+          "allein"
+        ],
+        "falsch": [
+          {
+            "antwort": "trotzdem",
+            "hinweis": "Nach «trotzdem» käme zuerst das Verb (trotzdem gab Tim nicht auf). Hier steht zuerst «Tim», dazu passt «aber»."
+          },
+          {
+            "antwort": "dennoch",
+            "hinweis": "Nach «dennoch» käme zuerst das Verb (dennoch gab Tim nicht auf). Hier steht zuerst «Tim», dazu passt «aber»."
+          },
+          {
+            "antwort": "sondern",
+            "hinweis": "«sondern» steht nur nach einer Verneinung (nicht …, sondern …)."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Das ist das Haus, in ______ meine Grossmutter aufgewachsen ist.",
+        "format": "text_liste",
+        "loesung": "dem",
+        "akzeptiert": [
+          "welchem"
+        ],
+        "falsch": [
+          {
+            "antwort": "das",
+            "hinweis": "Wo ist sie aufgewachsen? Auf die Frage «wo?» verlangt «in» den Dativ: in dem."
+          },
+          {
+            "antwort": "wo",
+            "hinweis": "Nach der Präposition «in» steht das Relativpronomen: in dem."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Alle Kinder der Klasse ______ einem kamen mit auf die Schulreise.",
+        "format": "text_liste",
+        "loesung": "ausser",
+        "falsch": [
+          {
+            "antwort": "ohne",
+            "hinweis": "«ohne» verlangt den Akkusativ (ohne einen). «einem» ist Dativ, dazu passt «ausser»."
+          },
+          {
+            "antwort": "bis auf",
+            "hinweis": "Das sind zwei Wörter, und «bis auf» verlangt den Akkusativ (bis auf einen)."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Rate mal, ______ ich heute auf dem Schulweg begegnet bin!",
+        "format": "text_liste",
+        "loesung": "wem",
+        "falsch": [
+          {
+            "antwort": "wen",
+            "hinweis": "«begegnen» verlangt den Dativ: Wem bin ich begegnet?"
+          },
+          {
+            "antwort": "wer",
+            "hinweis": "«ich» ist schon das Subjekt. «begegnen» verlangt den Dativ: wem."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Der Streit zwischen den Nachbarn einerseits und der Gemeinde ______ dauerte mehrere Jahre.",
+        "format": "text_liste",
+        "loesung": "andererseits",
+        "akzeptiert": [
+          "anderseits",
+          "andrerseits"
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Nach «zwar» folgt ein Gegensatz. Nach der Lücke steht «Tim gab …», also zuerst das Subjekt und dann das Verb: **aber** (auch «doch», «jedoch»). Nach «trotzdem» käme zuerst das Verb (trotzdem gab Tim nicht auf).",
+      "b) Wo ist sie aufgewachsen? «in» verlangt hier den Dativ, «das Haus» ist sächlich: «in **dem**». c) «einem» ist Dativ, dazu passt **ausser** («ohne» verlangt den Akkusativ: ohne einen).",
+      "d) «begegnen» verlangt den Dativ: **wem** bin ich begegnet? e) Zu «einerseits» gehört **andererseits**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-10",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Die Lehrerin achtet streng ______, dass alle pünktlich im Zimmer sind.",
+        "format": "text_liste",
+        "loesung": "darauf",
+        "falsch": [
+          {
+            "antwort": "auf",
+            "hinweis": "Es heisst «auf etwas achten». Vor einem dass-Satz wird aus «auf» das Wort «darauf»."
+          },
+          {
+            "antwort": "dafür",
+            "hinweis": "Es heisst «auf etwas achten», darum «darauf». («dafür» gehört zu «für etwas sorgen».)"
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Der Hauswart wollte wissen, ______ Velo vor dem Notausgang stand.",
+        "format": "text_liste",
+        "loesung": "wessen",
+        "akzeptiert": [
+          "welches"
+        ],
+        "falsch": [
+          {
+            "antwort": "wem",
+            "hinweis": "Nach dem Besitzer fragst du mit «wessen» (Genitiv), nicht mit «wem»."
+          },
+          {
+            "antwort": "wer",
+            "hinweis": "Nach dem Besitzer fragst du mit «wessen» (Genitiv)."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Grossvater erzählt gern ______ seiner Kindheit auf dem Bauernhof.",
+        "format": "text_liste",
+        "loesung": "von",
+        "akzeptiert": [
+          "aus"
+        ],
+        "falsch": [
+          {
+            "antwort": "über",
+            "hinweis": "«über» verlangt hier den Akkusativ (über seine Kindheit). «seiner Kindheit» ist Dativ, dazu passt «von»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Selbst ______ es in Strömen regnet, geht unser Nachbar jeden Morgen joggen.",
+        "format": "text_liste",
+        "loesung": "wenn",
+        "falsch": [
+          {
+            "antwort": "obwohl",
+            "hinweis": "«selbst obwohl» gibt es nicht. Es heisst «selbst wenn» oder nur «obwohl»."
+          },
+          {
+            "antwort": "falls",
+            "hinweis": "Es heisst «selbst wenn»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Der neue Schüler ist fast ______ gross wie unser Lehrer.",
+        "format": "text_liste",
+        "loesung": "so",
+        "akzeptiert": [
+          "ebenso",
+          "genauso",
+          "gleich"
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Es heisst «**auf** etwas achten». Folgt ein dass-Satz, wird daraus **darauf**. c) «von etwas erzählen»: **von** (auch «aus seiner Kindheit»). «über» verlangt den Akkusativ (über seine Kindheit).",
+      "b) Nach dem Besitzer fragst du mit **wessen** (möglich ist auch «welches Velo»).",
+      "d) Der Nachbar joggt sogar bei Regen: «selbst **wenn**». e) Zu «wie» gehört im Vergleich **so** (auch «ebenso», «genauso», «gleich»): «so gross wie», aber «grösser als»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-11",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "______ des Hinweises einer Spaziergängerin fand die Polizei den entlaufenen Hund.",
+        "format": "text_liste",
+        "loesung": "Dank",
+        "akzeptiert": [
+          "Aufgrund",
+          "Wegen",
+          "Infolge",
+          "Anhand",
+          "Mithilfe",
+          "Mittels"
+        ],
+        "falsch": [
+          {
+            "antwort": "Durch",
+            "hinweis": "«Durch» verlangt den Akkusativ (durch den Hinweis). Nach der Lücke steht der Genitiv «des Hinweises»."
+          },
+          {
+            "antwort": "Mit",
+            "hinweis": "«Mit» verlangt den Dativ (mit dem Hinweis). Nach der Lücke steht der Genitiv «des Hinweises»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Mia schlich aus dem Zimmer, ohne ______ ihre kleine Schwester aufwachte.",
+        "format": "text_liste",
+        "loesung": "dass",
+        "falsch": [
+          {
+            "antwort": "das",
+            "hinweis": "«das» mit einem s ist Artikel oder Pronomen. Die Konjunktion, die den Nebensatz einleitet, schreibt man mit zwei s: dass."
+          },
+          {
+            "antwort": "zu",
+            "hinweis": "«ohne … zu» steht mit der Grundform (ohne sie zu wecken). Hier folgt ein Nebensatz mit eigenem Subjekt: ohne dass."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Weisst du, ______ sich deine Schwester zurzeit interessiert?",
+        "format": "text_liste",
+        "loesung": "wofür",
+        "falsch": [
+          {
+            "antwort": "für was",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          },
+          {
+            "antwort": "was",
+            "hinweis": "Es heisst «sich für etwas interessieren». Aus «für» und «was» wird ein einziges Wort: wofür."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "______ es regnet oder schneit, unser Hund will jeden Morgen nach draussen.",
+        "format": "text_liste",
+        "loesung": "Ob",
+        "falsch": [
+          {
+            "antwort": "Wenn",
+            "hinweis": "Nach einem wenn-Satz müsste der Hauptsatz mit dem Verb beginnen (… will unser Hund nach draussen). «Ob … oder …» bedeutet: Es spielt keine Rolle."
+          },
+          {
+            "antwort": "Egal",
+            "hinweis": "Es fehlt die Konjunktion: «Egal, ob …» wären zwei Wörter. Es genügt «Ob»."
+          },
+          {
+            "antwort": "Egal ob",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Die Zuschauer warteten gespannt ______ den Auftritt des Zauberers.",
+        "format": "text_liste",
+        "loesung": "auf",
+        "falsch": [
+          {
+            "antwort": "für",
+            "hinweis": "Es heisst «auf etwas warten»."
+          },
+          {
+            "antwort": "an",
+            "hinweis": "Es heisst «auf etwas warten»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Der Hinweis hat geholfen, und «des Hinweises» ist Genitiv: **Dank** (auch «aufgrund», «wegen»). «Durch» verlangt den Akkusativ, «mit» den Dativ.",
+      "b) Nach «ohne» folgt hier ein Nebensatz mit eigenem Subjekt («ihre kleine Schwester») und dem Verb am Schluss: «ohne **dass**».",
+      "c) Es heisst «sich **für** etwas interessieren». In der Frage wird daraus ein einziges Wort: **wofür**. e) Es heisst «**auf** etwas warten».",
+      "d) «**Ob** … oder …» bedeutet: Es spielt keine Rolle, welches von beiden zutrifft."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-05-12",
+    "fach": "deutsch",
+    "thema": "D5",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "Setze **ein einziges**, passendes Wort in die Lücke.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Es ist heute viel zu kalt, als ______ wir draussen essen könnten.",
+        "format": "text_liste",
+        "loesung": "dass",
+        "falsch": [
+          {
+            "antwort": "das",
+            "hinweis": "«das» mit einem s ist Artikel oder Pronomen. Die Konjunktion, die den Nebensatz einleitet, schreibt man mit zwei s: dass."
+          },
+          {
+            "antwort": "ob",
+            "hinweis": "«als ob» leitet einen Vergleich ein (Er tut, als ob …). Zu «zu kalt» gehört «als dass»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "b",
+        "frage": "Wer zu spät kommt, ______ bleibt nur noch ein Platz in der hintersten Reihe.",
+        "format": "text_liste",
+        "loesung": "dem",
+        "toleriert": [
+          "demjenigen"
+        ],
+        "falsch": [
+          {
+            "antwort": "der",
+            "hinweis": "Wem bleibt ein Platz? «bleiben» verlangt hier den Dativ: dem."
+          },
+          {
+            "antwort": "den",
+            "hinweis": "Wem bleibt ein Platz? «bleiben» verlangt hier den Dativ: dem."
+          },
+          {
+            "antwort": "ihm",
+            "hinweis": "Auf «wer» antwortet im Hauptsatz ein Wort mit d: Wer …, der / den / dem … Hier im Dativ: dem."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "c",
+        "frage": "Die ganze Klasse bemühte sich ______ eine friedliche Lösung.",
+        "format": "text_liste",
+        "loesung": "um",
+        "falsch": [
+          {
+            "antwort": "für",
+            "hinweis": "Es heisst «sich um etwas bemühen»."
+          },
+          {
+            "antwort": "auf",
+            "hinweis": "Es heisst «sich um etwas bemühen»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "d",
+        "frage": "Von nächster Woche ______ beginnt der Unterricht eine halbe Stunde früher.",
+        "format": "text_liste",
+        "loesung": "an",
+        "toleriert": [
+          "ab"
+        ],
+        "falsch": [
+          {
+            "antwort": "aus",
+            "hinweis": "«von … aus» nennt einen Ort (vom Fenster aus). Bei der Zeit heisst es «von … an»."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      },
+      {
+        "id": "e",
+        "frage": "Die Störche kehren jedes Jahr dorthin zurück, ______ sie gekommen sind.",
+        "format": "text_liste",
+        "loesung": "woher",
+        "falsch": [
+          {
+            "antwort": "wo",
+            "hinweis": "«kommen» fragt nach der Herkunft: woher."
+          },
+          {
+            "antwort": "wohin",
+            "hinweis": "«wohin» fragt nach dem Ziel. «kommen» fragt nach der Herkunft: woher."
+          },
+          {
+            "antwort": "von wo",
+            "hinweis": "Das sind zwei Wörter, verlangt ist ein einziges."
+          }
+        ],
+        "grossKlein": "ignorieren"
+      }
+    ],
+    "loesungsweg": [
+      "a) Zu «zu kalt» gehört hier «als **dass**»: Ein Nebensatz mit eigenem Subjekt («wir») braucht die Konjunktion mit zwei s.",
+      "b) Wem bleibt ein Platz? «bleiben» verlangt hier den Dativ. Auf «Wer …» antwortet im Hauptsatz ein Wort mit d, im Dativ **dem**. e) «kommen» fragt nach der Herkunft: **woher**.",
+      "c) Es heisst «sich **um** etwas bemühen». d) Bei der Zeit heisst es «von … **an**»."
+    ],
+    "geprueft": false
+  }
+]

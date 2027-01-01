@@ -110,7 +110,7 @@ Eine abgebrochene Einheit wird am selben Tag an derselben Stelle fortgesetzt.
 ### Auswahl der Aufgaben
 
 - **Wiederholung:** Leitner-System mit Abständen 1, 3, 7 und 14 Tage. Richtig gelöst rückt ein Fach vor, falsch gelöst geht zurück ins erste Fach. "Teilweise" bleibt im Fach.
-- **Pro Tag:** höchstens zwei fällige Wiederholungen, der Rest sind neue Aufgaben. Mathe 1 und Mathe 2 stammen aus verschiedenen Themen, die drei Deutsch-Sets aus verschiedenen Typen.
+- **Pro Tag:** höchstens zwei fällige Wiederholungen, der Rest sind neue Aufgaben. Mathe 1 und Mathe 2 stammen aus verschiedenen Themen, die zwei Deutsch-Sets aus verschiedenen Typen.
 - **Phasen:** Bis 14. Februar neue Themen in aufsteigender Schwierigkeit. Ab 15. Februar nur noch Wiederholung der Schwachstellen und gemischte Aufgaben auf Prüfungsniveau.
 - **Reihenfolge der Jahrgänge:** Alle Jahrgänge werden von Anfang an gemischt. Es wird kein Jahrgang zurückgehalten.
 
@@ -142,26 +142,39 @@ An der Prüfung gibt ein richtiges Resultat ohne verständlichen Lösungsweg 0 P
 
 ## 7. Aufgabenpool und Varianten
 
-Bei täglicher Nutzung braucht es bis zur Prüfung rund 70 Prüfungsaufgaben und 70 Kurzaufgaben in Mathematik sowie rund 200 Deutsch-Sets. Der Originalpool (60 Mathe-Aufgaben, 39 Deutsch-Aufgaben) reicht dafür nicht.
+Eine Tageseinheit braucht eine Prüfungsaufgabe, eine Kurzaufgabe und zwei Deutsch-Sets. Vom Jahresende bis zur Prüfung sind das rund 70 Prüfungsaufgaben, 70 Kurzaufgaben und 135 Deutsch-Sets; Wiederholungen senken den Bedarf an neuen Aufgaben etwas. Der Originalpool (61 Mathe-Aufgaben, davon 13 Kurzaufgaben, und 36 Deutsch-Aufgaben) reicht dafür nicht.
+
+| Pool | Originale | dazu | Total |
+|---|---|---|---|
+| Prüfungsaufgaben Mathematik | 48 | 74 Varianten | 122 |
+| Kurzaufgaben Mathematik | 13 | 65 Varianten | 78 |
+| Deutsch-Sets | 36 | 100 im Zusatzpool | 136 |
+
+**Reihenfolge:** Neue Aufgaben kommen in Runden. Zuerst alle Originale, dann die ersten Varianten und der Zusatzpool, dann die zweiten Varianten und so weiter. So ist keine Variante an der Reihe, solange es im selben Topf noch ein Original gibt.
 
 ### Mathematik: parametrisierte Vorlagen
 
-- Für jede geeignete Originalaufgabe entsteht eine Generatorfunktion: Sie erhält einen Startwert (Seed) und liefert Aufgabentext, Resultat und Lösungsweg.
+- Für jede geeignete Originalaufgabe gibt es eine Vorlage (`src/generatoren/vorlagen/mathe-JJJJ.ts`): Sie zieht mit einem Startwert (Seed) neue Zahlen und liefert Aufgabentext, Resultat und Lösungsweg.
 - Randbedingungen sichern "schöne" Resultate (ganze Zahlen, endliche Dezimalzahlen, plausible Grössen).
-- Test für jede Vorlage: Mit den Originalzahlen muss das offizielle Resultat herauskommen.
-- Aufgaben, die sich nicht sinnvoll parametrisieren lassen (z.B. Rechenquadrate mit Zusatzbedingungen), bleiben Einzelstücke.
+- Test für jede Vorlage: Mit den Originalzahlen muss wörtlich die Originalaufgabe mit dem offiziellen Resultat herauskommen. Dazu 60 Startwerte, deren Aufgaben gültig sein müssen.
+- Die Varianten entstehen beim Start der App aus festen Startwerten und sind darum auf jedem Gerät dieselben. Sie heissen `m-2012-04-v1`, `-v2` und so weiter, tragen `quelle.art: "variante"` und gelten als freigegeben, weil ihre Resultate nachgerechnet sind. Im Prüfmodus lassen sie sich einzeln sperren.
+- Anzahl: fünf Varianten pro Kurzaufgabe und pro Aufgabe aus M1 bis M3, sonst zwei. Lässt eine Vorlage nur wenige verschiedene Aufgaben zu, sind es weniger.
+- 50 der 61 Originalaufgaben haben eine Vorlage, daraus entstehen 139 Varianten. `npm run varianten -- m-2012-04` zeigt die Varianten einer Aufgabe, `scripts/VORLAGEN.md` beschreibt, wie eine Vorlage entsteht.
+- Einzelstücke bleiben Aufgaben, die sich nicht sinnvoll parametrisieren lassen: Rechenquadrate und Zahlenrätsel mit Zusatzbedingungen sowie Aufgaben, deren Zahlen im Bild stehen. Das trifft vor allem M12. Gezeichnete Skizzen (SVG) mit neuen Zahlen gibt es in V1 nicht.
 
 ### Deutsch: geprüfter Zusatzpool
 
-- Zusätzliche Items pro Typ werden beim Bauen erzeugt und als Daten abgelegt, nicht zur Laufzeit.
-- D2 und D3 (Verbformen) aus einer Verbtabelle mit rund 80 häufigen, vor allem unregelmässigen Verben.
-- D1, D5, D8, D9, D10 als neue Sätze im Stil der Originale, mit vollständiger Antwortliste.
+- Die zusätzlichen Sets liegen als Daten in `src/daten/zusatz/deutsch-dNN.json` und entstehen nicht zur Laufzeit. Sie heissen `dz-NN-MM` (Typ, Laufnummer).
+- D2 und D3 (Verbformen) aus einer Verbtabelle (`src/daten/verben.json`) mit 84 häufigen, vor allem unregelmässigen Verben. Verben mit strittigem Hilfsverb oder zwei Präteritumformen fehlen darin. `npm run verbsets` schreibt die beiden Dateien neu.
+- D1, D5, D8 und D10 als neue Sätze im Stil der Originale, mit vollständiger Antwortliste.
 - D6 und D7 als neue Wortfamilien und Wortpaare.
-- Jedes erzeugte Item trägt `quelle: "generiert"` und `geprueft: false`, bis es im Prüfmodus freigegeben wurde. Nur freigegebene Items erscheinen in der Tageseinheit.
+- D4 und D11 (Selbstkontrolle) und D9 (keine Originalaufgabe, siehe Abschnitt 4) erhalten keinen Zusatz.
+- Umfang: D1 12 Sets, D2 14, D3 16, D5 12, D6 12, D7 14, D8 12, D10 8. `scripts/ZUSATZPOOL.md` beschreibt Felder und Regeln.
+- Jedes Set trägt `quelle: { art: "generiert" }` und `geprueft: false`, bis es im Prüfmodus freigegeben wurde. Nur freigegebene Sets erscheinen in der Tageseinheit.
 
 ### Prüfmodus für Eltern
 
-Eine versteckte Seite (`#/pruefen`) listet alle Aufgaben mit Lösung, akzeptierten Antworten und Quelle. Pro Aufgabe: freigeben, sperren, Notiz, ausprobieren. Der Stand lässt sich als JSON exportieren, damit die Freigaben ins Repository zurückfliessen.
+Eine versteckte Seite (`#/pruefen`) listet alle Aufgaben mit Lösung, akzeptierten Antworten und Quelle. Pro Aufgabe: freigeben, sperren, Notiz, ausprobieren. Filter nach Fach, Stand und Quelle (Prüfungen, Varianten, Zusatzpool). Der Stand lässt sich als JSON exportieren, damit die Freigaben ins Repository zurückfliessen.
 
 - **Zugang:** die Adresse mit `#/pruefen` am Schluss, oder fünfmal rasch auf die Wortmarke des Startbildschirms tippen. Einen Verweis in der App gibt es nicht.
 - **Zwei Ebenen:** `src/daten/freigaben.json` im Repository gilt auf allen Geräten. Was im Prüfmodus geändert wird, liegt zuerst nur auf dem Gerät (`localStorage`, Schlüssel `zapp-pruefstand`) und geht dort dem Repository vor. Ohne Eintrag gilt `geprueft` der Aufgabe.

@@ -1,0 +1,1329 @@
+[
+  {
+    "id": "dz-08-01",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In den folgenden Sätzen ist jeweils eines der markierten Wörter richtig. Wähle die richtige Variante.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Unsere Lehrerin hat versprochen, **das/dass** wir bei schönem Wetter an den See fahren.",
+        "format": "auswahl",
+        "optionen": [
+          "das",
+          "dass"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "**Seit/Seid** dem frühen Morgen warteten wir ungeduldig auf den Bus.",
+        "format": "auswahl",
+        "optionen": [
+          "Seit",
+          "Seid"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Auf der Wanderung war Lina viel schneller **wie/als** alle anderen.",
+        "format": "auswahl",
+        "optionen": [
+          "wie",
+          "als"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "Wir mussten schon **morgens/Morgens** um sechs Uhr am Bahnhof sein.",
+        "format": "auswahl",
+        "optionen": [
+          "morgens",
+          "Morgens"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "Zum Schluss bedankten wir uns bei **die/den/der** Köchin für das feine Essen.",
+        "format": "auswahl",
+        "optionen": [
+          "die",
+          "den",
+          "der"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "a) **dass** mit zwei s leitet einen Nebensatz ein. Probe: Lässt sich das Wort nicht durch «dieses» oder «welches» ersetzen, schreibst du «dass». b) **Seit** mit t gibt eine Zeit an (seit dem Morgen), «seid» mit d ist eine Form von «sein» (ihr seid).",
+      "c) Nach einer Steigerungsform wie «schneller» steht **als**. «wie» steht bei Gleichheit (so schnell wie). d) Tageszeiten auf -s sind Adverbien und werden kleingeschrieben: **morgens**. Gross schreibst du das Nomen (am Morgen).",
+      "e) «bei» verlangt den Dativ (bei wem?): bei **der** Köchin."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-02",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\n**Beispiel:** Gestern haben wir zwei Stunden auf euch gewarten.\ngewarten → **gewartet**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Nach",
+          "dem",
+          "Training",
+          "fuhr",
+          "Luca",
+          "mit",
+          "seinen",
+          "beiden",
+          "Brüder",
+          "ins",
+          "Schwimmbad."
+        ],
+        "loesung": [
+          {
+            "stelle": 8,
+            "korrektur": "Brüdern"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Der",
+          "Bus",
+          "haltet",
+          "direkt",
+          "vor",
+          "unserem",
+          "Schulhaus."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "hält",
+            "akzeptiert": [
+              "Hält",
+              "hielt",
+              "Hielt"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Meine",
+          "Schwester",
+          "kann",
+          "viel",
+          "besser",
+          "zeichnen",
+          "wie",
+          "ich."
+        ],
+        "loesung": [
+          {
+            "stelle": 6,
+            "korrektur": "als",
+            "akzeptiert": [
+              "Als"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Das",
+          "ist",
+          "der",
+          "Mann,",
+          "wo",
+          "uns",
+          "gestern",
+          "den",
+          "Weg",
+          "zum",
+          "Bahnhof",
+          "gezeigt",
+          "hat."
+        ],
+        "loesung": [
+          {
+            "stelle": 4,
+            "korrektur": "der",
+            "akzeptiert": [
+              "Der",
+              "welcher",
+              "Welcher"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Kannst",
+          "du",
+          "mich",
+          "bitte",
+          "helfen,",
+          "die",
+          "schweren",
+          "Kisten",
+          "in",
+          "den",
+          "Keller",
+          "zu",
+          "tragen?"
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "mir",
+            "akzeptiert": [
+              "Mir"
+            ]
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) «mit» verlangt den Dativ. In der Mehrzahl endet das Nomen dann auf -n: mit seinen beiden **Brüdern**. e) Auch «helfen» verlangt den Dativ (wem?): Kannst du **mir** helfen?",
+      "b) «halten» bekommt bei «du» und «er/sie/es» einen Umlaut: Der Bus **hält**. c) Nach einer Steigerungsform wie «besser» steht **als**, nicht «wie».",
+      "d) Das Relativpronomen richtet sich nach dem Nomen, auf das es sich bezieht: der Mann, **der** … «wo» steht nur bei Orten."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-03",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In den folgenden Sätzen ist jeweils eines der markierten Wörter richtig. Wähle die richtige Variante.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Der Igel lag regungslos im Laub, doch er war zum Glück nicht **Tod/tot**.",
+        "format": "auswahl",
+        "optionen": [
+          "Tod",
+          "tot"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Im Herbst frisst sich der Igel eine dicke Fettschicht an, **denn/den** im Winter findet er kaum Nahrung.",
+        "format": "auswahl",
+        "optionen": [
+          "denn",
+          "den"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Gestern **entdecken/entdeckt/entdeckten** wir im Garten ein Nest aus Blättern und Moos.",
+        "format": "auswahl",
+        "optionen": [
+          "entdecken",
+          "entdeckt",
+          "entdeckten"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "Wir haben beschlossen, **das/dass** Nest bis zum Frühling in Ruhe zu lassen.",
+        "format": "auswahl",
+        "optionen": [
+          "das",
+          "dass"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "**Wem/Wen** können wir fragen, wenn der Igel einmal Hilfe braucht?",
+        "format": "auswahl",
+        "optionen": [
+          "Wem",
+          "Wen"
+        ],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "a) **tot** mit t ist das Adjektiv (wie ist er?), «der Tod» mit d das Nomen. b) **denn** mit zwei n nennt einen Grund, «den» ist ein Artikel (den Igel).",
+      "c) «Gestern» zeigt die Vergangenheit an: wir **entdeckten**. d) Hier ist **das** der Artikel zu «Nest» (Probe: «dieses Nest»). Die Konjunktion «dass» steht nur vor einem Nebensatz mit gebeugtem Verb.",
+      "e) «fragen» verlangt den Akkusativ: **Wen** können wir fragen?"
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-04",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\n**Beispiel:** Gestern haben wir zwei Stunden auf euch gewarten.\ngewarten → **gewartet**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Hast",
+          "du",
+          "den",
+          "Brief",
+          "an",
+          "deine",
+          "Grosseltern",
+          "schon",
+          "geschreibt?"
+        ],
+        "loesung": [
+          {
+            "stelle": 8,
+            "korrektur": "geschrieben",
+            "akzeptiert": [
+              "Geschrieben"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Wenn",
+          "ich",
+          "letzten",
+          "Sommer",
+          "zum",
+          "ersten",
+          "Mal",
+          "im",
+          "Meer",
+          "badete,",
+          "schluckte",
+          "ich",
+          "viel",
+          "Salzwasser."
+        ],
+        "loesung": [
+          {
+            "stelle": 0,
+            "korrektur": "Als",
+            "akzeptiert": [
+              "als"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Mein",
+          "neues",
+          "Velo",
+          "fährt",
+          "viel",
+          "guter",
+          "als",
+          "das",
+          "alte."
+        ],
+        "loesung": [
+          {
+            "stelle": 5,
+            "korrektur": "besser",
+            "akzeptiert": [
+              "Besser"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Wir",
+          "kümmern",
+          "uns",
+          "jeden",
+          "Tag",
+          "um",
+          "dem",
+          "Hund",
+          "unserer",
+          "Nachbarin."
+        ],
+        "loesung": [
+          {
+            "stelle": 6,
+            "korrektur": "den",
+            "akzeptiert": [
+              "Den"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Der",
+          "blaue",
+          "Mantel",
+          "an",
+          "der",
+          "Garderobe",
+          "gehört",
+          "meine",
+          "Mutter."
+        ],
+        "loesung": [
+          {
+            "stelle": 7,
+            "korrektur": "meiner",
+            "akzeptiert": [
+              "Meiner"
+            ]
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) «schreiben» ist ein starkes Verb: schreiben, schrieb, **geschrieben**. c) «gut» wird unregelmässig gesteigert: gut, **besser**, am besten.",
+      "b) Für ein einmaliges Ereignis in der Vergangenheit («zum ersten Mal») steht **Als**. «Wenn» steht bei Wiederholung oder für Gegenwart und Zukunft.",
+      "d) «sich kümmern um» verlangt den Akkusativ: um **den** Hund. e) «gehören» verlangt den Dativ (wem?): Der Mantel gehört **meiner** Mutter."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-05",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "In den folgenden Sätzen ist jeweils eines der markierten Wörter richtig. Wähle die richtige Variante.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Meine Tante wohnt in einer kleinen **statt/Stadt** am Bodensee.",
+        "format": "auswahl",
+        "optionen": [
+          "statt",
+          "Stadt"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Als wir bei ihr ankamen, **fiel/viel** gerade der erste Schnee.",
+        "format": "auswahl",
+        "optionen": [
+          "fiel",
+          "viel"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Ihr Hund lief immer **wider/wieder** zum Gartentor und bellte.",
+        "format": "auswahl",
+        "optionen": [
+          "wider",
+          "wieder"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "Meine Tante geht jeden Tag früh am **Morgen/morgen** mit dem Hund spazieren.",
+        "format": "auswahl",
+        "optionen": [
+          "Morgen",
+          "morgen"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "Zum Abschied schenkte sie **mich/mir** ein selbst gebackenes Brot.",
+        "format": "auswahl",
+        "optionen": [
+          "mich",
+          "mir"
+        ],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Gleich klingende Wörter unterscheidest du über die Bedeutung. a) die **Stadt** (Ort), aber «statt» (anstelle von). b) **fiel** kommt von «fallen», «viel» bedeutet eine grosse Menge. c) **wieder** heisst «noch einmal», «wider» heisst «gegen» (widersprechen).",
+      "d) Nach «am» steht ein Nomen, darum gross: am **Morgen**. Klein schreibst du «morgens» und «morgen» (am nächsten Tag).",
+      "e) «schenken» verlangt für die Person den Dativ (wem?): Sie schenkte **mir** ein Brot."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-06",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\n**Beispiel:** Gestern haben wir zwei Stunden auf euch gewarten.\ngewarten → **gewartet**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Meine",
+          "Schwester",
+          "und",
+          "ich",
+          "geht",
+          "jeden",
+          "Mittwoch",
+          "ins",
+          "Schwimmtraining."
+        ],
+        "loesung": [
+          {
+            "stelle": 4,
+            "korrektur": "gehen",
+            "akzeptiert": [
+              "Gehen",
+              "gingen",
+              "Gingen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Der",
+          "Hund,",
+          "dem",
+          "ich",
+          "jeden",
+          "Abend",
+          "füttere,",
+          "gehört",
+          "der",
+          "Familie",
+          "im",
+          "ersten",
+          "Stock."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "den",
+            "akzeptiert": [
+              "Den",
+              "welchen",
+              "Welchen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Der",
+          "Film",
+          "war",
+          "genauso",
+          "spannend",
+          "als",
+          "das",
+          "Buch."
+        ],
+        "loesung": [
+          {
+            "stelle": 5,
+            "korrektur": "wie",
+            "akzeptiert": [
+              "Wie"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Die",
+          "neue",
+          "Lehrerin",
+          "fragte",
+          "mir",
+          "zuerst",
+          "nach",
+          "meinem",
+          "Namen."
+        ],
+        "loesung": [
+          {
+            "stelle": 4,
+            "korrektur": "mich",
+            "akzeptiert": [
+              "Mich"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Ich",
+          "erinnere",
+          "mich",
+          "gern",
+          "an",
+          "dem",
+          "Ausflug",
+          "auf",
+          "den",
+          "Uetliberg."
+        ],
+        "loesung": [
+          {
+            "stelle": 5,
+            "korrektur": "den",
+            "akzeptiert": [
+              "Den"
+            ]
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) «Meine Schwester und ich» sind zusammen «wir», das Verb steht in der Mehrzahl: wir **gehen**.",
+      "b) Im Relativsatz ist der Hund das Akkusativobjekt (wen füttere ich?): der Hund, **den** ich füttere. d) Auch «fragen» verlangt den Akkusativ: Sie fragte **mich**. e) «sich erinnern an» ebenso: an **den** Ausflug.",
+      "c) Bei Gleichheit («genauso spannend») steht **wie**. «als» steht nach einer Steigerungsform (spannender als)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-07",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In den folgenden Sätzen ist jeweils eines der markierten Wörter richtig. Wähle die richtige Variante.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Ihr **seit/seid** heute wirklich die bessere Mannschaft gewesen.",
+        "format": "auswahl",
+        "optionen": [
+          "seit",
+          "seid"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "Noah rennt fast so schnell **wie/als** sein grosser Bruder.",
+        "format": "auswahl",
+        "optionen": [
+          "wie",
+          "als"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "Das Spiel, **das/dass** wir am Samstag gewonnen haben, war das spannendste der Saison.",
+        "format": "auswahl",
+        "optionen": [
+          "das",
+          "dass"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "d",
+        "frage": "Nach dem Spiel **gratulierte/gratulierten** uns die Gegner fair zum Sieg.",
+        "format": "auswahl",
+        "optionen": [
+          "gratulierte",
+          "gratulierten"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "e",
+        "frage": "Der Ball flog über **dem/der/den** Zaun in den Nachbargarten.",
+        "format": "auswahl",
+        "optionen": [
+          "dem",
+          "der",
+          "den"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "a) **seid** mit d ist eine Form von «sein» (ihr seid), «seit» mit t gibt eine Zeit an (seit gestern). c) Hier ist **das** ein Relativpronomen: Es bezieht sich auf «das Spiel» und lässt sich durch «welches» ersetzen.",
+      "b) Bei Gleichheit steht **wie** (so schnell wie), nach einer Steigerungsform «als» (schneller als). d) Das Subjekt «die Gegner» steht in der Mehrzahl, also **gratulierten**.",
+      "e) «über» verlangt bei einer Richtung (wohin?) den Akkusativ: über **den** Zaun."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-08",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\n**Beispiel:** Gestern haben wir zwei Stunden auf euch gewarten.\ngewarten → **gewartet**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Helf",
+          "mir",
+          "bitte",
+          "beim",
+          "Tragen",
+          "der",
+          "Einkaufstaschen!"
+        ],
+        "loesung": [
+          {
+            "stelle": 0,
+            "korrektur": "Hilf",
+            "akzeptiert": [
+              "hilf",
+              "Helft",
+              "helft"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Von",
+          "uns",
+          "allen",
+          "hat",
+          "Jan",
+          "am",
+          "vielsten",
+          "gelacht."
+        ],
+        "loesung": [
+          {
+            "stelle": 6,
+            "korrektur": "meisten",
+            "akzeptiert": [
+              "Meisten"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Jedes",
+          "Mal,",
+          "als",
+          "wir",
+          "Grossmutter",
+          "besuchten,",
+          "kochte",
+          "sie",
+          "unser",
+          "Lieblingsessen."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "wenn",
+            "akzeptiert": [
+              "Wenn"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Die",
+          "Kinder,",
+          "den",
+          "wir",
+          "im",
+          "Lager",
+          "begegnet",
+          "sind,",
+          "wohnen",
+          "in",
+          "Bern."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "denen",
+            "akzeptiert": [
+              "Denen",
+              "welchen",
+              "Welchen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Lea",
+          "bedankte",
+          "sich",
+          "bei",
+          "ihre",
+          "Grossmutter",
+          "für",
+          "das",
+          "schöne",
+          "Geschenk."
+        ],
+        "loesung": [
+          {
+            "stelle": 4,
+            "korrektur": "ihrer",
+            "akzeptiert": [
+              "Ihrer"
+            ]
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) Die Befehlsform von «helfen» heisst **Hilf** (wie «du hilfst»). b) «viel» wird unregelmässig gesteigert: viel, mehr, am **meisten**.",
+      "c) «Jedes Mal» zeigt eine Wiederholung an, dafür steht **wenn**. «als» steht nur für ein einmaliges Ereignis in der Vergangenheit.",
+      "d) «begegnen» verlangt den Dativ (wem?). In der Mehrzahl heisst das Relativpronomen **denen**. e) «bei» verlangt den Dativ: bei **ihrer** Grossmutter."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-09",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 3,
+    "text": "In den folgenden Sätzen ist jeweils eines der markierten Wörter richtig. Wähle die richtige Variante.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "In der Bibliothek habe ich etwas **Spannendes/spannendes** über Vulkane gelesen.",
+        "format": "auswahl",
+        "optionen": [
+          "Spannendes",
+          "spannendes"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "Das Buch war **wieder/wider** Erwarten schon am ersten Tag ausgeliehen.",
+        "format": "auswahl",
+        "optionen": [
+          "wieder",
+          "wider"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "**Wen/Wem** gehört eigentlich das Heft, das seit Tagen auf dem Fensterbrett liegt?",
+        "format": "auswahl",
+        "optionen": [
+          "Wen",
+          "Wem"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "Ich wusste nicht, **dass/das** man hier auch Hörbücher ausleihen kann.",
+        "format": "auswahl",
+        "optionen": [
+          "dass",
+          "das"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "Nachdem ich das Buch zu Ende gelesen **habe/hatte**, brachte ich es sofort zurück.",
+        "format": "auswahl",
+        "optionen": [
+          "habe",
+          "hatte"
+        ],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "a) Nach «etwas», «nichts» und «viel» wird das Adjektiv zum Nomen und grossgeschrieben: etwas **Spannendes**. b) «**wider** Erwarten» bedeutet «gegen die Erwartung». «wieder» heisst «noch einmal».",
+      "c) «gehören» verlangt den Dativ: **Wem** gehört das Heft? d) **dass** mit zwei s leitet den Nebensatz ein (nicht durch «dieses» oder «welches» ersetzbar).",
+      "e) Was vor einer Handlung in der Vergangenheit («brachte») schon abgeschlossen war, steht im Plusquamperfekt: gelesen **hatte**."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-10",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\n**Beispiel:** Gestern haben wir zwei Stunden auf euch gewarten.\ngewarten → **gewartet**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Die",
+          "Sonne",
+          "scheinte",
+          "den",
+          "ganzen",
+          "Tag,",
+          "und",
+          "wir",
+          "blieben",
+          "bis",
+          "zum",
+          "Abend",
+          "am",
+          "See."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "schien",
+            "akzeptiert": [
+              "Schien"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Wen",
+          "hast",
+          "du",
+          "unser",
+          "Geheimnis",
+          "verraten?"
+        ],
+        "loesung": [
+          {
+            "stelle": 0,
+            "korrektur": "Wem",
+            "akzeptiert": [
+              "wem"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Als",
+          "es",
+          "morgen",
+          "regnet,",
+          "bleiben",
+          "wir",
+          "zu",
+          "Hause",
+          "und",
+          "spielen",
+          "Karten."
+        ],
+        "loesung": [
+          {
+            "stelle": 0,
+            "korrektur": "Wenn",
+            "akzeptiert": [
+              "wenn",
+              "Falls",
+              "falls",
+              "Sofern",
+              "sofern",
+              "Da",
+              "da",
+              "Weil",
+              "weil"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Im",
+          "Juli",
+          "ist",
+          "das",
+          "Wasser",
+          "im",
+          "See",
+          "viel",
+          "warmer",
+          "als",
+          "im",
+          "Mai."
+        ],
+        "loesung": [
+          {
+            "stelle": 8,
+            "korrektur": "wärmer",
+            "akzeptiert": [
+              "Wärmer"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Über",
+          "hundert",
+          "Kinder",
+          "aus",
+          "der",
+          "ganzen",
+          "Schweiz",
+          "nahmen",
+          "an",
+          "unser",
+          "Turnier",
+          "teil."
+        ],
+        "loesung": [
+          {
+            "stelle": 9,
+            "korrektur": "unserem",
+            "akzeptiert": [
+              "Unserem"
+            ]
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) «scheinen» ist ein starkes Verb: scheinen, **schien**, geschienen. d) «warm» bekommt in der Steigerung einen Umlaut: warm, **wärmer**, am wärmsten.",
+      "b) «verraten» verlangt für die Person den Dativ: **Wem** hast du das Geheimnis verraten? e) «teilnehmen an» verlangt ebenfalls den Dativ: an **unserem** Turnier.",
+      "c) «morgen» liegt in der Zukunft. Für eine Bedingung in Gegenwart oder Zukunft steht **Wenn** (oder «Falls»). «Als» steht nur für die Vergangenheit."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-11",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "In den folgenden Sätzen ist jeweils eines der markierten Wörter richtig. Wähle die richtige Variante.",
+    "items": [
+      {
+        "id": "a",
+        "frage": "Mein Bruder **isst/ist** am liebsten Spaghetti mit viel Käse.",
+        "format": "auswahl",
+        "optionen": [
+          "isst",
+          "ist"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "Beim **kochen/Kochen** hilft bei uns die ganze Familie mit.",
+        "format": "auswahl",
+        "optionen": [
+          "kochen",
+          "Kochen"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "**Stadt/Statt** Reis gab es heute Kartoffeln aus dem eigenen Garten.",
+        "format": "auswahl",
+        "optionen": [
+          "Stadt",
+          "Statt"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "Wir haben so **viel/fiel** gekocht, dass es auch morgen noch reicht.",
+        "format": "auswahl",
+        "optionen": [
+          "viel",
+          "fiel"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "e",
+        "frage": "Am Sonntag essen wir mit **meine/meiner/meinen** Grosseltern zu Mittag.",
+        "format": "auswahl",
+        "optionen": [
+          "meine",
+          "meiner",
+          "meinen"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "a) **isst** mit zwei s kommt von «essen», «ist» von «sein». c) **Statt** bedeutet «anstelle von», die «Stadt» ist ein Ort. d) **viel** bedeutet eine grosse Menge, «fiel» kommt von «fallen».",
+      "b) Nach «beim» (bei dem) wird das Verb zum Nomen und grossgeschrieben: beim **Kochen**.",
+      "e) «mit» verlangt den Dativ. In der Mehrzahl heisst es: mit **meinen** Grosseltern."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-08-12",
+    "fach": "deutsch",
+    "thema": "D8",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Die Sätze unten haben eine korrekte Rechtschreibung, weisen aber jeweils genau einen Grammatikfehler auf. Korrigiere diese Fehler: Tippe die fehlerhafte Stelle an und schreibe sie richtig.\n\n**Beispiel:** Gestern haben wir zwei Stunden auf euch gewarten.\ngewarten → **gewartet**",
+    "items": [
+      {
+        "id": "a",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Du",
+          "fahrst",
+          "viel",
+          "zu",
+          "schnell",
+          "den",
+          "Hügel",
+          "hinunter!"
+        ],
+        "loesung": [
+          {
+            "stelle": 1,
+            "korrektur": "fährst",
+            "akzeptiert": [
+              "Fährst",
+              "fuhrst",
+              "Fuhrst"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Das",
+          "Buch,",
+          "was",
+          "ich",
+          "dir",
+          "geliehen",
+          "habe,",
+          "gehört",
+          "eigentlich",
+          "meiner",
+          "Schwester."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "das",
+            "akzeptiert": [
+              "Das",
+              "welches",
+              "Welches"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Ich",
+          "spiele",
+          "gerner",
+          "Fussball",
+          "als",
+          "Handball."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "lieber",
+            "akzeptiert": [
+              "Lieber"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Ich",
+          "habe",
+          "ihm",
+          "gestern",
+          "zufällig",
+          "im",
+          "Kino",
+          "getroffen."
+        ],
+        "loesung": [
+          {
+            "stelle": 2,
+            "korrektur": "ihn",
+            "akzeptiert": [
+              "Ihn"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "format": "markieren",
+        "modus": "wort",
+        "stellen": [
+          "Interessierst",
+          "du",
+          "dich",
+          "wirklich",
+          "für",
+          "diesem",
+          "alten",
+          "Computer?"
+        ],
+        "loesung": [
+          {
+            "stelle": 5,
+            "korrektur": "diesen",
+            "akzeptiert": [
+              "Diesen"
+            ]
+          }
+        ]
+      }
+    ],
+    "loesungsweg": [
+      "a) «fahren» bekommt bei «du» und «er/sie/es» einen Umlaut: du **fährst**. c) «gern» wird unregelmässig gesteigert: gern, **lieber**, am liebsten.",
+      "b) Bezieht sich der Relativsatz auf ein Nomen («das Buch»), steht **das** (oder «welches»). «was» steht nach «alles», «etwas» und «nichts».",
+      "d) «treffen» verlangt den Akkusativ (wen?): Ich habe **ihn** getroffen. e) «sich interessieren für» verlangt ebenfalls den Akkusativ: für **diesen** alten Computer."
+    ],
+    "geprueft": false
+  }
+]

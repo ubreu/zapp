@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "dz-03-01",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Am Tag zuvor hatten wir beide den Schlüssel gefunden.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "b",
+        "frage": "**Am Tag zuvor hatten wir beide den Schlüssel gefunden.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "c",
+        "frage": "**Ihr alle werdet nach Hause kommen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "**Ihr alle werdet nach Hause kommen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 4
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «wir beide» lässt sich durch «wir» ersetzen: 1. Person Plural. Im zweiten Satz gilt: «ihr alle» lässt sich durch «ihr» ersetzen: 2. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «hatten … gefunden» besteht aus dem Präteritum von «haben» und dem Partizip II: Plusquamperfekt von «finden» (Stammformen: finden – fand – gefunden).",
+      "Zeitform im zweiten Satz: «werdet … kommen» besteht aus dem Präsens von «werden» und dem Infinitiv: Futur von «kommen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-02",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Morgen werden mein Bruder und ich einen Vortrag halten.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "b",
+        "frage": "**Morgen werden mein Bruder und ich einen Vortrag halten.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "c",
+        "frage": "**Ihr habt den neuen Film empfohlen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "**Ihr habt den neuen Film empfohlen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «mein Bruder und ich» lässt sich durch «wir» ersetzen: 1. Person Plural. Im zweiten Satz gilt: «ihr» ist die 2. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «werden … halten» besteht aus dem Präsens von «werden» und dem Infinitiv: Futur von «halten».",
+      "Zeitform im zweiten Satz: «habt … empfohlen» besteht aus dem Präsens von «haben» und dem Partizip II: Perfekt von «empfehlen» (Stammformen: empfehlen – empfahl – empfohlen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-03",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Meine Freunde und ich treffen eine alte Freundin.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "b",
+        "frage": "**Meine Freunde und ich treffen eine alte Freundin.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "**Der neue Schüler wird einen Preis erhalten.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "**Der neue Schüler wird einen Preis erhalten.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 4
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «meine Freunde und ich» lässt sich durch «wir» ersetzen: 1. Person Plural. Im zweiten Satz gilt: «der neue Schüler» lässt sich durch «er» ersetzen: 3. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «treffen» ist ein einziges Verb und steht in der Gegenwart: Präsens von «treffen» (Stammformen: treffen – traf – getroffen).",
+      "Zeitform im zweiten Satz: «wird … erhalten» besteht aus dem Präsens von «werden» und dem Infinitiv: Futur von «erhalten»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-04",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Mia und Luca reparieren die Lampe.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 5
+      },
+      {
+        "id": "b",
+        "frage": "**Mia und Luca reparieren die Lampe.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "**Er ist nach Italien gereist.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "**Er ist nach Italien gereist.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «Mia und Luca» lässt sich durch «sie» ersetzen: 3. Person Plural. Im zweiten Satz gilt: «er» ist die 3. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «reparieren» ist ein einziges Verb und steht in der Gegenwart: Präsens von «reparieren».",
+      "Zeitform im zweiten Satz: «ist … gereist» besteht aus dem Präsens von «sein» und dem Partizip II: Perfekt von «reisen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-05",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Gestern antwortete unsere Trainerin auf die Frage.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "b",
+        "frage": "**Gestern antwortete unsere Trainerin auf die Frage.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "**Heute giesst ihr zwei die Blumen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "**Heute giesst ihr zwei die Blumen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «unsere Trainerin» lässt sich durch «sie» ersetzen: 3. Person Singular. Im zweiten Satz gilt: «ihr zwei» lässt sich durch «ihr» ersetzen: 2. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «antwortete» ist ein einziges Verb in der Vergangenheit, erkennbar am -te-: Präteritum von «antworten».",
+      "Zeitform im zweiten Satz: «giesst» ist ein einziges Verb und steht in der Gegenwart: Präsens von «giessen» (Stammformen: giessen – goss – gegossen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-06",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Am Sonntag sammelten Mia und ich Pilze.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "b",
+        "frage": "**Am Sonntag sammelten Mia und ich Pilze.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "**Kurz zuvor warst du ins Wasser gefallen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "**Kurz zuvor warst du ins Wasser gefallen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 3
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «Mia und ich» lässt sich durch «wir» ersetzen: 1. Person Plural. Im zweiten Satz gilt: «du» ist die 2. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «sammelten» ist ein einziges Verb in der Vergangenheit, erkennbar am -te-: Präteritum von «sammeln».",
+      "Zeitform im zweiten Satz: «warst … gefallen» besteht aus dem Präteritum von «sein» und dem Partizip II: Plusquamperfekt von «fallen» (Stammformen: fallen – fiel – gefallen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-07",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Meine Eltern hatten ein Lied gesungen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 5
+      },
+      {
+        "id": "b",
+        "frage": "**Meine Eltern hatten ein Lied gesungen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "c",
+        "frage": "**Ich lag im Gras.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "d",
+        "frage": "**Ich lag im Gras.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «meine Eltern» lässt sich durch «sie» ersetzen: 3. Person Plural. Im zweiten Satz gilt: «ich» ist die 1. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «hatten … gesungen» besteht aus dem Präteritum von «haben» und dem Partizip II: Plusquamperfekt von «singen» (Stammformen: singen – sang – gesungen).",
+      "Zeitform im zweiten Satz: «lag» ist ein einziges Verb in der Vergangenheit: Präteritum von «liegen» (Stammformen: liegen – lag – gelegen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-08",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Das Mädchen versteht die Aufgabe.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "b",
+        "frage": "**Das Mädchen versteht die Aufgabe.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "**Letzte Woche haben die Kinder um Hilfe gebeten.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 5
+      },
+      {
+        "id": "d",
+        "frage": "**Letzte Woche haben die Kinder um Hilfe gebeten.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «das Mädchen» lässt sich durch «es» ersetzen: 3. Person Singular. Im zweiten Satz gilt: «die Kinder» lässt sich durch «sie» ersetzen: 3. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «versteht» ist ein einziges Verb und steht in der Gegenwart: Präsens von «verstehen» (Stammformen: verstehen – verstand – verstanden).",
+      "Zeitform im zweiten Satz: «haben … gebeten» besteht aus dem Präsens von «haben» und dem Partizip II: Perfekt von «bitten» (Stammformen: bitten – bat – gebeten)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-09",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Heute beginnst du mit dem Training.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "**Heute beginnst du mit dem Training.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "**Am Tag zuvor hatte niemand Glück gehabt.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "d",
+        "frage": "**Am Tag zuvor hatte niemand Glück gehabt.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 3
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «du» ist die 2. Person Singular. Im zweiten Satz gilt: «niemand» ist wie «er» eine einzelne Person: 3. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «beginnst» ist ein einziges Verb und steht in der Gegenwart: Präsens von «beginnen» (Stammformen: beginnen – begann – begonnen).",
+      "Zeitform im zweiten Satz: «hatte … gehabt» besteht aus dem Präteritum von «haben» und dem Partizip II: Plusquamperfekt von «haben» (Stammformen: haben – hatte – gehabt)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-10",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Diesmal verbringe ich den Nachmittag im Wald.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "**Diesmal verbringe ich den Nachmittag im Wald.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "**Bald wirst du einen Apfel essen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "**Bald wirst du einen Apfel essen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 4
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «ich» ist die 1. Person Singular. Im zweiten Satz gilt: «du» ist die 2. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «verbringe» ist ein einziges Verb und steht in der Gegenwart: Präsens von «verbringen» (Stammformen: verbringen – verbrachte – verbracht).",
+      "Zeitform im zweiten Satz: «wirst … essen» besteht aus dem Präsens von «werden» und dem Infinitiv: Futur von «essen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-11",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Heute denken wir an die Ferien.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "b",
+        "frage": "**Heute denken wir an die Ferien.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "c",
+        "frage": "**Schon vorher hattet ihr beide Schach gespielt.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "**Schon vorher hattet ihr beide Schach gespielt.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 3
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «wir» ist die 1. Person Plural. Im zweiten Satz gilt: «ihr beide» lässt sich durch «ihr» ersetzen: 2. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «denken» ist ein einziges Verb und steht in der Gegenwart: Präsens von «denken» (Stammformen: denken – dachte – gedacht).",
+      "Zeitform im zweiten Satz: «hattet … gespielt» besteht aus dem Präteritum von «haben» und dem Partizip II: Plusquamperfekt von «spielen»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-12",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Die beiden Brüder warteten auf den Bus.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 5
+      },
+      {
+        "id": "b",
+        "frage": "**Die beiden Brüder warteten auf den Bus.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "**Am Samstag haben wir einen Stein in den Teich geworfen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "d",
+        "frage": "**Am Samstag haben wir einen Stein in den Teich geworfen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «die beiden Brüder» lässt sich durch «sie» ersetzen: 3. Person Plural. Im zweiten Satz gilt: «wir» ist die 1. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «warteten» ist ein einziges Verb in der Vergangenheit, erkennbar am -te-: Präteritum von «warten».",
+      "Zeitform im zweiten Satz: «haben … geworfen» besteht aus dem Präsens von «haben» und dem Partizip II: Perfekt von «werfen» (Stammformen: werfen – warf – geworfen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-13",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Du zeichnetest einen Plan.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "b",
+        "frage": "**Du zeichnetest einen Plan.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "c",
+        "frage": "**Die Zwillinge werden ein Spiegelei braten.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 5
+      },
+      {
+        "id": "d",
+        "frage": "**Die Zwillinge werden ein Spiegelei braten.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 4
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «du» ist die 2. Person Singular. Im zweiten Satz gilt: «die Zwillinge» lässt sich durch «sie» ersetzen: 3. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «zeichnetest» ist ein einziges Verb in der Vergangenheit, erkennbar am -te-: Präteritum von «zeichnen».",
+      "Zeitform im zweiten Satz: «werden … braten» besteht aus dem Präsens von «werden» und dem Infinitiv: Futur von «braten»."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-14",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 1,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Ich werde eine Hütte bauen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "**Ich werde eine Hütte bauen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "c",
+        "frage": "**Gestern schlugt ihr alle die Trommel.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 4
+      },
+      {
+        "id": "d",
+        "frage": "**Gestern schlugt ihr alle die Trommel.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «ich» ist die 1. Person Singular. Im zweiten Satz gilt: «ihr alle» lässt sich durch «ihr» ersetzen: 2. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «werde … bauen» besteht aus dem Präsens von «werden» und dem Infinitiv: Futur von «bauen».",
+      "Zeitform im zweiten Satz: «schlugt» ist ein einziges Verb in der Vergangenheit: Präteritum von «schlagen» (Stammformen: schlagen – schlug – geschlagen)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-15",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Ich habe zur Vorsicht geraten.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "**Ich habe zur Vorsicht geraten.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 2
+      },
+      {
+        "id": "c",
+        "frage": "**Damals taten wir beide das Richtige.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "d",
+        "frage": "**Damals taten wir beide das Richtige.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 1
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «ich» ist die 1. Person Singular. Im zweiten Satz gilt: «wir beide» lässt sich durch «wir» ersetzen: 1. Person Plural.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «habe … geraten» besteht aus dem Präsens von «haben» und dem Partizip II: Perfekt von «raten» (Stammformen: raten – riet – geraten).",
+      "Zeitform im zweiten Satz: «taten» ist ein einziges Verb in der Vergangenheit: Präteritum von «tun» (Stammformen: tun – tat – getan)."
+    ],
+    "geprueft": false
+  },
+  {
+    "id": "dz-03-16",
+    "fach": "deutsch",
+    "thema": "D3",
+    "quelle": {
+      "art": "generiert"
+    },
+    "umfang": "set",
+    "schwierigkeit": 2,
+    "text": "Bestimme die Personal- und Zeitform der Verben in den folgenden Sätzen.\n\nBeispiel: Der Hund bellt laut. → 3. Person Singular, Präsens",
+    "items": [
+      {
+        "id": "a",
+        "frage": "**Ich hatte den Ball gefangen.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 0
+      },
+      {
+        "id": "b",
+        "frage": "**Ich hatte den Ball gefangen.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 3
+      },
+      {
+        "id": "c",
+        "frage": "**Letzte Woche hast du die Grosseltern besucht.** Person und Zahl?",
+        "format": "auswahl",
+        "optionen": [
+          "1. Person Singular",
+          "2. Person Singular",
+          "3. Person Singular",
+          "1. Person Plural",
+          "2. Person Plural",
+          "3. Person Plural"
+        ],
+        "loesung": 1
+      },
+      {
+        "id": "d",
+        "frage": "**Letzte Woche hast du die Grosseltern besucht.** Zeitform?",
+        "format": "auswahl",
+        "optionen": [
+          "Präsens",
+          "Präteritum",
+          "Perfekt",
+          "Plusquamperfekt",
+          "Futur"
+        ],
+        "loesung": 2
+      }
+    ],
+    "loesungsweg": [
+      "Person und Zahl: Suche das Subjekt (Wer?) und ersetze es durch ein Pronomen. Im ersten Satz gilt: «ich» ist die 1. Person Singular. Im zweiten Satz gilt: «du» ist die 2. Person Singular.",
+      "Zeitform im ersten Satz: Achte auf alle Verbteile. «hatte … gefangen» besteht aus dem Präteritum von «haben» und dem Partizip II: Plusquamperfekt von «fangen» (Stammformen: fangen – fing – gefangen).",
+      "Zeitform im zweiten Satz: «hast … besucht» besteht aus dem Präsens von «haben» und dem Partizip II: Perfekt von «besuchen»."
+    ],
+    "geprueft": false
+  }
+]

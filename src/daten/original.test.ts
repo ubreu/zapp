@@ -3,7 +3,7 @@ import { expect, test } from "vitest";
 import { validiereAufgaben } from "../modell/validierung";
 import { lesePruefstand } from "../lernen/pruefstand";
 import freigaben from "./freigaben.json";
-import { FREIGABEN, ORIGINALE } from "./index";
+import { AUFGABEN, FREIGABEN, ORIGINALE } from "./index";
 
 test("der Originalpool besteht die Validierung", () => {
   expect(validiereAufgaben(ORIGINALE)).toEqual([]);
@@ -24,6 +24,6 @@ test("jedes genannte Bild liegt im Ordner public", () => {
 
 test("die Freigaben aus dem Prüfmodus sind lesbar und gehören zu Aufgaben im Pool", () => {
   expect(lesePruefstand(freigaben)).not.toBeNull();
-  const bekannt = new Set(ORIGINALE.map((aufgabe) => aufgabe.id));
+  const bekannt = new Set(AUFGABEN.map((aufgabe) => aufgabe.id));
   expect(Object.keys(FREIGABEN.aufgaben).filter((id) => !bekannt.has(id))).toEqual([]);
 });

@@ -193,6 +193,18 @@ describe("Filter", () => {
     expect(within(liste()).getAllByRole("listitem")).toHaveLength(2);
   });
 
+  test("nach Quelle", async () => {
+    const { nutzer } = zeige();
+    const quelle = within(screen.getByRole("group", { name: "Quelle" }));
+    await nutzer.click(quelle.getByRole("button", { name: "Zusatzpool" }));
+    expect(within(liste()).getAllByRole("listitem")).toHaveLength(1);
+    expect(zeile("d-gen-01")).toBeTruthy();
+    await nutzer.click(quelle.getByRole("button", { name: "Prüfungen" }));
+    expect(within(liste()).getAllByRole("listitem")).toHaveLength(2);
+    await nutzer.click(quelle.getByRole("button", { name: "Varianten" }));
+    expect(screen.getByText("Keine Aufgabe passt zu dieser Auswahl.")).toBeTruthy();
+  });
+
   test("nach Notiz", async () => {
     const freigaben: Pruefstand = { version: 1, aufgaben: { "d-2022-13": { notiz: "ansehen" } } };
     const { nutzer } = zeige({ freigaben });
